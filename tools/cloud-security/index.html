@@ -1,0 +1,644 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Free Cloud Security Tools | AWS, Azure, GCP & IaC | Nanobricks</title>
+
+  <meta name="description"
+        content="15 free cloud security utilities for AWS, Azure, GCP, Terraform, Kubernetes and Docker. Analyze cloud configurations and identify potential security risks.">
+
+  <meta name="robots" content="index, follow">
+
+  <link rel="canonical"
+        href="https://www.nanobricks.in/tools/cloud-security/">
+
+  <meta property="og:title"
+        content="Nanobricks Cloud Security Tools">
+
+  <meta property="og:description"
+        content="Free browser-based cloud security configuration analysis tools.">
+
+  <meta property="og:type" content="website">
+
+  <meta property="og:url"
+        content="https://www.nanobricks.in/tools/cloud-security/">
+
+  <meta property="og:image"
+        content="https://www.nanobricks.in/assets/img/nano-log.png">
+
+  <link rel="icon" href="/assets/img/nano-log.png">
+
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+  <link rel="stylesheet" href="/assets/css/style.css">
+
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+
+<body class="cs-body">
+
+<!-- SHARED HEADER -->
+
+<header id="header">
+
+  <div class="container d-flex align-items-center justify-content-between h-100">
+
+    <a href="/" class="cs-fallback-brand">
+
+      <img src="/assets/img/nano-log.png"
+           alt=""
+           width="44">
+
+      <strong>Nanobricks</strong>
+
+    </a>
+
+    <nav class="d-flex gap-3">
+      <a href="/">Home</a>
+      <a href="/tools/">All Tools</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+
+  </div>
+
+</header>
+
+<main class="cs-page">
+
+  <!-- HERO -->
+
+  <section class="cs-hero">
+
+    <div class="container">
+
+      <span class="cs-edition">
+
+        <i class="bi bi-shield-check"></i>
+        FREE EDITION · v1.0.0
+
+      </span>
+
+      <h1>
+        Nanobricks <span>Cloud Security Tools</span>
+      </h1>
+
+      <p>
+
+        Analyze cloud configurations, identify potential
+        security risks and review practical remediation
+        recommendations.
+
+      </p>
+
+      <div class="cs-platforms">
+
+        <span class="platform-aws">AWS</span>
+        <span class="platform-azure">Microsoft Azure</span>
+        <span class="platform-gcp">Google Cloud</span>
+        <span class="platform-iac">Terraform</span>
+        <span class="platform-container">Kubernetes</span>
+        <span class="platform-container">Docker</span>
+
+      </div>
+
+      <div class="cs-hero-tags">
+
+        <span>
+          <i class="bi bi-grid"></i>
+          15 Free Tools
+        </span>
+
+        <span>
+          <i class="bi bi-lock"></i>
+          No Cloud Credentials
+        </span>
+
+        <span>
+          <i class="bi bi-file-earmark-code"></i>
+          JSON Reports
+        </span>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- TOOL SELECTION -->
+
+  <section class="container cs-selection">
+
+    <div class="cs-section-heading">
+
+      <h2>Cloud Security Workbench</h2>
+
+      <p>Select a platform or search for a security utility.</p>
+
+    </div>
+
+    <div class="cs-toolbar">
+
+      <div class="cs-filters">
+
+        <button type="button"
+                class="cs-filter active"
+                data-category="all"
+                aria-pressed="true">
+          All Tools
+        </button>
+
+        <button type="button"
+                class="cs-filter"
+                data-category="aws"
+                aria-pressed="false">
+          AWS
+        </button>
+
+        <button type="button"
+                class="cs-filter"
+                data-category="azure"
+                aria-pressed="false">
+          Azure
+        </button>
+
+        <button type="button"
+                class="cs-filter"
+                data-category="gcp"
+                aria-pressed="false">
+          GCP
+        </button>
+
+        <button type="button"
+                class="cs-filter"
+                data-category="iac"
+                aria-pressed="false">
+          IaC
+        </button>
+
+        <button type="button"
+                class="cs-filter"
+                data-category="container"
+                aria-pressed="false">
+          Containers
+        </button>
+
+        <button type="button"
+                class="cs-filter"
+                data-category="multi"
+                aria-pressed="false">
+          Multi-cloud
+        </button>
+
+      </div>
+
+      <input id="toolSearch"
+             type="search"
+             class="cs-search"
+             placeholder="Search security tools..."
+             aria-label="Search security tools">
+
+    </div>
+
+    <div id="toolGrid" class="cs-tool-grid"></div>
+
+    <p id="emptyMessage"
+       class="text-center text-muted mt-4"
+       hidden>
+
+      No matching security tools found.
+
+    </p>
+
+  </section>
+
+  <!-- WORKSPACE -->
+
+  <section id="workspace"
+           class="container cs-workspace">
+
+    <div class="cs-workspace-heading">
+
+      <div>
+
+        <span id="categoryLabel"
+              class="cs-category-label"></span>
+
+        <h2 id="toolTitle">AWS IAM Policy Analyzer</h2>
+
+        <p id="toolDescription"></p>
+
+      </div>
+
+      <button id="resetBtn"
+              type="button"
+              class="cs-btn cs-secondary">
+
+        <i class="bi bi-arrow-counterclockwise"></i>
+        Reset
+
+      </button>
+
+    </div>
+
+    <div class="cs-workspace-grid">
+
+      <!-- CONFIGURATION INPUT -->
+
+      <article class="cs-card">
+
+        <h3>
+          <i class="bi bi-code-square"></i>
+          Configuration Input
+        </h3>
+
+        <p id="inputHint"
+           class="cs-input-hint"></p>
+
+        <div id="editorPanel">
+
+          <label for="configInput"
+                 id="inputLabel">
+
+            Configuration
+
+          </label>
+
+          <textarea id="configInput"
+                    class="cs-editor"
+                    maxlength="2000000"
+                    spellcheck="false"
+                    autocomplete="off"
+                    placeholder="Paste your configuration here..."></textarea>
+
+          <div class="cs-actions">
+
+            <button id="exampleBtn"
+                    type="button"
+                    class="cs-btn cs-secondary">
+
+              <i class="bi bi-lightbulb"></i>
+              Load Example
+
+            </button>
+
+            <button id="formatBtn"
+                    type="button"
+                    class="cs-btn cs-secondary">
+
+              <i class="bi bi-braces"></i>
+              Format JSON
+
+            </button>
+
+          </div>
+
+          <label class="cs-upload">
+
+            <i class="bi bi-upload"></i>
+
+            Load Configuration File
+
+            <input id="fileInput"
+                   type="file"
+                   accept=".json,.txt,.dockerfile"
+                   class="visually-hidden">
+
+          </label>
+
+        </div>
+
+        <!-- MANUAL SECURITY CHECKLIST -->
+
+        <div id="checklistPanel"
+             class="cs-checklist"
+             hidden></div>
+
+        <button id="analyzeBtn"
+                type="button"
+                class="cs-btn cs-primary cs-full">
+
+          <i class="bi bi-shield-check"></i>
+          Analyze Configuration
+
+        </button>
+
+        <div id="statusMessage"
+             class="cs-status"
+             role="status"
+             aria-live="polite">
+
+          Select a tool and enter a configuration.
+
+        </div>
+
+      </article>
+
+      <!-- RESULTS -->
+
+      <div class="cs-results">
+
+        <article class="cs-card">
+
+          <h3>
+            <i class="bi bi-bar-chart"></i>
+            Analysis Summary
+          </h3>
+
+          <div class="cs-severity-grid">
+
+            <div class="cs-stat critical">
+              <span>Critical</span>
+              <strong id="criticalCount">0</strong>
+            </div>
+
+            <div class="cs-stat high">
+              <span>High</span>
+              <strong id="highCount">0</strong>
+            </div>
+
+            <div class="cs-stat medium">
+              <span>Medium</span>
+              <strong id="mediumCount">0</strong>
+            </div>
+
+            <div class="cs-stat low">
+              <span>Low</span>
+              <strong id="lowCount">0</strong>
+            </div>
+
+            <div class="cs-stat info">
+              <span>Info</span>
+              <strong id="infoCount">0</strong>
+            </div>
+
+          </div>
+
+          <div id="analysisSummary"
+               class="cs-summary">
+
+            Run a security analysis to view findings.
+
+          </div>
+
+        </article>
+
+        <article class="cs-card">
+
+          <div class="cs-card-heading">
+
+            <h3>
+              <i class="bi bi-shield-exclamation"></i>
+              Security Findings
+            </h3>
+
+            <select id="severityFilter"
+                    aria-label="Filter findings by severity">
+
+              <option value="all">All Severities</option>
+              <option value="Critical">Critical</option>
+              <option value="High">High</option>
+              <option value="Medium">Medium</option>
+              <option value="Low">Low</option>
+              <option value="Info">Informational</option>
+
+            </select>
+
+          </div>
+
+          <div id="findingsList"
+               class="cs-findings">
+
+            <p class="cs-empty">
+              Security findings will appear here.
+            </p>
+
+          </div>
+
+        </article>
+
+        <!-- GENERATED OUTPUT -->
+
+        <article id="outputPanel"
+                 class="cs-card"
+                 hidden>
+
+          <h3>
+            <i class="bi bi-file-earmark-code"></i>
+            Generated Output
+          </h3>
+
+          <textarea id="generatedOutput"
+                    class="cs-editor"
+                    aria-label="Generated output"
+                    readonly></textarea>
+
+          <button id="copyOutputBtn"
+                  type="button"
+                  class="cs-btn cs-secondary cs-full">
+
+            <i class="bi bi-copy"></i>
+            Copy Generated Output
+
+          </button>
+
+        </article>
+
+        <article class="cs-card">
+
+          <h3>
+            <i class="bi bi-file-earmark-arrow-down"></i>
+            Export Report
+          </h3>
+
+          <p class="cs-muted">
+
+            Reports contain findings, affected configuration
+            locations, evidence and remediation recommendations.
+            Review the report before sharing.
+
+          </p>
+
+          <div class="cs-actions">
+
+            <button id="copyReportBtn"
+                    type="button"
+                    class="cs-btn cs-secondary"
+                    disabled>
+
+              <i class="bi bi-copy"></i>
+              Copy Report
+
+            </button>
+
+            <button id="downloadReportBtn"
+                    type="button"
+                    class="cs-btn cs-primary"
+                    disabled>
+
+              <i class="bi bi-download"></i>
+              Download JSON
+
+            </button>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </div>
+
+    <!-- PRIVACY NOTICE -->
+
+    <div class="cs-notice">
+
+      <i class="bi bi-shield-lock"></i>
+
+      <div>
+
+        <strong>Local Configuration Analysis</strong>
+
+        <p>
+
+          The analysis engine processes configurations in your
+          browser without connecting to cloud accounts.
+          Do not paste production secrets, access keys,
+          confidential Terraform plans or sensitive customer data.
+
+          Reports represent selected configuration checks,
+          not verified effective permissions, live reachability,
+          or complete compliance assessments.
+
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ABOUT -->
+
+  <section class="cs-about">
+
+    <div class="container">
+
+      <div class="cs-section-heading">
+
+        <h2>Built for Cloud Security Professionals</h2>
+
+        <p>
+
+          Practical utilities for cloud engineers,
+          security architects, DevOps teams and students.
+
+        </p>
+
+      </div>
+
+      <div class="cs-about-grid">
+
+        <article class="cs-card">
+
+          <i class="bi bi-cloud-check"></i>
+
+          <h3>Multi-Cloud Review</h3>
+
+          <p>
+
+            Review supported AWS, Azure and GCP
+            security configuration exports.
+
+          </p>
+
+        </article>
+
+        <article class="cs-card">
+
+          <i class="bi bi-code-slash"></i>
+
+          <h3>DevSecOps</h3>
+
+          <p>
+
+            Identify selected security risks in Terraform,
+            Kubernetes and Docker configurations.
+
+          </p>
+
+        </article>
+
+        <article class="cs-card">
+
+          <i class="bi bi-clipboard-data"></i>
+
+          <h3>Actionable Findings</h3>
+
+          <p>
+
+            Review potential risks, evidence and
+            remediation guidance in a structured report.
+
+          </p>
+
+        </article>
+
+      </div>
+
+      <p class="cs-disclaimer">
+
+        This free toolkit is not a certified compliance scanner.
+        A result with no findings does not guarantee a secure
+        configuration.
+
+      </p>
+
+    </div>
+
+  </section>
+
+</main>
+
+<!-- SHARED FOOTER -->
+
+<footer id="footer">
+
+  <div class="container py-4">
+
+    <strong>Nanobricks</strong>
+
+    <p>Technology Services &amp; Software Products</p>
+
+    <a href="/tools/">All Tools</a>
+    |
+    <a href="/privacy-policy/">Privacy Policy</a>
+    |
+    <a href="/terms/">Terms of Use</a>
+
+    <p class="mt-3 mb-0">
+      &copy; 2026 Nanobricks. All Rights Reserved.
+    </p>
+
+  </div>
+
+</footer>
+
+<!-- SHARED WEBSITE ENGINE -->
+
+<script src="/assets/js/main.js" defer></script>
+
+<!-- CLOUD SECURITY ENGINE -->
+
+<script src="./app.js" defer></script>
+
+</body>
+</html>

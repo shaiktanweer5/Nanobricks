@@ -130,6 +130,10 @@
         {
           label: "IT Utilities",
           href: "/tools/it-utilities/"
+        },
+        {
+          label: "Cloud Security Tools",
+          href: "/tools/cloud-security/"
         }
 
       ]
