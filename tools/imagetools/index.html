@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    />
+    <title>Nanobricks Image Tools | Resize, Compress & Convert Images</title>
+    <meta
+        name="description"
+        content="Nanobricks Image Tools helps you resize, compress and convert images directly in your browser."
+    />
+
+    <link rel="stylesheet" href="/assets/css/style.css" />
+    <link rel="stylesheet" href="/assets/css/header.css" />
+    <link rel="stylesheet" href="/assets/css/footer.css" />
+    <link rel="stylesheet" href="./style.css" />
+
+    <script src="/assets/js/main.js" defer></script>
+    <script src="./app.js" defer></script>
+</head>
+<body>
+    <main class="image-tools-page">
+        <section class="image-tools-hero">
+            <div class="image-tools-container">
+                <div class="image-tools-badge">
+                    Free Utility • v1.0.0
+                </div>
+
+                <h1 class="image-tools-title">
+                    Nanobricks Image Tools
+                </h1>
+
+                <p class="image-tools-subtitle">
+                    Resize, compress and convert images directly in your browser.
+                    No upload to third-party servers, no complicated steps.
+                </p>
+
+                <div class="image-tools-feature-row">
+                    <span class="image-tools-pill">Resize</span>
+                    <span class="image-tools-pill">Compress</span>
+                    <span class="image-tools-pill">Convert</span>
+                    <span class="image-tools-pill">Preview</span>
+                    <span class="image-tools-pill">Download</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="image-tools-workspace">
+            <div class="image-tools-container">
+                <div class="image-tools-grid">
+                    <aside class="image-tools-panel">
+                        <div class="tool-card">
+                            <div class="tool-card-head">
+                                <h2>Upload Image</h2>
+                                <p>Select a JPG, PNG or WEBP image.</p>
+                            </div>
+
+                            <label class="drop-zone" id="drop-zone" for="image-input">
+                                <input
+                                    id="image-input"
+                                    type="file"
+                                    accept="image/png,image/jpeg,image/webp"
+                                    hidden
+                                />
+                                <div class="drop-zone-icon">🖼️</div>
+                                <strong>Click to choose an image</strong>
+                                <span>or drag and drop it here</span>
+                            </label>
+
+                            <div class="file-summary" id="file-summary">
+                                <div class="summary-row">
+                                    <span>File</span>
+                                    <strong id="original-file-name">No file selected</strong>
+                                </div>
+                                <div class="summary-row">
+                                    <span>Type</span>
+                                    <strong id="original-file-type">-</strong>
+                                </div>
+                                <div class="summary-row">
+                                    <span>Size</span>
+                                    <strong id="original-file-size">-</strong>
+                                </div>
+                                <div class="summary-row">
+                                    <span>Dimensions</span>
+                                    <strong id="original-dimensions">-</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tool-card">
+                            <div class="tool-card-head">
+                                <h2>Image Controls</h2>
+                                <p>Adjust resize, format and quality settings.</p>
+                            </div>
+
+                            <div class="control-grid">
+                                <div class="control-field">
+                                    <label for="width-input">Width (px)</label>
+                                    <input
+                                        id="width-input"
+                                        type="number"
+                                        min="1"
+                                        placeholder="Width"
+                                    />
+                                </div>
+
+                                <div class="control-field">
+                                    <label for="height-input">Height (px)</label>
+                                    <input
+                                        id="height-input"
+                                        type="number"
+                                        min="1"
+                                        placeholder="Height"
+                                    />
+                                </div>
+
+                                <div class="control-field full-width checkbox-field">
+                                    <label class="checkbox-label">
+                                        <input
+                                            id="keep-ratio"
+                                            type="checkbox"
+                                            checked
+                                        />
+                                        <span>Keep aspect ratio</span>
+                                    </label>
+                                </div>
+
+                                <div class="control-field">
+                                    <label for="format-select">Output format</label>
+                                    <select id="format-select">
+                                        <option value="image/jpeg">JPG</option>
+                                        <option value="image/png">PNG</option>
+                                        <option value="image/webp">WEBP</option>
+                                    </select>
+                                </div>
+
+                                <div class="control-field">
+                                    <label for="quality-input">
+                                        Quality
+                                        <span id="quality-value">85%</span>
+                                    </label>
+                                    <input
+                                        id="quality-input"
+                                        type="range"
+                                        min="10"
+                                        max="100"
+                                        step="1"
+                                        value="85"
+                                    />
+                                </div>
+
+                                <div class="control-field full-width checkbox-field">
+                                    <label class="checkbox-label">
+                                        <input
+                                            id="grayscale-toggle"
+                                            type="checkbox"
+                                        />
+                                        <span>Apply grayscale filter</span>
+                                    </label>
+                                </div>
+
+                                <div class="control-field full-width">
+                                    <label for="output-name">Output file name</label>
+                                    <input
+                                        id="output-name"
+                                        type="text"
+                                        placeholder="processed-image"
+                                    />
+                                </div>
+                            </div>
+
+                            <div class="action-row">
+                                <button class="btn btn-outline" id="reset-btn" type="button">
+                                    Reset
+                                </button>
+                                <button class="btn btn-primary" id="process-btn" type="button">
+                                    Process Image
+                                </button>
+                            </div>
+
+                            <div class="status-box" id="status-box">
+                                Upload an image to begin.
+                            </div>
+                        </div>
+                    </aside>
+
+                    <section class="image-tools-panel preview-panel">
+                        <div class="tool-card">
+                            <div class="tool-card-head">
+                                <h2>Preview & Results</h2>
+                                <p>Compare original and processed image output.</p>
+                            </div>
+
+                            <div class="preview-grid">
+                                <div class="preview-card">
+                                    <h3>Original</h3>
+                                    <div class="preview-frame">
+                                        <img
+                                            id="original-preview"
+                                            alt="Original preview"
+                                        />
+                                        <div class="preview-placeholder" id="original-placeholder">
+                                            Original image preview will appear here.
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="preview-card">
+                                    <h3>Processed</h3>
+                                    <div class="preview-frame">
+                                        <img
+                                            id="processed-preview"
+                                            alt="Processed preview"
+                                        />
+                                        <div class="preview-placeholder" id="processed-placeholder">
+                                            Processed image preview will appear here.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="result-grid">
+                                <div class="result-box">
+                                    <span>Output File Size</span>
+                                    <strong id="output-file-size">-</strong>
+                                </div>
+
+                                <div class="result-box">
+                                    <span>Output Dimensions</span>
+                                    <strong id="output-dimensions">-</strong>
+                                </div>
+
+                                <div class="result-box">
+                                    <span>Compression Savings</span>
+                                    <strong id="output-savings">-</strong>
+                                </div>
+                            </div>
+
+                            <div class="download-row">
+                                <button class="btn btn-success" id="download-btn" type="button" disabled>
+                                    Download Processed Image
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="tool-card note-card">
+                            <div class="tool-card-head">
+                                <h2>Included in this version</h2>
+                            </div>
+
+                            <ul class="feature-list">
+                                <li>Resize images by width and height</li>
+                                <li>Compress images using browser-based quality control</li>
+                                <li>Convert output to JPG, PNG or WEBP</li>
+                                <li>Optional grayscale transformation</li>
+                                <li>Preview original and final result before download</li>
+                            </ul>
+
+                            <p class="tool-note">
+                                Next version we can add crop, rotate, watermark, image-to-PDF,
+                                and multiple-image batch processing.
+                            </p>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
