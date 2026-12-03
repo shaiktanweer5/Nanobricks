@@ -1290,3 +1290,30 @@
   }
 
 })();
+
+
+/* NANOBRICKS SHARED FOOTER LOADER */
+
+(function () {
+
+  "use strict";
+
+  if (
+    document.getElementById(
+      "nanobricks-shared-footer-script"
+    )
+  ) {
+    return;
+  }
+
+  const script = document.createElement("script");
+
+  script.id = "nanobricks-shared-footer-script";
+
+  script.src = "/assets/js/footer.js?v=1.0.0";
+
+  script.async = true;
+
+  document.head.appendChild(script);
+
+})();
