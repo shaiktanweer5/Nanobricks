@@ -32,7 +32,7 @@ developers and students.
 | Product | Version | Utilities |
 | --- | --- | --- |
 | Windows Endpoint Assessment | Free | 1 |
-| Endpoint360 | Free v0.7.0 | 1 |
+| Endpoint360 | Free v0.8.0 | 1 |
 | Threat360 | Free v1.0.0 | 1 |
 | PDF Tools | Free | 11 |
 | Image Tools | Free v1.1.0 | 15 |
