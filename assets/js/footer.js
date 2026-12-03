@@ -125,6 +125,11 @@
         {
           label: "PDF Tools",
           href: "/tools/pdf/"
+        },
+
+        {
+          label: "Image Tools",
+          href: "/tools/imagetools/"
         }
 
       ]

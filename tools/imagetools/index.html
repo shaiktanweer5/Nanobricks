@@ -1,272 +1,867 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8" />
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    />
-    <title>Nanobricks Image Tools | Resize, Compress & Convert Images</title>
-    <meta
-        name="description"
-        content="Nanobricks Image Tools helps you resize, compress and convert images directly in your browser."
-    />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
-    <link rel="stylesheet" href="/assets/css/style.css" />
-    <link rel="stylesheet" href="/assets/css/header.css" />
-    <link rel="stylesheet" href="/assets/css/footer.css" />
-    <link rel="stylesheet" href="./style.css" />
+  <title>Free Image Tools | Compress, Resize, Convert & Edit | Nanobricks</title>
 
-    <script src="/assets/js/main.js" defer></script>
-    <script src="./app.js" defer></script>
+  <meta name="description"
+        content="Free online image tools from Nanobricks. Compress, resize, crop, rotate, convert, watermark and edit images privately in your browser.">
+
+  <meta name="robots" content="index, follow">
+
+  <link rel="canonical"
+        href="https://www.nanobricks.in/tools/imagetools/">
+
+  <meta property="og:title" content="Nanobricks Free Image Tools">
+  <meta property="og:description"
+        content="Free browser-based image editing and conversion utilities.">
+  <meta property="og:type" content="website">
+  <meta property="og:url"
+        content="https://www.nanobricks.in/tools/imagetools/">
+  <meta property="og:image"
+        content="https://www.nanobricks.in/assets/img/nano-log.png">
+
+  <link rel="icon" href="/assets/img/nano-log.png">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+        rel="stylesheet">
+
+  <link href="/assets/css/style.css" rel="stylesheet">
+
+  <link href="./style.css" rel="stylesheet">
+
+  <!-- Google Analytics -->
+
+  <script async
+          src="https://www.googletagmanager.com/gtag/js?id=G-MSKW1ESHK7">
+  </script>
+
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+
+    gtag("js", new Date());
+    gtag("config", "G-MSKW1ESHK7");
+  </script>
+
 </head>
-<body>
-    <main class="image-tools-page">
-        <section class="image-tools-hero">
-            <div class="image-tools-container">
-                <div class="image-tools-badge">
-                    Free Utility • v1.0.0
-                </div>
 
-                <h1 class="image-tools-title">
-                    Nanobricks Image Tools
-                </h1>
+<body class="image-tools-body">
 
-                <p class="image-tools-subtitle">
-                    Resize, compress and convert images directly in your browser.
-                    No upload to third-party servers, no complicated steps.
-                </p>
+<!-- Shared Nanobricks header -->
 
-                <div class="image-tools-feature-row">
-                    <span class="image-tools-pill">Resize</span>
-                    <span class="image-tools-pill">Compress</span>
-                    <span class="image-tools-pill">Convert</span>
-                    <span class="image-tools-pill">Preview</span>
-                    <span class="image-tools-pill">Download</span>
-                </div>
+<header id="header">
+
+  <div class="container d-flex align-items-center justify-content-between h-100">
+
+    <a href="/" class="fallback-brand">
+
+      <img src="/assets/img/nano-log.png"
+           alt=""
+           width="44">
+
+      <strong>Nanobricks</strong>
+
+    </a>
+
+    <nav class="fallback-navigation">
+      <a href="/">Home</a>
+      <a href="/tools/">All Tools</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+
+  </div>
+
+</header>
+
+<main class="image-tools-page">
+
+  <!-- HERO -->
+
+  <section class="image-hero">
+
+    <div class="container">
+
+      <div class="edition-label">
+        <i class="bi bi-image"></i>
+        FREE EDITION · v1.1.0
+      </div>
+
+      <h1>Nanobricks <span>Image Tools</span></h1>
+
+      <p>
+        Compress, resize, convert and edit your images
+        with free, fast and private browser-based utilities.
+      </p>
+
+      <div class="hero-features">
+
+        <span>
+          <i class="bi bi-shield-check"></i>
+          Local Processing
+        </span>
+
+        <span>
+          <i class="bi bi-cloud-slash"></i>
+          No Image Uploads to Servers
+        </span>
+
+        <span>
+          <i class="bi bi-grid"></i>
+          15 Image Utilities
+        </span>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- TOOL SELECTION -->
+
+  <section class="container tool-selection">
+
+    <div class="section-heading">
+
+      <h2>Choose an Image Tool</h2>
+
+      <p>Select a utility to get started.</p>
+
+    </div>
+
+    <div id="toolGrid" class="tool-grid"></div>
+
+  </section>
+
+  <!-- IMAGE WORKSPACE -->
+
+  <section id="workspace"
+           class="container image-workspace">
+
+    <div class="workspace-heading">
+
+      <div>
+        <h2 id="activeToolTitle">Image Compressor</h2>
+        <p id="activeToolDescription">
+          Reduce image file size using quality controls.
+        </p>
+      </div>
+
+      <button id="resetBtn"
+              class="image-btn secondary-btn"
+              type="button">
+
+        <i class="bi bi-arrow-counterclockwise"></i>
+        Reset
+
+      </button>
+
+    </div>
+
+    <div class="workspace-grid">
+
+      <!-- LEFT SIDE -->
+
+      <div class="control-panel">
+
+        <article class="image-card">
+
+          <h3>
+            <i class="bi bi-cloud-arrow-up"></i>
+            Upload Image
+          </h3>
+
+          <label id="dropZone"
+                 class="drop-zone"
+                 for="imageInput">
+
+            <i class="bi bi-image"></i>
+
+            <strong>Choose an image</strong>
+
+            <span>or drag and drop here</span>
+
+            <small>JPG, PNG, WebP · Maximum 20 MB</small>
+
+          </label>
+
+          <input id="imageInput"
+                 type="file"
+                 accept="image/jpeg,image/png,image/webp"
+                 class="visually-hidden">
+
+          <div class="file-info">
+
+            <div>
+              <span>File name</span>
+              <strong id="fileName">No file selected</strong>
             </div>
-        </section>
 
-        <section class="image-tools-workspace">
-            <div class="image-tools-container">
-                <div class="image-tools-grid">
-                    <aside class="image-tools-panel">
-                        <div class="tool-card">
-                            <div class="tool-card-head">
-                                <h2>Upload Image</h2>
-                                <p>Select a JPG, PNG or WEBP image.</p>
-                            </div>
-
-                            <label class="drop-zone" id="drop-zone" for="image-input">
-                                <input
-                                    id="image-input"
-                                    type="file"
-                                    accept="image/png,image/jpeg,image/webp"
-                                    hidden
-                                />
-                                <div class="drop-zone-icon">🖼️</div>
-                                <strong>Click to choose an image</strong>
-                                <span>or drag and drop it here</span>
-                            </label>
-
-                            <div class="file-summary" id="file-summary">
-                                <div class="summary-row">
-                                    <span>File</span>
-                                    <strong id="original-file-name">No file selected</strong>
-                                </div>
-                                <div class="summary-row">
-                                    <span>Type</span>
-                                    <strong id="original-file-type">-</strong>
-                                </div>
-                                <div class="summary-row">
-                                    <span>Size</span>
-                                    <strong id="original-file-size">-</strong>
-                                </div>
-                                <div class="summary-row">
-                                    <span>Dimensions</span>
-                                    <strong id="original-dimensions">-</strong>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="tool-card">
-                            <div class="tool-card-head">
-                                <h2>Image Controls</h2>
-                                <p>Adjust resize, format and quality settings.</p>
-                            </div>
-
-                            <div class="control-grid">
-                                <div class="control-field">
-                                    <label for="width-input">Width (px)</label>
-                                    <input
-                                        id="width-input"
-                                        type="number"
-                                        min="1"
-                                        placeholder="Width"
-                                    />
-                                </div>
-
-                                <div class="control-field">
-                                    <label for="height-input">Height (px)</label>
-                                    <input
-                                        id="height-input"
-                                        type="number"
-                                        min="1"
-                                        placeholder="Height"
-                                    />
-                                </div>
-
-                                <div class="control-field full-width checkbox-field">
-                                    <label class="checkbox-label">
-                                        <input
-                                            id="keep-ratio"
-                                            type="checkbox"
-                                            checked
-                                        />
-                                        <span>Keep aspect ratio</span>
-                                    </label>
-                                </div>
-
-                                <div class="control-field">
-                                    <label for="format-select">Output format</label>
-                                    <select id="format-select">
-                                        <option value="image/jpeg">JPG</option>
-                                        <option value="image/png">PNG</option>
-                                        <option value="image/webp">WEBP</option>
-                                    </select>
-                                </div>
-
-                                <div class="control-field">
-                                    <label for="quality-input">
-                                        Quality
-                                        <span id="quality-value">85%</span>
-                                    </label>
-                                    <input
-                                        id="quality-input"
-                                        type="range"
-                                        min="10"
-                                        max="100"
-                                        step="1"
-                                        value="85"
-                                    />
-                                </div>
-
-                                <div class="control-field full-width checkbox-field">
-                                    <label class="checkbox-label">
-                                        <input
-                                            id="grayscale-toggle"
-                                            type="checkbox"
-                                        />
-                                        <span>Apply grayscale filter</span>
-                                    </label>
-                                </div>
-
-                                <div class="control-field full-width">
-                                    <label for="output-name">Output file name</label>
-                                    <input
-                                        id="output-name"
-                                        type="text"
-                                        placeholder="processed-image"
-                                    />
-                                </div>
-                            </div>
-
-                            <div class="action-row">
-                                <button class="btn btn-outline" id="reset-btn" type="button">
-                                    Reset
-                                </button>
-                                <button class="btn btn-primary" id="process-btn" type="button">
-                                    Process Image
-                                </button>
-                            </div>
-
-                            <div class="status-box" id="status-box">
-                                Upload an image to begin.
-                            </div>
-                        </div>
-                    </aside>
-
-                    <section class="image-tools-panel preview-panel">
-                        <div class="tool-card">
-                            <div class="tool-card-head">
-                                <h2>Preview & Results</h2>
-                                <p>Compare original and processed image output.</p>
-                            </div>
-
-                            <div class="preview-grid">
-                                <div class="preview-card">
-                                    <h3>Original</h3>
-                                    <div class="preview-frame">
-                                        <img
-                                            id="original-preview"
-                                            alt="Original preview"
-                                        />
-                                        <div class="preview-placeholder" id="original-placeholder">
-                                            Original image preview will appear here.
-                                        </div>
-                                    </div>
-                                </div>
-
-                                <div class="preview-card">
-                                    <h3>Processed</h3>
-                                    <div class="preview-frame">
-                                        <img
-                                            id="processed-preview"
-                                            alt="Processed preview"
-                                        />
-                                        <div class="preview-placeholder" id="processed-placeholder">
-                                            Processed image preview will appear here.
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="result-grid">
-                                <div class="result-box">
-                                    <span>Output File Size</span>
-                                    <strong id="output-file-size">-</strong>
-                                </div>
-
-                                <div class="result-box">
-                                    <span>Output Dimensions</span>
-                                    <strong id="output-dimensions">-</strong>
-                                </div>
-
-                                <div class="result-box">
-                                    <span>Compression Savings</span>
-                                    <strong id="output-savings">-</strong>
-                                </div>
-                            </div>
-
-                            <div class="download-row">
-                                <button class="btn btn-success" id="download-btn" type="button" disabled>
-                                    Download Processed Image
-                                </button>
-                            </div>
-                        </div>
-
-                        <div class="tool-card note-card">
-                            <div class="tool-card-head">
-                                <h2>Included in this version</h2>
-                            </div>
-
-                            <ul class="feature-list">
-                                <li>Resize images by width and height</li>
-                                <li>Compress images using browser-based quality control</li>
-                                <li>Convert output to JPG, PNG or WEBP</li>
-                                <li>Optional grayscale transformation</li>
-                                <li>Preview original and final result before download</li>
-                            </ul>
-
-                            <p class="tool-note">
-                                Next version we can add crop, rotate, watermark, image-to-PDF,
-                                and multiple-image batch processing.
-                            </p>
-                        </div>
-                    </section>
-                </div>
+            <div>
+              <span>Format</span>
+              <strong id="fileType">—</strong>
             </div>
-        </section>
-    </main>
+
+            <div>
+              <span>File size</span>
+              <strong id="fileSize">—</strong>
+            </div>
+
+            <div>
+              <span>Dimensions</span>
+              <strong id="fileDimensions">—</strong>
+            </div>
+
+          </div>
+
+        </article>
+
+        <!-- SETTINGS -->
+
+        <article class="image-card">
+
+          <h3>
+            <i class="bi bi-sliders"></i>
+            Tool Settings
+          </h3>
+
+          <!-- RESIZE -->
+
+          <div id="resizeSettings"
+               class="setting-group"
+               hidden>
+
+            <div class="field-grid">
+
+              <label>
+                Width (px)
+                <input id="widthInput"
+                       type="number"
+                       min="1"
+                       max="6000">
+              </label>
+
+              <label>
+                Height (px)
+                <input id="heightInput"
+                       type="number"
+                       min="1"
+                       max="6000">
+              </label>
+
+            </div>
+
+            <label class="check-label">
+
+              <input id="keepRatio"
+                     type="checkbox"
+                     checked>
+
+              Keep aspect ratio
+
+            </label>
+
+          </div>
+
+          <!-- CROP -->
+
+          <div id="cropSettings"
+               class="setting-group"
+               hidden>
+
+            <div class="field-grid">
+
+              <label>
+                Left / X
+                <input id="cropX"
+                       type="number"
+                       min="0"
+                       value="0">
+              </label>
+
+              <label>
+                Top / Y
+                <input id="cropY"
+                       type="number"
+                       min="0"
+                       value="0">
+              </label>
+
+              <label>
+                Crop width
+                <input id="cropWidth"
+                       type="number"
+                       min="1">
+              </label>
+
+              <label>
+                Crop height
+                <input id="cropHeight"
+                       type="number"
+                       min="1">
+              </label>
+
+            </div>
+
+            <small>
+              Enter the starting coordinates and crop dimensions in pixels.
+            </small>
+
+          </div>
+
+          <!-- ROTATE -->
+
+          <div id="rotateSettings"
+               class="setting-group"
+               hidden>
+
+            <label>
+              Rotation angle
+
+              <select id="rotationAngle">
+                <option value="90">90° clockwise</option>
+                <option value="180">180°</option>
+                <option value="270">270° clockwise</option>
+              </select>
+
+            </label>
+
+          </div>
+
+          <!-- FLIP -->
+
+          <div id="flipSettings"
+               class="setting-group"
+               hidden>
+
+            <label>
+              Flip direction
+
+              <select id="flipDirection">
+
+                <option value="horizontal">
+                  Horizontal
+                </option>
+
+                <option value="vertical">
+                  Vertical
+                </option>
+
+                <option value="both">
+                  Both directions
+                </option>
+
+              </select>
+
+            </label>
+
+          </div>
+
+          <!-- WATERMARK -->
+
+          <div id="watermarkSettings"
+               class="setting-group"
+               hidden>
+
+            <label>
+              Watermark text
+
+              <input id="watermarkText"
+                     type="text"
+                     maxlength="100"
+                     value="Nanobricks">
+
+            </label>
+
+            <div class="field-grid">
+
+              <label>
+                Text color
+
+                <input id="watermarkColor"
+                       type="color"
+                       value="#ffffff">
+
+              </label>
+
+              <label>
+                Font size (px)
+
+                <input id="watermarkSize"
+                       type="number"
+                       min="8"
+                       max="500"
+                       value="32">
+
+              </label>
+
+            </div>
+
+            <label>
+              Position
+
+              <select id="watermarkPosition">
+
+                <option value="bottom-right">Bottom right</option>
+                <option value="bottom-left">Bottom left</option>
+                <option value="top-right">Top right</option>
+                <option value="top-left">Top left</option>
+                <option value="center">Center</option>
+
+              </select>
+
+            </label>
+
+            <label>
+              Opacity
+
+              <input id="watermarkOpacity"
+                     type="range"
+                     min="10"
+                     max="100"
+                     value="70">
+
+            </label>
+
+          </div>
+
+          <!-- PASSPORT PHOTO -->
+
+          <div id="passportSettings"
+               class="setting-group"
+               hidden>
+
+            <label>
+              Photo dimensions
+
+              <select id="passportSize">
+
+                <option value="413,531">
+                  35 × 45 mm — 300 DPI equivalent
+                </option>
+
+                <option value="600,600">
+                  2 × 2 inches — 300 pixels/inch
+                </option>
+
+                <option value="600,800">
+                  600 × 800 pixels
+                </option>
+
+              </select>
+
+            </label>
+
+            <small>
+              Automatically center-crops and resizes the image.
+              Verify official photo requirements before submitting.
+              This tool does not change the background or certify passport compliance.
+            </small>
+
+          </div>
+
+          <!-- OUTPUT OPTIONS -->
+
+          <div id="outputSettings"
+               class="setting-group">
+
+            <label>
+              Output format
+
+              <select id="outputFormat">
+
+                <option value="image/jpeg">JPG</option>
+                <option value="image/png">PNG</option>
+                <option value="image/webp">WebP</option>
+
+              </select>
+
+            </label>
+
+            <div id="qualityGroup">
+
+              <label for="qualityInput">
+                Image quality:
+                <strong id="qualityValue">85%</strong>
+              </label>
+
+              <input id="qualityInput"
+                     type="range"
+                     min="10"
+                     max="100"
+                     value="85">
+
+              <small>
+                Quality adjustment applies to JPG and WebP.
+              </small>
+
+            </div>
+
+            <label class="check-label">
+
+              <input id="grayscaleInput"
+                     type="checkbox">
+
+              Apply grayscale filter
+
+            </label>
+
+            <label>
+              Output file name
+
+              <input id="outputName"
+                     type="text"
+                     maxlength="100"
+                     value="nanobricks-image">
+
+            </label>
+
+          </div>
+
+          <div id="toolHint" class="tool-hint"></div>
+
+          <button id="processBtn"
+                  class="image-btn primary-btn full-btn"
+                  type="button"
+                  disabled>
+
+            <i class="bi bi-gear"></i>
+            Process Image
+
+          </button>
+
+          <div id="statusMessage"
+               class="status-message"
+               role="status"
+               aria-live="polite">
+
+            Upload an image to begin.
+
+          </div>
+
+        </article>
+
+      </div>
+
+      <!-- RIGHT SIDE -->
+
+      <div class="preview-panel">
+
+        <article class="image-card">
+
+          <h3>
+            <i class="bi bi-eye"></i>
+            Preview & Results
+          </h3>
+
+          <div class="preview-grid">
+
+            <div class="preview-card">
+
+              <h4>Original Image</h4>
+
+              <div class="preview-frame">
+
+                <img id="originalPreview"
+                     alt="Original image"
+                     hidden>
+
+                <span id="originalPlaceholder">
+                  Original image preview
+                </span>
+
+              </div>
+
+            </div>
+
+            <div class="preview-card">
+
+              <h4>Processed Image</h4>
+
+              <div class="preview-frame">
+
+                <img id="processedPreview"
+                     alt="Processed image"
+                     hidden>
+
+                <span id="processedPlaceholder">
+                  Processed image preview
+                </span>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="result-grid">
+
+            <div class="result-card">
+
+              <span>Output Size</span>
+
+              <strong id="outputSize">—</strong>
+
+            </div>
+
+            <div class="result-card">
+
+              <span>Dimensions</span>
+
+              <strong id="outputDimensions">—</strong>
+
+            </div>
+
+            <div class="result-card">
+
+              <span>Size Change</span>
+
+              <strong id="outputSavings">—</strong>
+
+            </div>
+
+          </div>
+
+          <button id="downloadBtn"
+                  class="image-btn primary-btn full-btn"
+                  type="button"
+                  disabled>
+
+            <i class="bi bi-download"></i>
+            Download Image
+
+          </button>
+
+        </article>
+
+        <!-- METADATA -->
+
+        <article id="metadataPanel"
+                 class="image-card"
+                 hidden>
+
+          <h3>
+            <i class="bi bi-info-circle"></i>
+            Basic Image Metadata
+          </h3>
+
+          <pre id="metadataResult"
+               class="text-result"></pre>
+
+          <p class="small-note">
+            Displays browser-accessible file information.
+            Embedded EXIF, camera and GPS tags are not parsed.
+          </p>
+
+        </article>
+
+        <!-- BASE64 -->
+
+        <article id="base64Panel"
+                 class="image-card"
+                 hidden>
+
+          <h3>
+            <i class="bi bi-code-slash"></i>
+            Base64 Result
+          </h3>
+
+          <textarea id="base64Result"
+                    rows="8"
+                    readonly></textarea>
+
+          <button id="copyBase64"
+                  class="image-btn secondary-btn full-btn"
+                  type="button">
+
+            <i class="bi bi-copy"></i>
+            Copy Base64 Data URL
+
+          </button>
+
+        </article>
+
+        <!-- COLOR PICKER -->
+
+        <article id="colorPanel"
+                 class="image-card"
+                 hidden>
+
+          <h3>
+            <i class="bi bi-eyedropper"></i>
+            Image Color Picker
+          </h3>
+
+          <p>Click any point on the image to select its color.</p>
+
+          <canvas id="colorCanvas"></canvas>
+
+          <div class="color-result">
+
+            <div id="colorSwatch"></div>
+
+            <div>
+
+              <strong id="hexColor">#000000</strong>
+
+              <p id="rgbColor">RGB(0, 0, 0)</p>
+
+            </div>
+
+            <button id="copyColor"
+                    class="image-btn secondary-btn"
+                    type="button">
+
+              Copy HEX
+
+            </button>
+
+          </div>
+
+        </article>
+
+        <!-- PRIVACY -->
+
+        <article class="image-card privacy-card">
+
+          <i class="bi bi-shield-check"></i>
+
+          <div>
+
+            <h4>Your images stay on your device</h4>
+
+            <p>
+              Image processing is performed using your browser.
+              Image contents are not sent to our servers.
+            </p>
+
+          </div>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ABOUT -->
+
+  <section class="image-about">
+
+    <div class="container">
+
+      <div class="section-heading">
+
+        <h2>Free Online Image Utilities</h2>
+
+        <p>
+          Practical tools for students, professionals,
+          developers and businesses.
+        </p>
+
+      </div>
+
+      <div class="about-grid">
+
+        <article class="image-card">
+
+          <i class="bi bi-lightning-charge"></i>
+
+          <h3>Fast Processing</h3>
+
+          <p>
+            Process supported image formats directly
+            using browser technology.
+          </p>
+
+        </article>
+
+        <article class="image-card">
+
+          <i class="bi bi-lock"></i>
+
+          <h3>Privacy Focused</h3>
+
+          <p>
+            No image processing accounts or remote
+            image processing services required.
+          </p>
+
+        </article>
+
+        <article class="image-card">
+
+          <i class="bi bi-phone"></i>
+
+          <h3>Mobile Friendly</h3>
+
+          <p>
+            Use the utilities on supported desktop
+            and mobile browsers.
+          </p>
+
+        </article>
+
+      </div>
+
+      <p class="small-note text-center mt-4">
+
+        Images are processed as still images.
+        Compression results vary by image and output format.
+        Canvas re-encoding generally removes original embedded
+        metadata, but is not a forensic sanitization guarantee.
+
+      </p>
+
+    </div>
+
+  </section>
+
+</main>
+
+<!-- Shared Nanobricks footer -->
+
+<footer id="footer">
+
+  <div class="container py-4">
+
+    <strong>Nanobricks</strong>
+
+    <p>Technology Services & Software Products</p>
+
+    <a href="/tools/">All Tools</a>
+    |
+    <a href="/privacy-policy/">Privacy Policy</a>
+    |
+    <a href="/terms/">Terms of Use</a>
+
+    <p class="mt-3 mb-0">
+      &copy; 2026 Nanobricks. All Rights Reserved.
+    </p>
+
+  </div>
+
+</footer>
+
+<!-- Existing shared header and footer engine -->
+
+<script src="/assets/js/main.js" defer></script>
+
+<!-- Image processing engine -->
+
+<script src="./app.js" defer></script>
+
 </body>
+
 </html>
