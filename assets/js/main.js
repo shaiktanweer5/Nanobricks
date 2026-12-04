@@ -19,7 +19,7 @@
      ======================================================== */
 
   const HEADER_STYLESHEET =
-    "/assets/css/header.css?v=1.0.0";
+      "/assets/css/header.css?v=1.1.0";
 
   const MOBILE_BREAKPOINT =
     "(max-width: 1199px)";
@@ -1078,7 +1078,7 @@
     "nanobricks-shared-footer-script";
 
   script.src =
-    "/assets/js/footer.js?v=1.0.0";
+    "/assets/js/footer.js?v=1.1.0";
 
   script.async = true;
 
