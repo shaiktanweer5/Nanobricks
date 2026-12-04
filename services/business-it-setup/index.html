@@ -1,1703 +1,990 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="index, follow">
-
-  <title>
-    Business IT Setup Services | Nanobricks
-  </title>
-
-  <meta name="description"
-        content="Nanobricks provides business IT setup services including laptops, desktops, user accounts, Microsoft 365, Google Workspace, cloud setup, networking, backups and security configuration in Hyderabad.">
-
-  <link rel="canonical"
-        href="https://www.nanobricks.in/services/business-it-setup/">
-
-  <meta property="og:title"
-        content="Business IT Setup Services | Nanobricks">
-
-  <meta property="og:description"
-        content="Practical IT setup services for new offices, startups and growing businesses including devices, business email, cloud, networking, backups and security.">
-
-  <meta property="og:type"
-        content="website">
-
-  <meta property="og:url"
-        content="https://www.nanobricks.in/services/business-it-setup/">
-
-  <link href="/assets/img/nano-log.png"
-        rel="icon">
-
-  <link href="/assets/img/nano-log.png"
-        rel="apple-touch-icon">
-
-  <link
-    href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,600,600i,700,700i"
-    rel="stylesheet">
-
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-    rel="stylesheet">
-
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
-    rel="stylesheet">
-
-  <link
-    href="/assets/css/style.css"
-    rel="stylesheet">
-
-  <style>
-
-    .service-hero {
-      margin-top: 72px;
-      padding: 100px 0 80px;
-      background: linear-gradient(135deg,#f8fbf8,#f3f8ff);
-      border-bottom: 1px solid #e7ece9;
-    }
-
-    .service-hero h1 {
-      font-size: 48px;
-      font-weight: 700;
-      color: #25372b;
-      margin-bottom: 18px;
-    }
-
-    .service-hero p {
-      font-size: 20px;
-      color: #647168;
-      line-height: 1.7;
-      max-width: 800px;
-    }
-
-    .service-label {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      color: #2fa93a;
-      font-weight: 700;
-      text-transform: uppercase;
-      font-size: 14px;
-      margin-bottom: 18px;
-    }
-
-    .hero-icon {
-      width: 180px;
-      height: 180px;
-      margin: auto;
-      background: #ffffff;
-      border-radius: 30px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 18px 60px rgba(0,0,0,.08);
-    }
-
-    .hero-icon i {
-      font-size: 75px;
-      color: #33bc3b;
-    }
-
-    .service-section {
-      padding: 80px 0;
-    }
-
-    .service-section.alt {
-      background: #f8faf9;
-    }
-
-    .service-card {
-      background: #ffffff;
-      border: 1px solid #e6ece7;
-      border-radius: 14px;
-      padding: 30px;
-      height: 100%;
-      box-shadow: 0 8px 28px rgba(0,0,0,.04);
-      transition: .25s ease;
-    }
-
-    .service-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 16px 35px rgba(0,0,0,.07);
-    }
-
-    .service-icon {
-      width: 52px;
-      height: 52px;
-      border-radius: 12px;
-      background: #eff9f0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 20px;
-    }
-
-    .service-icon i {
-      color: #2fa93a;
-      font-size: 26px;
-    }
-
-    .service-card h3 {
-      font-size: 20px;
-      font-weight: 700;
-      color: #25372b;
-      margin-bottom: 12px;
-    }
-
-    .service-card p {
-      color: #647168;
-      line-height: 1.7;
-      margin-bottom: 0;
-    }
-
-    .check-list {
-      list-style: none;
-      padding: 0;
-      margin-bottom: 0;
-    }
-
-    .check-list li {
-      position: relative;
-      padding-left: 30px;
-      margin-bottom: 14px;
-      color: #647168;
-      line-height: 1.6;
-    }
-
-    .check-list li:last-child {
-      margin-bottom: 0;
-    }
-
-    .check-list li::before {
-      content: "✓";
-      position: absolute;
-      left: 0;
-      color: #2fa93a;
-      font-weight: 700;
-    }
-
-    .process-card {
-      background: #ffffff;
-      border: 1px solid #e6ece7;
-      border-radius: 14px;
-      padding: 28px;
-      height: 100%;
-      text-align: center;
-    }
-
-    .process-card span {
-      color: #33bc3b;
-      font-weight: 700;
-      font-size: 14px;
-    }
-
-    .process-card h3 {
-      margin-top: 10px;
-      font-size: 20px;
-      font-weight: 700;
-      color: #25372b;
-    }
-
-    .process-card p {
-      color: #647168;
-      line-height: 1.7;
-      margin-bottom: 0;
-    }
-
-    .case-study-box {
-      background: #ffffff;
-      border: 1px solid #e6ece7;
-      border-radius: 18px;
-      padding: 38px;
-      box-shadow: 0 12px 36px rgba(0,0,0,.05);
-    }
-
-    .case-study-label {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      color: #2fa93a;
-      font-size: 13px;
-      text-transform: uppercase;
-      font-weight: 700;
-      letter-spacing: .4px;
-      margin-bottom: 14px;
-    }
-
-    .case-study-box h2 {
-      color: #25372b;
-      font-weight: 700;
-      margin-bottom: 16px;
-    }
-
-    .case-study-box p {
-      color: #647168;
-      line-height: 1.75;
-    }
-
-    .case-highlight {
-      background: #f8faf9;
-      border: 1px solid #e6ece7;
-      border-radius: 14px;
-      padding: 26px;
-      height: 100%;
-    }
-
-    .case-highlight h4 {
-      color: #25372b;
-      font-weight: 700;
-      margin-bottom: 18px;
-      font-size: 18px;
-    }
-
-    .case-highlight p {
-      margin-bottom: 11px;
-      color: #5e6d63;
-    }
-
-    .case-highlight p:last-child {
-      margin-bottom: 0;
-    }
-
-    .case-highlight i {
-      color: #33bc3b;
-      margin-right: 8px;
-    }
-
-    .next-step-box {
-      background: #f8faf9;
-      border: 1px solid #e6ece7;
-      border-radius: 16px;
-      padding: 32px;
-    }
-
-    .next-step-box h3 {
-      color: #25372b;
-      font-weight: 700;
-      font-size: 22px;
-      margin-bottom: 12px;
-    }
-
-    .next-step-box p {
-      color: #647168;
-      line-height: 1.7;
-      margin-bottom: 20px;
-    }
-
-    .service-cta {
-      background: #1f6f2b;
-      color: #ffffff;
-      padding: 80px 0;
-    }
-
-    .service-cta h2 {
-      color: #ffffff;
-      font-weight: 700;
-    }
-
-    .service-cta p {
-      color: rgba(255,255,255,.88);
-      font-size: 18px;
-    }
-
-
-    /* PREMIUM COMPACT FOOTER */
-
-    .footer-premium {
-      background: #0d1726;
-      color: #cbd5e1;
-      padding: 46px 0 18px;
-    }
-
-    .footer-brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-      color: #ffffff;
-      text-decoration: none;
-      margin-bottom: 16px;
-    }
-
-    .footer-brand:hover {
-      color: #ffffff;
-    }
-
-    .footer-logo {
-      width: 42px;
-      height: 42px;
-      object-fit: contain;
-      background: #ffffff;
-      border-radius: 10px;
-      padding: 5px;
-    }
-
-    .footer-brand span {
-      font-family: "Raleway", sans-serif;
-      font-size: 23px;
-      font-weight: 700;
-    }
-
-    .footer-description {
-      max-width: 340px;
-      color: #94a3b8;
-      line-height: 1.7;
-      font-size: 14px;
-      margin-bottom: 18px;
-    }
-
-    .footer-social a {
-      width: 36px;
-      height: 36px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      border: 1px solid rgba(255,255,255,.10);
-      background: rgba(255,255,255,.04);
-      color: #e2e8f0;
-      border-radius: 9px;
-      text-decoration: none;
-      transition: .2s ease;
-    }
-
-    .footer-social a:hover {
-      background: #1f6f2b;
-      border-color: #1f6f2b;
-      color: #ffffff;
-    }
-
-    .footer-heading {
-      color: #ffffff;
-      font-size: 15px;
-      font-weight: 700;
-      margin: 4px 0 17px;
-    }
-
-    .footer-links-grid {
-      display: grid;
-      grid-template-columns: repeat(2,minmax(0,1fr));
-      gap: 10px 24px;
-    }
-
-    .footer-links-grid a {
-      color: #aeb9c8;
-      text-decoration: none;
-      font-size: 14px;
-    }
-
-    .footer-links-grid a:hover {
-      color: #ffffff;
-    }
-
-    .footer-contact-item {
-      display: flex;
-      gap: 10px;
-      color: #aeb9c8;
-      font-size: 14px;
-      margin-bottom: 12px;
-    }
-
-    .footer-contact-item i {
-      color: #49c354;
-    }
-
-    .footer-contact-item a {
-      color: #aeb9c8;
-      text-decoration: none;
-    }
-
-    .footer-contact-item a:hover {
-      color: #ffffff;
-    }
-
-    .footer-whatsapp {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      margin-top: 5px;
-      padding: 8px 13px;
-      border-radius: 9px;
-      border: 1px solid rgba(73,195,84,.35);
-      background: rgba(73,195,84,.08);
-      color: #67d970;
-      text-decoration: none;
-      font-size: 13px;
-      font-weight: 600;
-    }
-
-    .footer-whatsapp:hover {
-      background: #25D366;
-      border-color: #25D366;
-      color: #ffffff;
-    }
-
-    .footer-bottom {
-      margin-top: 34px;
-      padding-top: 17px;
-      border-top: 1px solid rgba(255,255,255,.08);
-      display: flex;
-      justify-content: space-between;
-      gap: 16px;
-      color: #718096;
-      font-size: 12.5px;
-    }
-
-    @media (max-width: 768px) {
-
-      .service-hero h1 {
-        font-size: 34px;
-      }
-
-      .service-hero p {
-        font-size: 17px;
-      }
-
-      .hero-icon {
-        width: 140px;
-        height: 140px;
-      }
-
-      .case-study-box {
-        padding: 26px;
-      }
-
-      .footer-links-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-
-      .footer-bottom {
-        flex-direction: column;
-        gap: 6px;
-      }
-
-    }
-
-  </style>
-
+  <meta name="theme-color" content="#102638">
+
+  <title>Business IT Setup & Office IT Infrastructure in Hyderabad | Nanobricks</title>
+  <meta name="description" content="Nanobricks provides complete business IT setup, computer procurement, office networking, business email, software licensing, shared storage, endpoint security and technology modernization services in Hyderabad.">
+  <link rel="canonical" href="https://nanobricks.in/services/business-it-setup/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Business IT Setup Services | Nanobricks">
+  <meta property="og:description" content="Complete technology solutions for new offices, growing businesses and existing workplace modernization.">
+  <meta property="og:url" content="https://nanobricks.in/services/business-it-setup/">
+  <meta property="og:image" content="https://nanobricks.in/assets/img/nano-log.png">
+
+  <link rel="icon" href="/assets/img/nano-log.png">
+  <link rel="apple-touch-icon" href="/assets/img/nano-log.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="/assets/css/style.css" rel="stylesheet">
+  <link href="/assets/css/services.css?v=1.0.0" rel="stylesheet">
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-MSKW1ESHK7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-MSKW1ESHK7');
+  </script>
 </head>
 
-<body>
-
-
-<!-- HEADER -->
-
-<header id="header"
-        class="fixed-top d-flex align-items-center">
-
-  <div class="container d-flex align-items-center justify-content-between">
-
-    <div class="logo">
-
-      <a href="/">
-
-        <img
-          src="/assets/img/nano-log.png"
-          alt="Nanobricks"
-          height="40">
-
-      </a>
-
-    </div>
-
-
-    <nav id="navbar"
-         class="navbar">
-
-      <ul>
-
-        <li>
-          <a href="/">
-            Home
-          </a>
-        </li>
-
-
-        <li class="dropdown">
-
-          <a class="active"
-             href="/#services">
-
-            <span>
-              Services
-            </span>
-
-            <i class="bi bi-chevron-down"></i>
-
-          </a>
-
-          <ul>
-
-            <li>
-              <a href="/services/managed-it/">
-                Managed IT & AMC
-              </a>
-            </li>
-
-            <li>
-              <a class="active"
-                 href="/services/business-it-setup/">
-                Business IT Setup
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/cloud-services/">
-                Cloud Services
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/cloud-security/">
-                Cloud Security
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/devops-automation/">
-                DevOps & Automation
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/cybersecurity/">
-                Cybersecurity
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/web-software/">
-                Web & Software
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/backup-continuity/">
-                Backup & Continuity
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/it-consulting/">
-                IT Consulting
-              </a>
-            </li>
-
-          </ul>
-
-        </li>
-
-
-        <li class="dropdown">
-
-          <a href="/tools/">
-
-            <span>
-              Tools
-            </span>
-
-            <i class="bi bi-chevron-down"></i>
-
-          </a>
-
-          <ul>
-
-            <li>
-              <a href="/tools/">
-                All Tools
-              </a>
-            </li>
-
-            <li>
-              <a href="/tools/endpoint-assessment/">
-                Endpoint Assessment
-              </a>
-            </li>
-
-            <li>
-              <a href="/tools/pdf/">
-                PDF Tools
-              </a>
-            </li>
-
-          </ul>
-
-        </li>
-
-
-        <li class="dropdown">
-
-          <a href="/case-studies/">
-
-            <span>
-              Case Studies
-            </span>
-
-            <i class="bi bi-chevron-down"></i>
-
-          </a>
-
-          <ul>
-
-            <li>
-              <a href="/case-studies/">
-                All Case Studies
-              </a>
-            </li>
-
-            <li>
-              <a href="/case-studies/small-business-it-standardization/">
-                Small Business IT Standardization
-              </a>
-            </li>
-
-            <li>
-              <a href="/case-studies/mid-size-business-it-standardization/">
-                Growing Business IT Modernization
-              </a>
-            </li>
-
-          </ul>
-
-        </li>
-
-
-        <li>
-          <a href="/#about">
-            About
-          </a>
-        </li>
-
-
-        <li>
-          <a href="/company-story/">
-            Company Story
-          </a>
-        </li>
-
-
-        <li>
-          <a href="/academy/">
-            Academy
-          </a>
-        </li>
-
-
-        <li>
-          <a href="/#contact">
-            Contact
-          </a>
-        </li>
-
-
-        <li>
-
-          <a class="getstarted"
-             href="/#it-assessment">
-
-            Request IT Assessment
-
-          </a>
-
-        </li>
-
-      </ul>
-
-
-      <i class="bi bi-list mobile-nav-toggle"></i>
-
+<body class="nb-service-page">
+
+<!-- Shared header fallback -->
+<header id="header" class="fixed-top">
+  <div class="container d-flex flex-wrap align-items-center justify-content-between py-2">
+    <a href="/" class="d-flex align-items-center gap-2">
+      <img src="/assets/img/nano-log.png" alt="Nanobricks" width="46">
+      <strong>Nanobricks</strong>
+    </a>
+    <nav aria-label="Main navigation" class="d-flex flex-wrap gap-3">
+      <a href="/">Home</a>
+      <a href="/#services">Services</a>
+      <a href="/tools/">Tools</a>
+      <a href="/case-studies/">Case Studies</a>
+      <a href="/academy/">Academy</a>
+      <a href="/#contact">Contact</a>
     </nav>
-
   </div>
-
 </header>
 
+<main id="nb-main">
 
 <!-- HERO -->
-
-<section class="service-hero">
-
+<section class="nb-hero">
   <div class="container">
+    <nav class="nb-breadcrumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      <i class="bi bi-chevron-right"></i>
+      <a href="/#services">Services</a>
+      <i class="bi bi-chevron-right"></i>
+      <span aria-current="page">Business IT Setup</span>
+    </nav>
 
-    <div class="row align-items-center gy-4">
-
-
-      <div class="col-lg-8">
-
-        <div class="service-label">
-
-          <i class="bi bi-building-gear"></i>
-
-          Nanobricks Technology Services
-
+    <div class="row gy-4 gx-lg-5 align-items-center">
+      <div class="col-lg-6 nb-hero-content">
+        <div class="nb-label">
+          <i class="bi bi-building-gear"></i> Nanobricks Business IT Setup
         </div>
 
+        <h1>Build your business.<span>We'll set up your IT.</span></h1>
 
-        <h1>
-          Business IT Setup Services
-        </h1>
-
-
-        <p>
-
-          Build a professional technology environment for your
-          new office or growing business with properly configured
-          devices, user accounts, business email, cloud platforms,
-          networking, backups and security.
-
+        <p class="nb-hero-description">
+          From computers, networking and business email to software,
+          shared storage and security, Nanobricks helps businesses
+          establish a professional technology environment that is
+          organized, ready to use and prepared for future growth.
         </p>
 
-
-        <div class="d-flex flex-wrap gap-3 mt-4">
-
-          <a href="/#it-assessment"
-             class="btn btn-success btn-lg">
-
-            Discuss Your IT Setup
-
+        <div class="nb-hero-buttons">
+          <a href="/#enquiry" class="btn btn-success" onclick="gtag('event','business_it_setup_enquiry');">
+            Discuss Your IT Setup <i class="bi bi-arrow-right"></i>
           </a>
-
-
-          <a href="/case-studies/small-business-it-standardization/"
-             class="btn btn-outline-dark btn-lg">
-
-            View Real Project
-
-          </a>
-
+          <a href="#setup-services" class="btn btn-outline-dark">Explore Our Services</a>
         </div>
 
-      </div>
-
-
-      <div class="col-lg-4 text-center">
-
-        <div class="hero-icon">
-
-          <i class="bi bi-building-gear"></i>
-
+        <div class="nb-hero-notes">
+          <span><i class="bi bi-check-circle"></i> Complete Office IT</span>
+          <span><i class="bi bi-check-circle"></i> Hardware &amp; Software</span>
+          <span><i class="bi bi-check-circle"></i> Setup &amp; Ongoing Support</span>
         </div>
-
       </div>
 
+      <div class="col-lg-6 nb-hero-visual-column">
+        <div class="nb-hero-visual">
+          <div class="nb-visual-brand">
+            <img src="/assets/img/nano-log.png" alt="Nanobricks logo">
+            <div>
+              <strong>NANOBRICKS</strong>
+              <span>Business IT Setup</span>
+            </div>
+          </div>
 
+          <div class="nb-visual-grid">
+            <div class="nb-visual-tile nb-blue">
+              <i class="bi bi-pc-display"></i>
+              <h3>Workplace Technology</h3>
+              <p>Computers, peripherals and business software.</p>
+            </div>
+
+            <div class="nb-visual-tile nb-green">
+              <i class="bi bi-router"></i>
+              <h3>Connected Offices</h3>
+              <p>Networking, Wi-Fi and shared resources.</p>
+            </div>
+
+            <div class="nb-visual-tile nb-teal">
+              <i class="bi bi-envelope-check"></i>
+              <h3>Digital Workplace</h3>
+              <p>Business email, cloud and collaboration.</p>
+            </div>
+
+            <div class="nb-visual-tile nb-navy">
+              <i class="bi bi-shield-check"></i>
+              <h3>Secure Foundation</h3>
+              <p>Device configurations, access and backup planning.</p>
+            </div>
+          </div>
+
+          <div class="nb-visual-caption">Plan. Procure. Configure. Connect. Support.</div>
+        </div>
+      </div>
     </div>
-
   </div>
-
 </section>
 
-
-<main>
-
-
-<!-- SERVICES -->
-
-<section class="service-section alt">
-
+<!-- BUSINESS IT SERVICES -->
+<section id="setup-services" class="nb-section alt">
   <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        Business IT Setup Services
-      </h2>
-
-      <p>
-        Practical technology setup for new offices, startups and growing businesses.
-      </p>
-
+    <div class="nb-section-heading">
+      <h2>Complete Business IT Setup Services</h2>
+      <p>Everything your workplace needs to establish an organized and professional technology environment.</p>
     </div>
-
 
     <div class="row gy-4">
 
-
       <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-laptop"></i>
-          </div>
-
-          <h3>
-            Devices & User Setup
-          </h3>
-
-          <p>
-
-            Business laptops, desktops, user accounts,
-            device naming and initial configuration
-            based on your business requirements.
-
-          </p>
-
-        </div>
-
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-laptop"></i></div>
+          <h3>Computer &amp; Hardware Procurement</h3>
+          <p>Select and source suitable business hardware based on employee roles, application requirements and budget.</p>
+          <ul class="nb-checklist">
+            <li>Business laptops and desktops</li>
+            <li>Workstations and monitors</li>
+            <li>RAM and storage upgrades</li>
+            <li>Printers, scanners and accessories</li>
+            <li>Hardware requirement planning</li>
+          </ul>
+        </article>
       </div>
 
-
       <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-envelope"></i>
-          </div>
-
-          <h3>
-            Business Email
-          </h3>
-
-          <p>
-
-            Microsoft 365 or Google Workspace setup,
-            user creation, mailbox configuration
-            and business email administration.
-
-          </p>
-
-        </div>
-
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-pc-display"></i></div>
+          <h3>Computer Setup &amp; Standardization</h3>
+          <p>Configure business computers consistently so employees can access the tools and applications they need.</p>
+          <ul class="nb-checklist">
+            <li>Operating system configuration</li>
+            <li>Device naming and inventory</li>
+            <li>Storage and partition configuration</li>
+            <li>Business application installation</li>
+            <li>System updates and baseline checks</li>
+          </ul>
+        </article>
       </div>
 
-
       <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-cloud"></i>
-          </div>
-
-          <h3>
-            Cloud Setup
-          </h3>
-
-          <p>
-
-            AWS, Microsoft Azure or Google Cloud environments
-            designed around the requirements of your business.
-
-          </p>
-
-        </div>
-
+        <article class="nb-card">
+          <div class="nb-card-icon nb-teal"><i class="bi bi-router"></i></div>
+          <h3>Office Network &amp; Wi-Fi Setup</h3>
+          <p>Establish suitable office connectivity for employees, computers and shared business resources.</p>
+          <ul class="nb-checklist">
+            <li>Local network configuration</li>
+            <li>Router and Wi-Fi setup</li>
+            <li>Switch and access point planning</li>
+            <li>Internet connectivity coordination</li>
+            <li>Network access configuration</li>
+          </ul>
+        </article>
       </div>
 
-
       <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-router"></i>
-          </div>
-
-          <h3>
-            Network & Wi-Fi Setup
-          </h3>
-
-          <p>
-
-            Internet connectivity, Wi-Fi configuration,
-            local network setup and access configuration
-            for business users and systems.
-
-          </p>
-
-        </div>
-
+        <article class="nb-card">
+          <div class="nb-card-icon nb-navy"><i class="bi bi-printer"></i></div>
+          <h3>Printers, Scanners &amp; Peripherals</h3>
+          <p>Connect and configure essential workplace equipment for supported computers and business users.</p>
+          <ul class="nb-checklist">
+            <li>USB and network printers</li>
+            <li>Wireless printer configuration</li>
+            <li>Scanner installation</li>
+            <li>Driver and software configuration</li>
+            <li>Shared peripheral access</li>
+          </ul>
+        </article>
       </div>
 
-
       <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-database-check"></i>
-          </div>
-
-          <h3>
-            Backup Setup
-          </h3>
-
-          <p>
-
-            Backup planning, configuration and recovery-readiness
-            for important business files and systems.
-
-          </p>
-
-        </div>
-
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-envelope-check"></i></div>
+          <h3>Business Email &amp; Collaboration</h3>
+          <p>Establish professional business communication using suitable email and collaboration platforms.</p>
+          <ul class="nb-checklist">
+            <li>Microsoft 365 setup</li>
+            <li>Google Workspace setup</li>
+            <li>Business domain email configuration</li>
+            <li>Mailbox and employee account setup</li>
+            <li>Email authentication configuration</li>
+          </ul>
+        </article>
       </div>
 
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-patch-check"></i></div>
+          <h3>Software &amp; Licensing Solutions</h3>
+          <p>Identify appropriate business software and coordinate legitimate licensing based on your requirements.</p>
+          <ul class="nb-checklist">
+            <li>Windows operating system licensing</li>
+            <li>Microsoft Office and productivity software</li>
+            <li>Endpoint protection software</li>
+            <li>Business application licensing</li>
+            <li>License inventory and renewal planning</li>
+          </ul>
+        </article>
+      </div>
 
       <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-teal"><i class="bi bi-person-lock"></i></div>
+          <h3>User Accounts &amp; Access Management</h3>
+          <p>Organize employee technology access according to business roles and approved permissions.</p>
+          <ul class="nb-checklist">
+            <li>Employee account configuration</li>
+            <li>Standard and administrator accounts</li>
+            <li>Role-based access permissions</li>
+            <li>Password and MFA configuration</li>
+            <li>Employee onboarding readiness</li>
+          </ul>
+        </article>
+      </div>
 
-        <div class="service-card">
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-folder2-open"></i></div>
+          <h3>Shared Storage &amp; File Management</h3>
+          <p>Organize business information so authorized employees can access the files and resources they need.</p>
+          <ul class="nb-checklist">
+            <li>Centralized shared folders</li>
+            <li>Network drive configuration</li>
+            <li>Department-based access</li>
+            <li>Cloud storage configuration</li>
+            <li>Local and network storage planning</li>
+          </ul>
+        </article>
+      </div>
 
-          <div class="service-icon">
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-shield-check"></i></div>
+          <h3>Endpoint Security Configuration</h3>
+          <p>Establish practical security configurations as part of the initial workplace technology setup.</p>
+          <ul class="nb-checklist">
+            <li>Endpoint protection configuration</li>
+            <li>Windows Defender and firewall reviews</li>
+            <li>Device security baseline</li>
+            <li>Access and password controls</li>
+            <li>Security configuration assessment</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-navy"><i class="bi bi-database-check"></i></div>
+          <h3>Backup &amp; Recovery Setup</h3>
+          <p>Plan suitable backup arrangements for important business information and supported systems.</p>
+          <ul class="nb-checklist">
+            <li>Business data backup planning</li>
+            <li>Local and cloud backup configuration</li>
+            <li>Backup scheduling</li>
+            <li>Recovery-readiness checks</li>
+            <li>Backup documentation</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-teal"><i class="bi bi-cloud"></i></div>
+          <h3>Cloud &amp; Business Infrastructure</h3>
+          <p>Establish suitable cloud and infrastructure environments according to application and business requirements.</p>
+          <ul class="nb-checklist">
+            <li>Cloud environment planning</li>
+            <li>Server and storage configuration</li>
+            <li>AWS, Azure and Google Cloud setup</li>
+            <li>Application hosting requirements</li>
+            <li>Cloud access and security configuration</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-globe2"></i></div>
+          <h3>Domain, Website &amp; Digital Presence</h3>
+          <p>Establish the digital foundation of your business alongside your office technology environment.</p>
+          <ul class="nb-checklist">
+            <li>Business domain registration assistance</li>
+            <li>Professional website development</li>
+            <li>Domain and DNS configuration</li>
+            <li>Website hosting and SSL setup</li>
+            <li>Business enquiry solutions</li>
+          </ul>
+        </article>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- COMPLETE WORKPLACE SOLUTION -->
+<section class="nb-section">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>One Technology Partner for Your Workplace</h2>
+      <p>Bring your office hardware, software, connectivity and business technology requirements together.</p>
+    </div>
+
+    <div class="row gy-4 align-items-center">
+      <div class="col-lg-6">
+        <div class="nb-panel gradient">
+          <h2>Build an office that is ready for business.</h2>
+          <p>Instead of handling separate technology requirements without a common plan, establish a coordinated approach to your business IT environment.</p>
+
+          <div class="nb-panel-item">
+            <i class="bi bi-cart-check"></i>
+            <div>
+              <strong>Choose the Right Technology</strong>
+              <p>Identify suitable computers, software, equipment and services for your business.</p>
+            </div>
+          </div>
+
+          <div class="nb-panel-item">
+            <i class="bi bi-gear"></i>
+            <div>
+              <strong>Configure Everything Consistently</strong>
+              <p>Establish an organized approach to devices, accounts, applications and shared resources.</p>
+            </div>
+          </div>
+
+          <div class="nb-panel-item">
             <i class="bi bi-shield-check"></i>
+            <div>
+              <strong>Establish a Secure Foundation</strong>
+              <p>Include appropriate access controls, security settings and data protection arrangements.</p>
+            </div>
           </div>
 
-          <h3>
-            Security Configuration
-          </h3>
-
-          <p>
-
-            MFA, access controls, endpoint security,
-            device hardening and practical baseline
-            security configuration.
-
-          </p>
-
+          <div class="nb-panel-item">
+            <i class="bi bi-headset"></i>
+            <div>
+              <strong>Prepare for Ongoing Support</strong>
+              <p>Document the environment and define future maintenance and support requirements.</p>
+            </div>
+          </div>
         </div>
-
       </div>
-
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<!-- IDEAL FOR -->
-
-<section class="service-section">
-
-  <div class="container">
-
-    <div class="row gy-5">
-
 
       <div class="col-lg-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-
-            <i class="bi bi-people"></i>
-
+        <div class="nb-showcase">
+          <div class="nb-showcase-header">
+            <div class="nb-showcase-brand">
+              <img src="/assets/img/nano-log.png" alt=""> Nanobricks
+            </div>
+            <span>Business IT Architecture</span>
           </div>
 
-          <h3>
-            Ideal For
-          </h3>
+          <div class="nb-showcase-body">
+            <div class="nb-showcase-title">Your Connected Workplace</div>
 
+            <div class="nb-two-grid">
+              <div class="nb-module">
+                <i class="bi bi-pc-display"></i>
+                <strong>Employee Devices</strong>
+                <span>Laptops, desktops and workstations</span>
+              </div>
+              <div class="nb-module">
+                <i class="bi bi-router"></i>
+                <strong>Office Network</strong>
+                <span>Internet, Wi-Fi and local connectivity</span>
+              </div>
+              <div class="nb-module">
+                <i class="bi bi-envelope-check"></i>
+                <strong>Business Email</strong>
+                <span>Professional communication and collaboration</span>
+              </div>
+              <div class="nb-module">
+                <i class="bi bi-folder2-open"></i>
+                <strong>Shared Resources</strong>
+                <span>Business files, printers and storage</span>
+              </div>
+              <div class="nb-module">
+                <i class="bi bi-shield-check"></i>
+                <strong>Security Controls</strong>
+                <span>Device protection and authorized access</span>
+              </div>
+              <div class="nb-module">
+                <i class="bi bi-cloud-check"></i>
+                <strong>Cloud &amp; Backup</strong>
+                <span>Cloud services and data protection</span>
+              </div>
+            </div>
 
-          <ul class="check-list mt-4">
-
-            <li>
-              New startups
-            </li>
-
-            <li>
-              Small and medium businesses
-            </li>
-
-            <li>
-              New offices
-            </li>
-
-            <li>
-              Growing teams
-            </li>
-
-            <li>
-              Businesses moving from personal systems to professional IT environments
-            </li>
-
-            <li>
-              Companies adopting cloud and business email platforms
-            </li>
-
-          </ul>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-
-            <i class="bi bi-pc-display"></i>
-
+            <div class="nb-workflow">
+              <span>Plan</span><i class="bi bi-arrow-right"></i>
+              <span>Configure</span><i class="bi bi-arrow-right"></i>
+              <span>Connect</span><i class="bi bi-arrow-right"></i>
+              <span>Operate</span>
+            </div>
           </div>
 
-          <h3>
-            What We Can Help Set Up
-          </h3>
-
-
-          <ul class="check-list mt-4">
-
-            <li>
-              Employee laptops and desktops
-            </li>
-
-            <li>
-              User accounts and access
-            </li>
-
-            <li>
-              Microsoft 365 or Google Workspace
-            </li>
-
-            <li>
-              Cloud infrastructure
-            </li>
-
-            <li>
-              Network and Wi-Fi
-            </li>
-
-            <li>
-              Backups
-            </li>
-
-            <li>
-              Security controls
-            </li>
-
-            <li>
-              Website and domain requirements
-            </li>
-
-          </ul>
-
+          <div class="nb-showcase-caption">
+            Illustrative workplace IT model. Actual architecture depends on business requirements, budget and approved project scope.
+          </div>
         </div>
-
       </div>
-
-
     </div>
-
   </div>
-
 </section>
 
-
-<!-- HOW WE WORK -->
-
-<section class="service-section alt">
-
+<!-- ENGAGEMENT MODELS -->
+<section class="nb-section alt">
   <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        How We Set Up Your Business IT
-      </h2>
-
-      <p>
-        A practical process from understanding requirements to handover and support.
-      </p>
-
+    <div class="nb-section-heading">
+      <h2>IT Setup for Every Stage of Your Business</h2>
+      <p>Whether you are starting a new company, upgrading an existing office or expanding your team, we can help plan the right technology approach.</p>
     </div>
-
 
     <div class="row gy-4">
-
-
-      <div class="col-lg-3 col-md-6">
-
-        <div class="process-card">
-
-          <span>
-            01
-          </span>
-
-          <h3>
-            Assess
-          </h3>
-
-          <p>
-
-            Understand your users, devices,
-            applications, connectivity and business requirements.
-
-          </p>
-
-        </div>
-
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card nb-plan">
+          <div class="nb-plan-type">New Business &amp; Office</div>
+          <div class="nb-card-icon nb-blue"><i class="bi bi-building-add"></i></div>
+          <h3>New Office IT Setup</h3>
+          <p>Establish your workplace technology environment from the beginning.</p>
+          <ul class="nb-checklist">
+            <li>Hardware and software planning</li>
+            <li>Computer and employee account setup</li>
+            <li>Office networking and peripherals</li>
+            <li>Business email and collaboration</li>
+            <li>Storage and security configuration</li>
+          </ul>
+          <a href="/#enquiry" class="btn btn-outline-success mt-auto" onclick="gtag('event','new_office_it_enquiry');">Discuss New Office Setup</a>
+        </article>
       </div>
 
-
-      <div class="col-lg-3 col-md-6">
-
-        <div class="process-card">
-
-          <span>
-            02
-          </span>
-
-          <h3>
-            Plan
-          </h3>
-
-          <p>
-
-            Define the required systems,
-            accounts, licensing, security
-            and infrastructure approach.
-
-          </p>
-
-        </div>
-
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card nb-plan green">
+          <div class="nb-plan-type">Existing Business Improvement</div>
+          <div class="nb-card-icon nb-green"><i class="bi bi-arrow-repeat"></i></div>
+          <h3>Office IT Modernization</h3>
+          <p>Improve and standardize your existing technology environment.</p>
+          <ul class="nb-checklist">
+            <li>Existing device assessment</li>
+            <li>Hardware upgrade and replacement planning</li>
+            <li>Software and licensing reviews</li>
+            <li>Data and access organization</li>
+            <li>Security and configuration improvements</li>
+          </ul>
+          <a href="/#enquiry" class="btn btn-success mt-auto" onclick="gtag('event','office_modernization_enquiry');">Discuss IT Modernization</a>
+        </article>
       </div>
 
-
-      <div class="col-lg-3 col-md-6">
-
-        <div class="process-card">
-
-          <span>
-            03
-          </span>
-
-          <h3>
-            Configure
-          </h3>
-
-          <p>
-
-            Set up devices, accounts,
-            networking, cloud services,
-            backups and security controls.
-
-          </p>
-
-        </div>
-
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card nb-plan teal">
+          <div class="nb-plan-type">Growing Business Requirements</div>
+          <div class="nb-card-icon nb-teal"><i class="bi bi-diagram-3"></i></div>
+          <h3>Office Expansion &amp; Relocation</h3>
+          <p>Plan technology requirements when expanding teams or moving to a new workplace.</p>
+          <ul class="nb-checklist">
+            <li>New employee device planning</li>
+            <li>Office relocation coordination</li>
+            <li>Connectivity and network expansion</li>
+            <li>Data and application migration planning</li>
+            <li>Post-setup verification</li>
+          </ul>
+          <a href="/#enquiry" class="btn btn-outline-success mt-auto" onclick="gtag('event','office_expansion_enquiry');">Discuss Office Expansion</a>
+        </article>
       </div>
-
-
-      <div class="col-lg-3 col-md-6">
-
-        <div class="process-card">
-
-          <span>
-            04
-          </span>
-
-          <h3>
-            Support
-          </h3>
-
-          <p>
-
-            Provide handover, troubleshooting
-            and ongoing Managed IT support
-            where required.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
     </div>
 
+    <p class="nb-center-note">Each engagement is scoped individually. Hardware, commercial software licenses, cabling, third-party services and implementation charges are defined in the project quotation.</p>
   </div>
-
 </section>
 
-
-<!-- CASE STUDY -->
-
-<section class="service-section">
-
+<!-- HARDWARE AND SOFTWARE PROCUREMENT -->
+<section class="nb-section">
   <div class="container">
-
-    <div class="case-study-box">
-
-      <div class="row align-items-center gy-4">
-
-
-        <div class="col-lg-7">
-
-          <div class="case-study-label">
-
-            <i class="bi bi-journal-check"></i>
-
-            Real Nanobricks Project
-
-          </div>
-
-
-          <h2>
-            Small Business IT Standardization
-          </h2>
-
-
-          <p>
-
-            Nanobricks worked on a small-business office environment
-            where the goal was to create a more consistent, secure
-            and support-ready technology setup.
-
-          </p>
-
-
-          <p>
-
-            The work included Windows configuration, endpoint security,
-            user access, shared business storage, application setup
-            and hardware replacement planning.
-
-          </p>
-
-
-          <div class="d-flex flex-wrap gap-3 mt-4">
-
-            <a
-              href="/case-studies/small-business-it-standardization/"
-              class="btn btn-success">
-
-              Read Full Case Study
-
-              <i class="bi bi-arrow-right ms-2"></i>
-
-            </a>
-
-
-            <a
-              href="/case-studies/"
-              class="btn btn-outline-success">
-
-              View All Case Studies
-
-            </a>
-
-          </div>
-
+    <div class="nb-panel soft">
+      <div class="row gy-4 gx-lg-5 align-items-center">
+        <div class="col-lg-6">
+          <div class="nb-label"><i class="bi bi-cart-check"></i> Business Technology Procurement</div>
+          <h2>Get the right hardware and software for your business.</h2>
+          <p>Technology purchases should match business requirements, employee roles, application workloads and available budget.</p>
+          <p>Nanobricks can assist with product selection, procurement coordination, installation and configuration, helping businesses avoid unsuitable or unnecessary technology purchases.</p>
+          <a href="/#enquiry" class="btn btn-success" onclick="gtag('event','it_procurement_enquiry');">Request a Technology Quotation <i class="bi bi-arrow-right"></i></a>
         </div>
 
+        <div class="col-lg-6">
+          <div class="nb-two-grid nb-feature-grid">
+            <div class="nb-feature-item"><i class="bi bi-laptop"></i>Laptops &amp; Desktops</div>
+            <div class="nb-feature-item"><i class="bi bi-pc-display"></i>Business Workstations</div>
+            <div class="nb-feature-item"><i class="bi bi-display"></i>Monitors &amp; Accessories</div>
+            <div class="nb-feature-item"><i class="bi bi-printer"></i>Printers &amp; Scanners</div>
+            <div class="nb-feature-item"><i class="bi bi-router"></i>Networking Equipment</div>
+            <div class="nb-feature-item"><i class="bi bi-device-ssd"></i>Memory &amp; Storage</div>
+            <div class="nb-feature-item"><i class="bi bi-windows"></i>Microsoft Licensing</div>
+            <div class="nb-feature-item"><i class="bi bi-shield-check"></i>Security Software</div>
+          </div>
+          <p class="nb-scope-note">Product availability, pricing, licensing eligibility and manufacturer warranty terms are confirmed during procurement. No particular brand partnership or reseller authorization is implied.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DELIVERY PROCESS -->
+<section id="setup-process" class="nb-section alt">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>How We Set Up Your Business IT</h2>
+      <p>A structured project approach from initial requirements to implementation, verification and handover.</p>
+    </div>
+
+    <div class="row gy-4 nb-process-row">
+      <div class="col-lg-2 col-md-4 col-6">
+        <div class="nb-process-card">
+          <span class="nb-step-number">STEP 01</span>
+          <i class="bi bi-clipboard-data"></i>
+          <h3>Assess</h3>
+          <p>Understand users, devices, business needs and current infrastructure.</p>
+        </div>
+      </div>
+
+      <div class="col-lg-2 col-md-4 col-6">
+        <div class="nb-process-card">
+          <span class="nb-step-number">STEP 02</span>
+          <i class="bi bi-pencil-square"></i>
+          <h3>Plan</h3>
+          <p>Define technology requirements, project scope and quotation.</p>
+        </div>
+      </div>
+
+      <div class="col-lg-2 col-md-4 col-6">
+        <div class="nb-process-card">
+          <span class="nb-step-number">STEP 03</span>
+          <i class="bi bi-cart-check"></i>
+          <h3>Procure</h3>
+          <p>Coordinate approved hardware, software and service requirements.</p>
+        </div>
+      </div>
+
+      <div class="col-lg-2 col-md-4 col-6">
+        <div class="nb-process-card">
+          <span class="nb-step-number">STEP 04</span>
+          <i class="bi bi-tools"></i>
+          <h3>Configure</h3>
+          <p>Implement the agreed devices, applications and infrastructure.</p>
+        </div>
+      </div>
+
+      <div class="col-lg-2 col-md-4 col-6">
+        <div class="nb-process-card">
+          <span class="nb-step-number">STEP 05</span>
+          <i class="bi bi-clipboard-check"></i>
+          <h3>Verify</h3>
+          <p>Check functionality, configurations and agreed project deliverables.</p>
+        </div>
+      </div>
+
+      <div class="col-lg-2 col-md-4 col-6">
+        <div class="nb-process-card">
+          <span class="nb-step-number">STEP 06</span>
+          <i class="bi bi-file-earmark-check"></i>
+          <h3>Handover</h3>
+          <p>Complete documentation and discuss ongoing support requirements.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECT DELIVERABLES -->
+<section class="nb-section">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>What Your Business Can Expect</h2>
+      <p>A clearly defined technology setup with agreed deliverables, verification and handover.</p>
+    </div>
+
+    <div class="row gy-4">
+      <div class="col-lg-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-clipboard-check"></i></div>
+          <h3>Project Implementation</h3>
+          <p>Depending on the approved project scope, implementation can include:</p>
+          <ul class="nb-checklist">
+            <li>Hardware and software requirement planning</li>
+            <li>Configured business computers</li>
+            <li>Employee accounts and access permissions</li>
+            <li>Installed and configured business applications</li>
+            <li>Working network connectivity and peripherals</li>
+            <li>Shared storage and backup arrangements</li>
+            <li>Agreed device security configurations</li>
+            <li>Functional verification and issue resolution</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-file-earmark-text"></i></div>
+          <h3>Project Handover &amp; Documentation</h3>
+          <p>Establish a clear record of the implemented technology environment.</p>
+          <ul class="nb-checklist">
+            <li>Business IT asset inventory</li>
+            <li>Device naming and configuration summary</li>
+            <li>Software and licensing records</li>
+            <li>Network and shared resource information</li>
+            <li>Access administration information</li>
+            <li>Assessment and verification summary</li>
+            <li>Pending items and recommendations</li>
+            <li>Future support and maintenance options</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+
+    <p class="nb-center-note">Documentation and handover requirements are agreed during project planning. Credentials and sensitive information are handled through appropriate authorized channels.</p>
+  </div>
+</section>
+
+<!-- REAL CASE STUDY -->
+<section id="project-case-study" class="nb-section alt">
+  <div class="container">
+    <div class="nb-panel">
+      <div class="row gy-4 gx-lg-5 align-items-center">
+        <div class="col-lg-7">
+          <div class="nb-label"><i class="bi bi-journal-check"></i> Nanobricks Project Case Study</div>
+          <h2>Small Business IT Standardization</h2>
+          <p>Nanobricks worked on a small-business office environment to create a more consistent, organized and support-ready technology setup.</p>
+          <p>The engagement included computer standardization, Windows configuration, endpoint security, user access, shared business storage, application setup and hardware replacement planning.</p>
+          <p>It demonstrates how practical technology improvements can help businesses establish a more organized workplace IT environment.</p>
+          <div class="d-flex flex-wrap gap-3 mt-4">
+            <a href="/case-studies/small-business-it-standardization/" class="btn btn-success">Read Full Case Study <i class="bi bi-arrow-right"></i></a>
+            <a href="/case-studies/" class="btn btn-outline-success">View All Case Studies</a>
+          </div>
+        </div>
 
         <div class="col-lg-5">
-
-          <div class="case-highlight">
-
-            <h4>
-              Project Highlights
-            </h4>
-
-
-            <p>
-
-              <i class="bi bi-check-circle-fill"></i>
-
-              Endpoint standardization
-
-            </p>
-
-
-            <p>
-
-              <i class="bi bi-check-circle-fill"></i>
-
-              Windows 11 Pro baseline
-
-            </p>
-
-
-            <p>
-
-              <i class="bi bi-check-circle-fill"></i>
-
-              Microsoft Defender
-
-            </p>
-
-
-            <p>
-
-              <i class="bi bi-check-circle-fill"></i>
-
-              User access controls
-
-            </p>
-
-
-            <p>
-
-              <i class="bi bi-check-circle-fill"></i>
-
-              Shared business storage
-
-            </p>
-
-
-            <p>
-
-              <i class="bi bi-check-circle-fill"></i>
-
-              Hardware planning
-
-            </p>
-
+          <div class="nb-panel gradient">
+            <h3>Project Highlights</h3>
+            <div class="d-grid gap-2">
+              <div class="nb-feature-item"><i class="bi bi-check-circle-fill"></i>Office computer standardization</div>
+              <div class="nb-feature-item"><i class="bi bi-check-circle-fill"></i>Windows configuration baseline</div>
+              <div class="nb-feature-item"><i class="bi bi-check-circle-fill"></i>Endpoint security configuration</div>
+              <div class="nb-feature-item"><i class="bi bi-check-circle-fill"></i>User account and password setup</div>
+              <div class="nb-feature-item"><i class="bi bi-check-circle-fill"></i>Centralized shared business storage</div>
+              <div class="nb-feature-item"><i class="bi bi-check-circle-fill"></i>Printer and scanner troubleshooting</div>
+              <div class="nb-feature-item"><i class="bi bi-check-circle-fill"></i>Hardware replacement planning</div>
+            </div>
           </div>
-
         </div>
-
-
       </div>
-
     </div>
-
   </div>
-
 </section>
 
-
-<!-- ONGOING SUPPORT -->
-
-<section class="service-section alt">
-
+<!-- ENDPOINT360 -->
+<section class="nb-section">
   <div class="container">
-
-    <div class="row align-items-center gy-4">
-
-
-      <div class="col-lg-7">
-
-        <div class="next-step-box">
-
-          <h3>
-            Need Support After the Initial Setup?
-          </h3>
-
-          <p>
-
-            Once your business IT environment is configured,
-            Nanobricks can also provide ongoing Managed IT and AMC
-            support for devices, updates, business email,
-            backups, cloud operations and general IT requirements.
-
-          </p>
-
-          <a
-            href="/services/managed-it/"
-            class="btn btn-success">
-
-            Explore Managed IT & AMC
-
-            <i class="bi bi-arrow-right ms-2"></i>
-
-          </a>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-5">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-
-            <i class="bi bi-headset"></i>
-
+    <div class="nb-panel">
+      <div class="row gy-4 gx-lg-5 align-items-center">
+        <div class="col-lg-5">
+          <div class="nb-product-banner endpoint">
+            <div class="nb-product-type">Nanobricks Windows Application <i class="bi bi-windows"></i></div>
+            <div class="nb-product-name"><i class="bi bi-pc-display"></i>Endpoint360</div>
+            <div class="nb-product-caption">System Inventory &bull; Security &bull; Device Health</div>
           </div>
-
-          <h3>
-            From Setup to Ongoing Support
-          </h3>
-
-          <p>
-
-            Start with a structured business IT setup and extend
-            into ongoing support as your users, devices and
-            technology environment grow.
-
-          </p>
-
+          <div class="nb-two-grid">
+            <div class="nb-feature-item"><i class="bi bi-cpu"></i>System Inventory</div>
+            <div class="nb-feature-item"><i class="bi bi-speedometer2"></i>Device Health</div>
+            <div class="nb-feature-item"><i class="bi bi-shield-check"></i>Security Review</div>
+            <div class="nb-feature-item"><i class="bi bi-file-earmark-text"></i>Assessment Report</div>
+          </div>
         </div>
 
+        <div class="col-lg-7">
+          <div class="nb-label"><i class="bi bi-grid"></i> Developed by Nanobricks</div>
+          <h2>Understand Your Computers Before Making Changes</h2>
+          <p>Nanobricks Endpoint360 provides read-only Windows device assessments covering system information, device health, security configurations and compliance-related findings.</p>
+          <p>Where appropriate, the software can support initial IT assessments and post-configuration reviews, helping identify existing device conditions and improvement priorities.</p>
+          <div class="d-flex flex-wrap gap-3 mt-4">
+            <a href="/tools/endpoint360/" class="btn btn-success" onclick="gtag('event','business_setup_endpoint360_click');">Explore Endpoint360 <i class="bi bi-arrow-right"></i></a>
+            <a href="/it-assessment/" class="btn btn-outline-success">Request IT Assessment</a>
+          </div>
+          <p class="nb-scope-note">Endpoint360 is an assessment tool, not a formal compliance certification or a guarantee of security. Available evidence depends on supported systems and permissions.</p>
+        </div>
       </div>
-
-
     </div>
-
   </div>
-
 </section>
 
+<!-- IDEAL CUSTOMERS -->
+<section class="nb-section alt">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Who We Can Help</h2>
+      <p>Business IT setup and modernization services for different workplace environments.</p>
+    </div>
 
-<!-- CTA -->
+    <div class="row gy-4">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-rocket-takeoff"></i></div>
+        <h3>Startups &amp; New Businesses</h3>
+        <p>Establish a professional IT foundation without building everything independently.</p>
+      </article></div>
 
-<section class="service-cta">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-building"></i></div>
+        <h3>Small &amp; Medium Businesses</h3>
+        <p>Standardize computers, software, connectivity and shared business resources.</p>
+      </article></div>
 
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-teal"><i class="bi bi-briefcase"></i></div>
+        <h3>Professional Services</h3>
+        <p>Organize workplace computers, productivity tools, document access and business communication.</p>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-navy"><i class="bi bi-gear"></i></div>
+        <h3>Engineering &amp; Technical Offices</h3>
+        <p>Plan suitable workstations, technical applications, shared storage and office connectivity.</p>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-mortarboard"></i></div>
+        <h3>Education &amp; Institutions</h3>
+        <p>Configure administrative computers, institutional software, email and shared resources.</p>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-shop"></i></div>
+        <h3>Retail &amp; Service Businesses</h3>
+        <p>Establish everyday business technology, connectivity and digital workplace solutions.</p>
+      </article></div>
+    </div>
+  </div>
+</section>
+
+<!-- ONGOING MANAGED IT SUPPORT -->
+<section class="nb-section">
+  <div class="container">
+    <div class="nb-panel soft">
+      <div class="row gy-4 gx-lg-5 align-items-center">
+        <div class="col-lg-6">
+          <div class="nb-label"><i class="bi bi-headset"></i> Beyond the Initial Setup</div>
+          <h2>From Office Setup to Ongoing IT Support</h2>
+          <p>Your technology requirements continue to evolve after the initial setup. Computers need updates, employees join or leave, applications change and maintenance becomes necessary.</p>
+          <p>Extend your business IT setup into a monthly or annual Managed IT arrangement with agreed support coverage and maintenance activities.</p>
+          <a href="/services/managed-it/" class="btn btn-success">Explore Managed IT &amp; AMC <i class="bi bi-arrow-right"></i></a>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="nb-two-grid nb-feature-grid">
+            <div class="nb-feature-item"><i class="bi bi-pc-display"></i>Device Support</div>
+            <div class="nb-feature-item"><i class="bi bi-arrow-repeat"></i>Software Updates</div>
+            <div class="nb-feature-item"><i class="bi bi-person-check"></i>User Administration</div>
+            <div class="nb-feature-item"><i class="bi bi-envelope-check"></i>Email Support</div>
+            <div class="nb-feature-item"><i class="bi bi-shield-check"></i>Security Reviews</div>
+            <div class="nb-feature-item"><i class="bi bi-database-check"></i>Backup Checks</div>
+            <div class="nb-feature-item"><i class="bi bi-router"></i>Network Assistance</div>
+            <div class="nb-feature-item"><i class="bi bi-calendar-check"></i>Periodic Maintenance</div>
+          </div>
+          <p class="nb-scope-note">Ongoing support is available through separately agreed Managed IT or AMC arrangements.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RELATED SERVICES -->
+<section class="nb-section alt">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Extend Your Business Technology Solutions</h2>
+      <p>Connect your office IT environment with other Nanobricks technology services.</p>
+    </div>
+
+    <div class="row gy-4">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-code-slash"></i></div>
+        <h3>Software Development</h3>
+        <p>Build business websites, custom applications, portals and workflow automation solutions.</p>
+        <a href="/services/web-software/" class="nb-card-link">Explore Software Development <i class="bi bi-arrow-right"></i></a>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-teal"><i class="bi bi-cloud"></i></div>
+        <h3>Cloud Services</h3>
+        <p>Plan and implement suitable cloud environments for your business systems and applications.</p>
+        <a href="/services/cloud-services/" class="nb-card-link">Explore Cloud Services <i class="bi bi-arrow-right"></i></a>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-shield-check"></i></div>
+        <h3>Cybersecurity Services</h3>
+        <p>Strengthen your workplace security through configuration reviews and specialized assessments.</p>
+        <a href="/services/cybersecurity/" class="nb-card-link">Explore Cybersecurity <i class="bi bi-arrow-right"></i></a>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-headset"></i></div>
+        <h3>Managed IT Services</h3>
+        <p>Maintain your business technology environment through ongoing IT support arrangements.</p>
+        <a href="/services/managed-it/" class="nb-card-link">Explore Managed IT <i class="bi bi-arrow-right"></i></a>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-teal"><i class="bi bi-database-check"></i></div>
+        <h3>Backup &amp; Business Continuity</h3>
+        <p>Improve backup arrangements, business data protection and recovery-readiness planning.</p>
+        <a href="/services/backup-continuity/" class="nb-card-link">Explore Backup &amp; Continuity <i class="bi bi-arrow-right"></i></a>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-lightbulb"></i></div>
+        <h3>IT Consulting</h3>
+        <p>Plan technology investments, infrastructure modernization and future business IT requirements.</p>
+        <a href="/services/it-consulting/" class="nb-card-link">Explore IT Consulting <i class="bi bi-arrow-right"></i></a>
+      </article></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="nb-section">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Frequently Asked Questions</h2>
+      <p>Common questions about office IT setup, hardware, software and project implementation.</p>
+    </div>
+
+    <div class="nb-faq">
+      <details>
+        <summary>Can Nanobricks set up the complete IT environment for a new office?</summary>
+        <div class="nb-faq-answer"><p>Yes. We can evaluate and coordinate computers, software, networking, business email, shared storage, peripherals and security configurations according to the agreed project scope.</p></div>
+      </details>
+
+      <details>
+        <summary>Can you supply laptops, desktops and other IT equipment?</summary>
+        <div class="nb-faq-answer"><p>We can assist with hardware selection, procurement coordination and configuration. Product availability, pricing, supplier arrangements and warranty terms are confirmed before purchase.</p></div>
+      </details>
+
+      <details>
+        <summary>Can you upgrade our existing office computers instead of replacing them?</summary>
+        <div class="nb-faq-answer"><p>Yes. We can assess existing computers and recommend suitable memory, storage, operating system or configuration improvements where technically and commercially appropriate.</p></div>
+      </details>
+
+      <details>
+        <summary>Do you provide Microsoft Office and Windows licensing?</summary>
+        <div class="nb-faq-answer"><p>Nanobricks can assist with selecting appropriate legitimate licenses and coordinating procurement through suitable channels. Licensing terms, eligibility and pricing depend on the selected products.</p></div>
+      </details>
+
+      <details>
+        <summary>Can you configure Microsoft 365 or Google Workspace?</summary>
+        <div class="nb-faq-answer"><p>Yes. Supported setup activities can include domain verification, mailbox creation, user configuration, email authentication and collaboration settings based on the selected subscription.</p></div>
+      </details>
+
+      <details>
+        <summary>Can you configure shared folders and restrict employee access?</summary>
+        <div class="nb-faq-answer"><p>Yes. We can configure supported local, network or cloud storage environments with access permissions based on business-approved requirements.</p></div>
+      </details>
+
+      <details>
+        <summary>Do you help with office networking, printers and scanners?</summary>
+        <div class="nb-faq-answer"><p>Yes. We can configure supported networking equipment, Wi-Fi, shared printers and scanners. Physical cabling or specialized installation requirements are evaluated and quoted separately where needed.</p></div>
+      </details>
+
+      <details>
+        <summary>How much does a complete business IT setup cost?</summary>
+        <div class="nb-faq-answer"><p>Project pricing depends on the number of users and devices, hardware requirements, software licenses, networking, infrastructure and implementation scope. We prepare a customized quotation after reviewing your requirements.</p></div>
+      </details>
+
+      <details>
+        <summary>How long does an office IT setup project take?</summary>
+        <div class="nb-faq-answer"><p>Timelines depend on the number of devices, equipment availability, existing infrastructure, required configurations and customer readiness. An implementation schedule is discussed during project planning.</p></div>
+      </details>
+
+      <details>
+        <summary>Will we receive documentation after the project?</summary>
+        <div class="nb-faq-answer"><p>Agreed project deliverables can include an asset inventory, configuration summary, verification records, pending items and recommendations. Documentation requirements are defined in the project scope.</p></div>
+      </details>
+
+      <details>
+        <summary>Can Nanobricks maintain our IT environment after setup?</summary>
+        <div class="nb-faq-answer"><p>Yes. Monthly or annual Managed IT and AMC arrangements can be discussed separately according to your ongoing support and maintenance requirements.</p></div>
+      </details>
+
+      <details>
+        <summary>How do we start a business IT setup project?</summary>
+        <div class="nb-faq-answer"><p>Share details about your office location, number of employees, existing computers, required applications, budget and expected timeline. We can discuss an appropriate assessment and implementation proposal.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="nb-final-cta">
   <div class="container text-center">
-
-    <h2>
-      Setting Up a New Business or Office?
-    </h2>
-
-    <p>
-
-      Tell us about your users, devices,
-      applications and technology requirements.
-
-    </p>
-
+    <h2>Ready to Build a Better Technology Environment?</h2>
+    <p>Setting up a new office, upgrading existing computers or expanding your business? Tell us what you need, and we can help plan the right technology solution.</p>
 
     <div class="d-flex justify-content-center flex-wrap gap-3 mt-4">
-
-      <a href="/#it-assessment"
-         class="btn btn-light btn-lg">
-
-        Request IT Assessment
-
-      </a>
-
-
-      <a href="/#enquiry"
-         class="btn btn-outline-light btn-lg">
-
-        Submit Requirement
-
-      </a>
-
+      <a href="/#enquiry" class="btn btn-light" onclick="gtag('event','business_it_final_enquiry');">Discuss Your IT Setup <i class="bi bi-arrow-right"></i></a>
+      <a href="/it-assessment/" class="btn btn-outline-light" onclick="gtag('event','business_it_assessment_click');"><i class="bi bi-clipboard-check"></i>Request IT Assessment</a>
+      <a href="https://wa.me/917995720507?text=Hi%20Nanobricks%2C%20I%20would%20like%20to%20discuss%20Business%20IT%20Setup%20for%20my%20office." class="btn btn-outline-light" target="_blank" rel="noopener" onclick="gtag('event','whatsapp_click',{service:'business_it_setup'});"><i class="bi bi-whatsapp"></i>Chat on WhatsApp</a>
     </div>
-
   </div>
-
 </section>
-
 
 </main>
 
-
-<!-- FOOTER -->
-
-<footer id="footer"
-        class="footer-premium">
-
+<!-- Shared footer fallback -->
+<footer id="footer" class="bg-dark text-white py-4">
   <div class="container">
-
-    <div class="row gy-4 align-items-start">
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <a href="/"
-           class="footer-brand">
-
-          <img
-            src="/assets/img/nano-log.png"
-            alt="Nanobricks"
-            class="footer-logo">
-
-          <span>
-            Nanobricks
-          </span>
-
-        </a>
-
-
-        <p class="footer-description">
-
-          Practical technology services for growing businesses across
-          Managed IT, Cloud, Cybersecurity, DevOps and Software Solutions.
-
-        </p>
-
-
-        <div class="footer-social">
-
-          <a
-            href="https://www.linkedin.com/company/nanobricks"
-            target="_blank"
-            rel="noopener"
-            aria-label="Nanobricks LinkedIn">
-
-            <i class="bi bi-linkedin"></i>
-
-          </a>
-
-        </div>
-
+    <div class="row gy-3">
+      <div class="col-md-6">
+        <strong>Nanobricks</strong>
+        <div>Software &amp; Technology Solutions</div>
+        <div>Hyderabad, Telangana, India</div>
+        <div>We pay attention to every minute detail to solve the problem.</div>
       </div>
-
-
-      <div class="col-lg-5 col-md-6">
-
-        <h4 class="footer-heading">
-          Explore
-        </h4>
-
-
-        <div class="footer-links-grid">
-
-          <a href="/#services">
-            Services
-          </a>
-
-          <a href="/case-studies/">
-            Case Studies
-          </a>
-
-          <a href="/tools/">
-            Tools
-          </a>
-
-          <a href="/academy/">
-            Academy
-          </a>
-
-          <a href="/company-story/">
-            Company Story
-          </a>
-
-          <a href="/media/">
-            Media & Press
-          </a>
-
-          <a href="/#it-assessment">
-            IT Assessment
-          </a>
-
-          <a href="/#contact">
-            Contact
-          </a>
-
-          <a href="/privacy-policy/">
-            Privacy Policy
-          </a>
-
-          <a href="/terms/">
-            Terms of Use
-          </a>
-
-        </div>
-
+      <div class="col-md-6">
+        <a class="text-white" href="mailto:info@nanobricks.in">info@nanobricks.in</a><br>
+        <a class="text-white" href="tel:+917995720507">+91 79957 20507</a><br>
+        <a class="text-white" href="/privacy-policy/">Privacy Policy</a> |
+        <a class="text-white" href="/terms/">Terms of Use</a>
       </div>
-
-
-      <div class="col-lg-3 col-md-12">
-
-        <h4 class="footer-heading">
-          Contact
-        </h4>
-
-
-        <div class="footer-contact-item">
-
-          <i class="bi bi-geo-alt"></i>
-
-          <span>
-            Hyderabad, Telangana, India
-          </span>
-
-        </div>
-
-
-        <div class="footer-contact-item">
-
-          <i class="bi bi-telephone"></i>
-
-          <a href="tel:+917995720507">
-            +91 79957 20507
-          </a>
-
-        </div>
-
-
-        <div class="footer-contact-item">
-
-          <i class="bi bi-envelope"></i>
-
-          <a href="mailto:info@nanobricks.in">
-            info@nanobricks.in
-          </a>
-
-        </div>
-
-
-        <a
-          href="https://wa.me/917995720507?text=Hi%20I%20would%20like%20to%20discuss%20Business%20IT%20Setup"
-          class="footer-whatsapp"
-          target="_blank"
-          rel="noopener">
-
-          <i class="bi bi-whatsapp"></i>
-
-          WhatsApp
-
-        </a>
-
-      </div>
-
-
     </div>
-
-
-    <div class="footer-bottom">
-
-      <span>
-        © 2026 Nanobricks. All Rights Reserved.
-      </span>
-
-      <span>
-        Business IT Services • Hyderabad, India
-      </span>
-
-    </div>
-
+    <hr>
+    <small>&copy; 2027 Nanobricks. All Rights Reserved.</small>
   </div>
-
 </footer>
 
+<!-- Floating contact controls -->
+<div class="nb-floating-contact">
+  <a href="tel:+917995720507" class="nb-call"><i class="bi bi-telephone"></i>Call</a>
+  <a href="https://wa.me/917995720507?text=Hi%20Nanobricks%2C%20I%20would%20like%20to%20discuss%20Business%20IT%20Setup." class="nb-whatsapp" target="_blank" rel="noopener" onclick="gtag('event','whatsapp_click',{service:'business_it_setup'});"><i class="bi bi-whatsapp"></i>WhatsApp</a>
+</div>
 
-<!-- WHATSAPP -->
-
-<a
-  href="https://wa.me/917995720507?text=Hi%20I%20would%20like%20to%20discuss%20Business%20IT%20Setup"
-  class="whatsapp-float"
-  target="_blank"
-  rel="noopener">
-
-  <i class="bi bi-whatsapp"></i>
-
-</a>
-
-
-<!-- BACK TO TOP -->
-
-<a href="#"
-   class="back-to-top d-flex align-items-center justify-content-center">
-
+<a href="#" class="back-to-top d-flex align-items-center justify-content-center" aria-label="Back to top">
   <i class="bi bi-arrow-up-short"></i>
-
 </a>
 
-
-<script
-  src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
-</script>
-
-<script
-  src="/assets/js/main.js">
-</script>
-
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="/assets/js/main.js"></script>
 
 </body>
-
 </html>
