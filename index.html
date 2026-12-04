@@ -3,7 +3,6 @@
 <html lang="en">
 
 <head>
-
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="index, follow">
@@ -11,31 +10,36 @@
   <title>Nanobricks | Software Development, Managed IT & Business Technology</title>
 
   <meta name="description"
-        content="Nanobricks provides custom software development, website development, managed IT support, business IT setup, cloud services and cybersecurity in Hyderabad. Your long-term business technology partner.">
+        content="Nanobricks is a Hyderabad-based software development and technology solutions company offering custom software, managed IT services, business IT setup, cloud solutions, automation and cybersecurity.">
 
   <meta name="keywords"
-        content="Software Development Hyderabad, Custom Software Development, Website Development Hyderabad, Managed IT Services Hyderabad, IT AMC Hyderabad, Business IT Setup, Cloud Services Hyderabad, AWS Consulting, Azure Consulting, GCP Consulting, Cybersecurity Services, DevOps Services, Microsoft 365 Support, Google Workspace Support, Nanobricks">
+        content="Nanobricks, Software Development Hyderabad, Custom Software Development, Managed IT Services Hyderabad, IT AMC Hyderabad, Business IT Setup, Website Development, Cloud Services, Cybersecurity, Business Automation, IT Consulting">
+
+  <meta name="theme-color" content="#102638">
 
   <link rel="canonical" href="https://www.nanobricks.in/">
-
   <link href="/assets/img/nano-log.png" rel="icon">
   <link href="/assets/img/nano-log.png" rel="apple-touch-icon">
 
-  <link
-    href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,600,600i,700,700i"
-    rel="stylesheet">
+  <!-- FONTS -->
 
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-    rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
-    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+  <!-- STYLESHEETS -->
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+        rel="stylesheet">
 
   <link href="/assets/css/style.css" rel="stylesheet">
 
-  <!-- Google Analytics -->
+  <!-- GOOGLE ANALYTICS -->
 
   <script async
           src="https://www.googletagmanager.com/gtag/js?id=G-MSKW1ESHK7">
@@ -52,361 +56,1735 @@
     gtag('config', 'G-MSKW1ESHK7');
   </script>
 
+  <!-- NANOBRICKS 2027 HOMEPAGE DESIGN -->
+
   <style>
 
-    .home-section {
-      padding: 80px 0;
+    /* ==========================================
+       BRAND COLORS
+    ========================================== */
+
+    :root {
+      --nb-navy: #102638;
+      --nb-blue: #087da8;
+      --nb-blue-dark: #086184;
+      --nb-green: #248f3d;
+      --nb-green-dark: #196b31;
+      --nb-teal: #16877f;
+      --nb-muted: #526573;
+      --nb-border: #dfe8eb;
+      --nb-white: #ffffff;
+      --nb-light: #f6f9fa;
+      --nb-soft-blue: #e7f3fa;
+      --nb-soft-green: #e8f5eb;
+      --nb-soft-teal: #e7f5f3;
     }
 
-    .home-section.alt {
-      background: #f8faf9;
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 85px;
     }
 
-    .home-card {
+    body {
+      font-family: "Inter", sans-serif;
+      color: var(--nb-navy);
       background: #ffffff;
-      border: 1px solid #e6ece7;
-      border-radius: 14px;
-      padding: 30px;
-      height: 100%;
-      box-shadow: 0 8px 28px rgba(0,0,0,0.04);
-      transition: 0.25s;
+      -webkit-font-smoothing: antialiased;
     }
 
-    .home-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 16px 35px rgba(0,0,0,0.07);
+    h1, h2, h3, h4, h5, h6 {
+      font-family: "Inter", sans-serif;
+      letter-spacing: -0.035em;
     }
 
-    .home-card-icon {
-      width: 52px;
-      height: 52px;
-      border-radius: 12px;
-      background: #eff9f0;
-      display: flex;
+    a {
+      transition:
+        color .2s ease,
+        background-color .2s ease,
+        border-color .2s ease;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible {
+      outline: 3px solid #65a9dc;
+      outline-offset: 3px;
+    }
+
+    /* ==========================================
+       HEADER
+    ========================================== */
+
+    #header {
+      background: rgba(255,255,255,.97);
+      border-bottom: 1px solid #e8edeb;
+      box-shadow: 0 3px 20px rgba(16,38,56,.04);
+    }
+
+    #header .navbar a {
+      font-family: "Inter", sans-serif;
+      font-size: 13px;
+    }
+
+    /* ==========================================
+       COMPACT PREMIUM HERO
+    ========================================== */
+
+    #hero {
+      width: 100%;
+      height: auto !important;
+      min-height: 560px !important;
+      margin-bottom: 0 !important;
+      padding: 100px 0 55px !important;
+
+      position: relative;
+      overflow: hidden;
+
+      background:
+        radial-gradient(
+          ellipse at 95% 10%,
+          rgba(116,194,224,.23),
+          transparent 50%
+        ),
+        radial-gradient(
+          ellipse at 5% 90%,
+          rgba(129,206,143,.15),
+          transparent 45%
+        ),
+        linear-gradient(
+          120deg,
+          #ffffff 0%,
+          #f5faf8 50%,
+          #edf6fa 100%
+        ) !important;
+    }
+
+    /* Remove inherited decorative graphics */
+
+    #hero::before,
+    #hero::after,
+    #hero .container::before,
+    #hero .container::after,
+    #hero h1::before,
+    #hero h1::after,
+    #hero h1 span::before,
+    #hero h1 span::after,
+    #hero .nb-eyebrow::before,
+    #hero .nb-eyebrow::after {
+      content: none !important;
+      display: none !important;
+      background: none !important;
+    }
+
+    #hero .container {
+      position: relative;
+      z-index: 1;
+    }
+
+    #hero .nb-hero-row {
+      align-items: center !important;
+      --bs-gutter-x: 3rem;
+      --bs-gutter-y: 2rem;
+    }
+
+    @media (min-width: 992px) {
+
+      #hero .nb-hero-content {
+        flex: 0 0 auto;
+        width: 54%;
+        padding-right: 30px;
+      }
+
+      #hero .nb-hero-brand-column {
+        flex: 0 0 auto;
+        width: 46%;
+      }
+
+    }
+
+    .nb-eyebrow {
+      display: inline-flex;
       align-items: center;
-      justify-content: center;
+      align-self: flex-start;
+      gap: 8px;
+
+      padding: 8px 13px;
+      border: 1px solid #cce3d8;
+      border-radius: 40px;
+
+      background: rgba(255,255,255,.85);
+      color: var(--nb-green-dark);
+
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .7px;
+      text-transform: uppercase;
+
       margin-bottom: 20px;
     }
 
-    .home-card-icon i {
-      color: #2fa93a;
+    .nb-eyebrow i {
+      font-size: 15px;
+    }
+
+    #hero h1 {
+      font-family: "Inter", sans-serif;
+      color: var(--nb-navy) !important;
+
+      font-size: clamp(36px,3.8vw,58px) !important;
+      font-weight: 800;
+      line-height: 1.15 !important;
+      letter-spacing: -2px;
+
+      margin: 0 0 20px !important;
+      padding: 0;
+    }
+
+    #hero h1 span {
+      display: block;
+      margin-top: 4px;
+
+      background: linear-gradient(
+        90deg,
+        #087da8,
+        #16877f 45%,
+        #248f3d
+      );
+
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: var(--nb-green);
+    }
+
+    #hero .nb-hero-description {
+      max-width: 590px;
+
+      color: var(--nb-muted);
+      font-size: 17px;
+      font-weight: 400;
+      line-height: 1.8;
+
+      margin: 0 0 25px !important;
+    }
+
+    #hero .hero-buttons {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+
+      margin: 0 !important;
+      padding: 0 !important;
+    }
+
+    #hero .hero-buttons .btn {
+      min-height: 49px;
+
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+
+      padding: 12px 22px;
+      border-radius: 10px;
+
+      font-size: 14px;
+      font-weight: 600;
+
+      margin: 0;
+    }
+
+    #hero .hero-buttons .btn-success {
+      color: #ffffff;
+      background: linear-gradient(
+        110deg,
+        #087da8,
+        #248f3d
+      );
+
+      border: 0;
+      box-shadow: 0 8px 22px rgba(24,119,86,.17);
+    }
+
+    #hero .hero-buttons .btn-success:hover {
+      background: linear-gradient(
+        110deg,
+        #086184,
+        #196b31
+      );
+    }
+
+    #hero .hero-buttons .btn-outline-dark {
+      color: var(--nb-navy);
+      background: rgba(255,255,255,.9);
+      border-color: #cddde1;
+    }
+
+    #hero .hero-buttons .btn-outline-dark:hover {
+      background: #e7f3fa;
+      border-color: #b3d3df;
+    }
+
+    .nb-hero-note {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 16px;
+
+      color: var(--nb-muted);
+      font-size: 12px;
+      line-height: 1.7;
+
+      margin-top: 20px;
+    }
+
+    .nb-hero-note i {
+      color: var(--nb-green);
+      margin-right: 4px;
+    }
+
+    /* ==========================================
+       COMPACT BRAND SHOWCASE
+    ========================================== */
+
+    .nb-hero-visual {
+      position: relative;
+
+      width: 100%;
+      max-width: 490px;
+      margin: 0 auto;
+      padding: 20px;
+
+      border: 1px solid #dbe8ec;
+      border-radius: 23px;
+      background: rgba(255,255,255,.96);
+
+      box-shadow:
+        0 20px 45px rgba(16,38,56,.08),
+        0 5px 15px rgba(8,125,168,.04);
+    }
+
+    .nb-visual-accent {
+      position: absolute;
+      top: 0;
+      left: 23px;
+      right: 23px;
+
+      height: 4px;
+      border-radius: 0 0 6px 6px;
+
+      background: linear-gradient(
+        90deg,
+        #102638,
+        #089bc7 45%,
+        #248f3d 80%,
+        #42c83d
+      );
+    }
+
+    .nb-brand-showcase {
+      position: relative;
+      text-align: center;
+
+      padding: 12px 10px 17px;
+      margin-bottom: 15px;
+
+      border-bottom: 1px solid #e5edef;
+    }
+
+    #hero .nb-main-logo {
+      display: block;
+
+      width: 145px !important;
+      max-width: 65% !important;
+      height: auto !important;
+
+      object-fit: contain;
+      margin: 0 auto 10px !important;
+    }
+
+    .nb-brand-name {
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -1px;
+      line-height: 1.2;
+
+      color: var(--nb-navy);
+      margin-bottom: 7px;
+    }
+
+    .nb-brand-subtitle {
+      color: var(--nb-muted);
+
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 1.5px;
+      line-height: 1.5;
+      text-transform: uppercase;
+    }
+
+    .nb-visual-grid {
+      display: grid;
+      grid-template-columns: repeat(2,minmax(0,1fr));
+      gap: 10px;
+    }
+
+    .nb-visual-card {
+      display: block;
+
+      min-height: 115px;
+      padding: 14px;
+
+      border: 1px solid transparent;
+      border-radius: 12px;
+
+      text-decoration: none !important;
+
+      transition:
+        transform .25s ease,
+        box-shadow .25s ease,
+        border-color .25s ease;
+    }
+
+    .nb-visual-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 18px rgba(16,38,56,.08);
+    }
+
+    .nb-visual-card i {
+      display: block;
+      font-size: 22px;
+      margin-bottom: 9px;
+    }
+
+    .nb-visual-card h3 {
+      color: var(--nb-navy);
+
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.4;
+
+      margin: 0 0 6px;
+    }
+
+    #hero .nb-visual-card p {
+      color: #486071;
+
+      font-size: 11px;
+      font-weight: 400;
+      line-height: 1.6;
+
+      margin: 0;
+    }
+
+    .nb-visual-blue {
+      background: #e7f3fa;
+      border-color: #dbeaf3;
+      color: #087da8;
+    }
+
+    .nb-visual-green {
+      background: #e8f5eb;
+      border-color: #d7eadd;
+      color: #248f3d;
+    }
+
+    .nb-visual-teal {
+      background: #e7f5f3;
+      border-color: #d5eae7;
+      color: #16877f;
+    }
+
+    .nb-visual-navy {
+      background: #edf2f8;
+      border-color: #e0e8f2;
+      color: #345e87;
+    }
+
+    .nb-visual-footer {
+      text-align: center;
+      color: var(--nb-muted);
+
+      font-size: 10px;
+      font-weight: 500;
+      line-height: 1.7;
+
+      margin-top: 14px;
+      padding: 13px 5px 0;
+
+      border-top: 1px solid #e5edef;
+    }
+
+    /* ==========================================
+       COMMON SECTIONS
+    ========================================== */
+
+    #main .home-section {
+      padding: 75px 0;
+    }
+
+    #main > #services {
+      padding-top: 60px;
+      margin-top: 0;
+    }
+
+    #main .home-section.alt {
+      background: #f5f8f9;
+    }
+
+    #main .section-title {
+      text-align: center;
+      padding-bottom: 38px;
+    }
+
+    #main .section-title h2 {
+      font-size: clamp(27px,3vw,38px) !important;
+      font-weight: 750 !important;
+      color: var(--nb-navy) !important;
+
+      line-height: 1.25;
+      letter-spacing: -1.1px;
+      text-transform: none !important;
+
+      margin: 0 0 14px !important;
+      padding: 0 !important;
+    }
+
+    #main .section-title p {
+      max-width: 760px;
+
+      margin: 0 auto !important;
+      padding: 0 !important;
+
+      color: var(--nb-muted) !important;
+
+      font-size: 16px !important;
+      font-weight: 400 !important;
+      line-height: 1.8 !important;
+
+      text-transform: none !important;
+      letter-spacing: 0 !important;
+    }
+
+    #main .section-title h2::before,
+    #main .section-title h2::after,
+    #main .section-title p::before,
+    #main .section-title p::after {
+      display: none !important;
+    }
+
+    #main .section-title::after {
+      content: "";
+      display: block;
+
+      width: 50px;
+      height: 3px;
+      border-radius: 5px;
+
+      background: linear-gradient(
+        90deg,
+        #087da8,
+        #248f3d
+      );
+
+      margin: 20px auto 0;
+    }
+
+    /* ==========================================
+       SERVICE CARDS
+    ========================================== */
+
+    #main .home-card {
+      display: flex;
+      flex-direction: column;
+
+      position: relative;
+      height: 100%;
+      padding: 28px;
+
+      background: #ffffff;
+      border: 1px solid var(--nb-border);
+      border-radius: 19px;
+
+      box-shadow: 0 6px 24px rgba(16,38,56,.035);
+
+      transition:
+        transform .25s ease,
+        box-shadow .25s ease,
+        border-color .25s ease;
+    }
+
+    #main .home-card:hover {
+      transform: translateY(-5px);
+      border-color: #a9d4ca;
+      box-shadow: 0 16px 36px rgba(16,38,56,.08);
+    }
+
+    #main .home-card-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      width: 54px;
+      height: 54px;
+      border-radius: 14px;
+
+      background: var(--nb-soft-green);
+      color: var(--nb-green);
+
+      margin-bottom: 20px;
+    }
+
+    #main .home-card-icon i {
+      color: inherit;
       font-size: 26px;
     }
 
-    .home-card h3,
-    .home-card h4 {
-      color: #25372b;
+    #main .home-card-icon.icon-blue {
+      background: #e7f3fa;
+      color: #087da8;
+    }
+
+    #main .home-card-icon.icon-green {
+      background: #e8f5eb;
+      color: #248f3d;
+    }
+
+    #main .home-card-icon.icon-teal {
+      background: #e7f5f3;
+      color: #16877f;
+    }
+
+    #main .home-card-icon.icon-cyan {
+      background: #e1f2fa;
+      color: #187da5;
+    }
+
+    #main .home-card-icon.icon-navy {
+      background: #edf2f8;
+      color: #345e87;
+    }
+
+    #main .home-card-icon.icon-purple {
+      background: #ece7fc;
+      color: #7953ba;
+    }
+
+    #main .home-card-icon.icon-amber {
+      background: #fff1d8;
+      color: #946417;
+    }
+
+    #main .home-card-icon.icon-red {
+      background: #fce9e9;
+      color: #ab4850;
+    }
+
+    #main .home-card h3 {
+      color: var(--nb-navy);
+      font-size: 22px;
       font-weight: 700;
+      line-height: 1.4;
+      margin-bottom: 12px;
     }
 
-    .home-card p {
-      color: #647168;
-      line-height: 1.7;
+    #main .home-card h4 {
+      color: var(--nb-navy);
+      font-size: 19px;
+      font-weight: 700;
+      line-height: 1.4;
+      margin-bottom: 12px;
     }
 
-    .process-card {
-      background: #ffffff;
-      border: 1px solid #e6ece7;
+    #main .home-card p {
+      color: var(--nb-muted);
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 1.85;
+      margin-bottom: 19px;
+    }
+
+    #main .home-card .read-more {
+      display: inline-flex;
+      align-items: center;
+      align-self: flex-start;
+      gap: 7px;
+
+      margin-top: auto;
+
+      color: var(--nb-green-dark);
+      font-size: 14px;
+      font-weight: 600;
+
+      text-decoration: none;
+    }
+
+    #main .home-card .read-more:hover {
+      color: var(--nb-blue-dark);
+    }
+
+    /* ==========================================
+       COMMON BUTTONS
+    ========================================== */
+
+    #main .btn {
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 14px;
+      padding: 12px 20px;
+    }
+
+    #main .btn-success {
+      background: var(--nb-green);
+      border-color: var(--nb-green);
+      color: #ffffff;
+    }
+
+    #main .btn-success:hover {
+      background: var(--nb-green-dark);
+      border-color: var(--nb-green-dark);
+    }
+
+    #main .btn-outline-success {
+      color: var(--nb-green-dark);
+      border-color: #a4cdb0;
+    }
+
+    #main .btn-outline-success:hover {
+      color: #ffffff;
+      background: var(--nb-green);
+      border-color: var(--nb-green);
+    }
+
+    /* ==========================================
+       ABOUT NANOBRICKS
+    ========================================== */
+
+    .nb-about-visual {
+      padding: 30px;
+
+      border: 1px solid #e0e9ea;
+      border-radius: 25px;
+
+      background:
+        radial-gradient(
+          ellipse at 100% 0%,
+          #dceef8,
+          transparent 55%
+        ),
+        linear-gradient(
+          135deg,
+          #e8f5eb,
+          #f7fafc
+        );
+    }
+
+    .nb-about-visual h3 {
+      color: var(--nb-navy);
+      font-size: 28px;
+      font-weight: 750;
+      margin-bottom: 22px;
+    }
+
+    .nb-about-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+
+      border: 1px solid rgba(255,255,255,.85);
+      background: rgba(255,255,255,.9);
       border-radius: 14px;
-      padding: 26px;
-      height: 100%;
-      text-align: center;
+
+      padding: 18px;
+      margin-bottom: 13px;
     }
 
-    .process-card i {
-      font-size: 38px;
-      color: #33bc3b;
-    }
-
-    .process-card h4 {
-      margin-top: 16px;
-      font-weight: 700;
-      color: #25372b;
-    }
-
-    .process-card p {
-      color: #647168;
-      line-height: 1.6;
+    .nb-about-item:last-child {
       margin-bottom: 0;
     }
 
-    .technology-card {
-      background: #ffffff;
-      border: 1px solid #e6ece7;
-      border-radius: 12px;
-      padding: 20px;
-      font-weight: 700;
-      text-align: center;
-      height: 100%;
-      color: #25372b;
-    }
+    .nb-about-item > i {
+      flex: 0 0 43px;
 
-    .assessment-box {
-      background: #ffffff;
-      border: 1px solid #e6ece7;
-      border-radius: 16px;
-      padding: 38px;
-      box-shadow: 0 8px 28px rgba(0,0,0,0.04);
-    }
+      width: 43px;
+      height: 43px;
 
-    .cta-section {
-      background: #1f6f2b;
-      color: #ffffff;
-      padding: 80px 0;
-    }
-
-    .cta-section h2 {
-      color: #ffffff;
-      font-weight: 700;
-    }
-
-    .cta-section p {
-      color: rgba(255,255,255,.88);
-      font-size: 18px;
-    }
-
-    .sticky-cta {
-      position: fixed;
-      right: 18px;
-      bottom: 18px;
-      z-index: 999;
       display: flex;
-      gap: 10px;
-      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+
+      border-radius: 11px;
+      background: var(--nb-soft-green);
+      color: var(--nb-green);
+
+      font-size: 21px;
     }
 
-    .sticky-cta a {
-      border-radius: 50px;
-      padding: 10px 18px;
-      font-weight: 600;
-      text-decoration: none;
-      box-shadow: 0 5px 18px rgba(0,0,0,.16);
+    .nb-about-item:nth-of-type(odd) > i {
+      background: var(--nb-soft-blue);
+      color: var(--nb-blue);
     }
 
-    .cta-call {
-      background: #ffffff;
-      color: #1f6f2b;
-      border: 1px solid #1f6f2b;
+    .nb-about-item strong {
+      display: block;
+      color: var(--nb-navy);
+      font-size: 15px;
+      margin-bottom: 5px;
     }
 
-    .cta-wa {
-      background: #25D366;
-      color: #ffffff;
+    .nb-about-item p {
+      color: var(--nb-muted);
+      font-size: 13px;
+      line-height: 1.7;
+      margin: 0;
     }
 
-    @media (max-width: 768px) {
-
-      .sticky-cta {
-        right: 12px;
-        bottom: 12px;
-      }
-
-      .sticky-cta a {
-        font-size: 14px;
-        padding: 9px 14px;
-      }
-
+    #about .nb-about-heading {
+      font-size: 35px;
+      font-weight: 750;
+      line-height: 1.3;
+      color: var(--nb-navy);
+      margin-bottom: 20px;
     }
 
-    /* PREMIUM COMPACT CORPORATE FOOTER */
-
-    .footer-premium {
-      background: #0d1726;
-      color: #cbd5e1;
-      padding: 46px 0 18px;
+    #about .nb-about-copy {
+      color: var(--nb-muted);
+      font-size: 15px;
+      line-height: 1.85;
     }
 
-    .footer-premium .footer-brand {
+    #about .nb-about-copy a {
+      color: var(--nb-blue-dark);
+      font-weight: 500;
+    }
+
+    #about .nb-profile-button {
       display: inline-flex;
       align-items: center;
-      gap: 12px;
+      justify-content: center;
+      gap: 9px;
+
+      padding: 13px 20px;
+      min-height: 48px;
+      border-radius: 10px;
+
+      font-size: 14px;
+      font-weight: 600;
       color: #ffffff;
-      text-decoration: none;
+    }
+
+    #about .nb-profile-button i {
+      color: #ffffff !important;
+      font-size: 19px !important;
+      line-height: 1;
+      margin: 0 !important;
+    }
+
+    .nb-values {
+      display: grid;
+      grid-template-columns: repeat(2,minmax(0,1fr));
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .nb-value {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+
+      padding: 11px 12px;
+      border-radius: 9px;
+
+      background: #edf6f0;
+      color: #345b4b;
+
+      font-size: 12px;
+      font-weight: 500;
+      line-height: 1.5;
+    }
+
+    .nb-value i {
+      color: var(--nb-green) !important;
+      font-size: 15px !important;
+      margin: 0 !important;
+    }
+
+    /* ==========================================
+       SOFTWARE PRODUCTS
+    ========================================== */
+
+    .nb-product-preview {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+
+      min-height: 165px;
+      padding: 18px;
+      margin-bottom: 23px;
+
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    .nb-product-preview.endpoint {
+      background: linear-gradient(
+        135deg,
+        #e1ecfd,
+        #f0f5ff
+      );
+    }
+
+    .nb-product-preview.threat {
+      background: linear-gradient(
+        135deg,
+        #e2f5e9,
+        #f1faf4
+      );
+    }
+
+    .nb-product-preview.utilities {
+      background: linear-gradient(
+        135deg,
+        #ece7fc,
+        #f8f5ff
+      );
+    }
+
+    .nb-product-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .nb-product-top span {
+      color: #526573;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: .4px;
+      text-transform: uppercase;
+    }
+
+    .nb-product-top i {
+      font-size: 19px;
+      color: #526573;
+    }
+
+    .nb-product-mark {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+
+      color: var(--nb-navy);
+      font-size: 25px;
+      font-weight: 800;
+      letter-spacing: -.9px;
+    }
+
+    .nb-product-mark i {
+      font-size: 33px;
+    }
+
+    .endpoint .nb-product-mark i {
+      color: #315bb5;
+    }
+
+    .threat .nb-product-mark i {
+      color: #16865e;
+    }
+
+    .utilities .nb-product-mark i {
+      color: #7953ba;
+    }
+
+    .nb-product-bottom {
+      color: #526573;
+      text-align: center;
+      font-size: 11px;
+      font-weight: 500;
+    }
+
+    /* ==========================================
+       CASE STUDIES
+    ========================================== */
+
+    .nb-case-label {
+      display: inline-flex;
+      align-self: flex-start;
+
+      padding: 6px 11px;
+      border-radius: 30px;
+
+      background: #e5f4ed;
+      color: #126e4d;
+
+      font-size: 11px;
+      font-weight: 600;
+
+      margin-bottom: 14px;
+    }
+
+    .nb-case-label.blueprint {
+      background: #e4edff;
+      color: #315bb5;
+    }
+
+    .nb-case-action {
+      margin-top: auto;
+      padding-top: 7px;
+    }
+
+    /* ==========================================
+       HOW WE WORK
+    ========================================== */
+
+    #main .process-card {
+      position: relative;
+      height: 100%;
+      padding: 24px 18px;
+
+      background: #ffffff;
+      border: 1px solid var(--nb-border);
+      border-radius: 17px;
+
+      text-align: center;
+
+      transition:
+        transform .25s ease,
+        box-shadow .25s ease;
+    }
+
+    #main .process-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 28px rgba(16,38,56,.06);
+    }
+
+    .nb-step-number {
+      display: block;
+      color: #687d8d;
+
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+
       margin-bottom: 16px;
     }
 
-    .footer-premium .footer-brand:hover {
-      color: #ffffff;
+    #main .process-card i {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+
+      width: 48px;
+      height: 48px;
+      border-radius: 13px;
+
+      background: var(--nb-soft-green);
+      color: var(--nb-green);
+      font-size: 24px;
     }
 
-    .footer-premium .footer-logo {
+    #process .row > div:nth-child(odd) .process-card i {
+      background: var(--nb-soft-blue);
+      color: var(--nb-blue);
+    }
+
+    #main .process-card h4 {
+      margin-top: 18px;
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--nb-navy);
+    }
+
+    #main .process-card p {
+      color: var(--nb-muted);
+      font-size: 13px;
+      line-height: 1.75;
+      margin-bottom: 0;
+    }
+
+    /* ==========================================
+       BUSINESS IT ASSESSMENT
+    ========================================== */
+
+    #main .assessment-box {
+      background: #ffffff;
+
+      border: 1px solid var(--nb-border);
+      border-radius: 20px;
+
+      padding: 34px;
+      box-shadow: 0 8px 30px rgba(16,38,56,.04);
+    }
+
+    #main .assessment-box h4 {
+      color: var(--nb-navy);
+      font-size: 23px;
+      font-weight: 700;
+      line-height: 1.4;
+      margin-bottom: 14px;
+    }
+
+    #main .assessment-box p {
+      color: var(--nb-muted);
+      font-size: 15px;
+      line-height: 1.8;
+    }
+
+    #it-assessment .assessment-box {
+      background: linear-gradient(
+        120deg,
+        #ffffff,
+        #f2f9fa
+      );
+    }
+
+    .nb-assessment-feature {
+      color: #345b4b;
+      background: #edf6f1;
+      border-radius: 8px;
+      padding: 8px 11px;
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    /* ==========================================
+       ENQUIRY FORM
+    ========================================== */
+
+    #enquiry .form-label {
+      color: #263e4d;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    #enquiry .form-control,
+    #enquiry .form-select {
+      min-height: 47px;
+
+      border-radius: 9px;
+      border: 1px solid #dce6e5;
+
+      font-size: 14px;
+      padding: 11px 13px;
+
+      color: var(--nb-navy);
+      background-color: #fbfdfc;
+    }
+
+    #enquiry textarea.form-control {
+      min-height: 135px;
+      resize: vertical;
+    }
+
+    #enquiry .form-control:focus,
+    #enquiry .form-select:focus {
+      border-color: var(--nb-blue);
+      box-shadow: 0 0 0 3px rgba(8,125,168,.10);
+    }
+
+    .nb-form-note {
+      color: var(--nb-muted);
+      font-size: 12px;
+      line-height: 1.7;
+      text-align: center;
+      margin-top: 17px;
+    }
+
+    .nb-form-note a {
+      color: var(--nb-green-dark);
+    }
+
+    /* ==========================================
+       CONTACT
+    ========================================== */
+
+    .nb-contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+      margin-bottom: 25px;
+    }
+
+    .nb-contact-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .nb-contact-icon {
+      flex: 0 0 46px;
+      width: 46px;
+      height: 46px;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      background: var(--nb-soft-green);
+      color: var(--nb-green);
+      border-radius: 12px;
+
+      font-size: 21px;
+    }
+
+    .nb-contact-item:nth-child(even) .nb-contact-icon {
+      background: var(--nb-soft-blue);
+      color: var(--nb-blue);
+    }
+
+    #contact .nb-contact-item h4 {
+      font-size: 15px;
+      font-weight: 700;
+      margin: 0 0 5px;
+    }
+
+    #contact .nb-contact-item p {
+      font-size: 14px;
+      margin: 0;
+    }
+
+    #contact .nb-contact-item a {
+      color: var(--nb-green-dark);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    #contact .assessment-box .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      gap: 8px;
+    }
+
+    /* ==========================================
+       FINAL CTA
+    ========================================== */
+
+    #main .cta-section {
+      position: relative;
+      overflow: hidden;
+      padding: 78px 20px;
+      color: #ffffff;
+
+      background:
+        radial-gradient(
+          ellipse at 95% 10%,
+          rgba(89,208,167,.18),
+          transparent 55%
+        ),
+        linear-gradient(
+          115deg,
+          #102638 0%,
+          #086184 48%,
+          #196b31 100%
+        );
+    }
+
+    #main .cta-section h2 {
+      color: #ffffff;
+      max-width: 900px;
+      margin: 0 auto 18px;
+
+      font-size: clamp(27px,3vw,39px);
+      font-weight: 750;
+      line-height: 1.3;
+    }
+
+    #main .cta-section p {
+      color: #e0eef0;
+      max-width: 760px;
+      margin: 0 auto;
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    #main .cta-section .btn-light {
+      background: #ffffff;
+      color: var(--nb-green-dark);
+      border-color: #ffffff;
+      padding: 14px 25px;
+    }
+
+    /* ==========================================
+       CORPORATE FOOTER
+    ========================================== */
+
+    #footer.footer-premium {
+      background: #0d1726;
+      color: #b6c3d2;
+      padding: 55px 0 24px;
+    }
+
+    .nb-footer-grid {
+      display: grid;
+      grid-template-columns:
+        1.35fr 1fr 1fr 1fr 1.15fr;
+      gap: 28px;
+    }
+
+    #footer .footer-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      color: #ffffff;
+      text-decoration: none;
+      margin-bottom: 19px;
+    }
+
+    #footer .footer-logo {
       width: 42px;
       height: 42px;
       object-fit: contain;
+
       background: #ffffff;
       border-radius: 10px;
       padding: 5px;
     }
 
-    .footer-premium .footer-brand span {
-      font-family: "Raleway", sans-serif;
-      font-size: 23px;
+    #footer .footer-brand span {
+      color: #ffffff;
+      font-family: "Inter", sans-serif;
+      font-size: 22px;
       font-weight: 700;
-      letter-spacing: -0.3px;
+      letter-spacing: -.5px;
     }
 
-    .footer-description {
-      max-width: 340px;
-      color: #94a3b8;
-      line-height: 1.7;
-      font-size: 14px;
-      margin: 0 0 18px;
+    #footer .footer-description {
+      max-width: 290px;
+      color: #b6c3d2;
+      line-height: 1.85;
+      font-size: 13px;
+      margin-bottom: 18px;
     }
 
-    .footer-social {
+    #footer .footer-social {
       display: flex;
       gap: 9px;
     }
 
-    .footer-social a {
-      width: 36px;
-      height: 36px;
+    #footer .footer-social a {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      border: 1px solid rgba(255,255,255,.10);
-      background: rgba(255,255,255,.04);
+
+      width: 36px;
+      height: 36px;
+
       color: #e2e8f0;
+      background: rgba(255,255,255,.05);
+      border: 1px solid rgba(255,255,255,.12);
       border-radius: 9px;
-      transition: .2s ease;
-    }
 
-    .footer-social a:hover {
-      color: #ffffff;
-      background: #1f6f2b;
-      border-color: #1f6f2b;
-      transform: translateY(-2px);
-    }
-
-    .footer-heading {
-      color: #ffffff;
-      font-size: 15px;
-      font-weight: 700;
-      letter-spacing: .3px;
-      margin: 4px 0 17px;
-    }
-
-    .footer-links-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0,1fr));
-      gap: 10px 24px;
-    }
-
-    .footer-links-grid a {
-      color: #aeb9c8;
       text-decoration: none;
-      font-size: 14px;
-      transition: .2s ease;
     }
 
-    .footer-links-grid a:hover {
+    #footer .footer-social a:hover {
+      background: var(--nb-green);
+      border-color: var(--nb-green);
       color: #ffffff;
-      transform: translateX(2px);
     }
 
-    .footer-contact-item {
+    #footer .footer-heading {
+      color: #ffffff;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 0;
+      margin: 5px 0 20px;
+    }
+
+    #footer .nb-footer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    #footer .nb-footer-links a {
+      display: block;
+      color: #b6c3d2;
+      text-decoration: none;
+      font-size: 12px;
+      line-height: 1.6;
+    }
+
+    #footer .nb-footer-links a:hover {
+      color: #ffffff;
+    }
+
+    #footer .footer-contact-item {
       display: flex;
       align-items: flex-start;
-      gap: 10px;
-      color: #aeb9c8;
-      font-size: 14px;
-      margin-bottom: 12px;
-      line-height: 1.5;
+      gap: 9px;
+
+      margin-bottom: 14px;
+
+      color: #b6c3d2;
+      font-size: 12px;
+      line-height: 1.7;
+      overflow-wrap: anywhere;
     }
 
-    .footer-contact-item i {
-      color: #49c354;
+    #footer .footer-contact-item i {
+      color: #79dba7;
       font-size: 16px;
-      margin-top: 2px;
     }
 
-    .footer-contact-item a {
-      color: #aeb9c8;
+    #footer .footer-contact-item a {
+      color: #b6c3d2;
       text-decoration: none;
-      transition: .2s ease;
     }
 
-    .footer-contact-item a:hover {
+    #footer .footer-contact-item a:hover {
       color: #ffffff;
     }
 
-    .footer-whatsapp {
+    #footer .footer-whatsapp {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      margin-top: 5px;
-      padding: 8px 13px;
-      border-radius: 9px;
-      border: 1px solid rgba(73,195,84,.35);
+      gap: 7px;
+
+      color: #79dba7;
       background: rgba(73,195,84,.08);
-      color: #67d970;
+
+      border: 1px solid rgba(73,195,84,.35);
+      border-radius: 9px;
+      padding: 9px 13px;
+
       text-decoration: none;
-      font-size: 13px;
+      font-size: 12px;
       font-weight: 600;
-      transition: .2s ease;
     }
 
-    .footer-whatsapp:hover {
-      background: #25D366;
-      border-color: #25D366;
+    #footer .footer-whatsapp:hover {
+      background: var(--nb-green);
       color: #ffffff;
     }
 
-    .footer-bottom {
-      margin-top: 34px;
-      padding-top: 17px;
-      border-top: 1px solid rgba(255,255,255,.08);
+    #footer .footer-bottom {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
-      color: #718096;
-      font-size: 12.5px;
+      flex-wrap: wrap;
+      gap: 12px;
+
+      border-top: 1px solid rgba(255,255,255,.10);
+      padding-top: 22px;
+      margin-top: 40px;
+
+      color: #9caec0;
+      font-size: 12px;
     }
 
-    .footer-bottom-note {
-      text-align: right;
+    #footer .footer-legal {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    #footer .footer-legal a {
+      color: #9caec0;
+      text-decoration: none;
+      font-size: 12px;
+    }
+
+    #footer .footer-legal a:hover {
+      color: #ffffff;
+    }
+
+    /* ==========================================
+       FLOATING CONTACT BUTTONS
+    ========================================== */
+
+    .sticky-cta {
+      position: fixed;
+
+      right: 20px !important;
+      bottom: 76px !important;
+
+      z-index: 998;
+
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .sticky-cta a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+
+      min-width: 115px;
+      min-height: 43px;
+
+      padding: 10px 17px;
+      border-radius: 30px;
+
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+
+      box-shadow: 0 5px 18px rgba(16,38,56,.13);
+    }
+
+    .sticky-cta .cta-call {
+      color: var(--nb-green-dark);
+      background: #ffffff;
+      border: 1px solid #a4cdb0;
+    }
+
+    .sticky-cta .cta-wa {
+      background: #12834b;
+      color: #ffffff;
+      border: 1px solid #12834b;
+    }
+
+    .back-to-top {
+      right: 20px !important;
+      bottom: 18px !important;
+      border-radius: 10px !important;
+      background: var(--nb-green) !important;
+    }
+
+    /* ==========================================
+       RESPONSIVE DESIGN
+    ========================================== */
+
+    @media (max-width: 1199px) {
+
+      .nb-footer-grid {
+        grid-template-columns: repeat(3,minmax(0,1fr));
+      }
+
     }
 
     @media (max-width: 991px) {
 
-      .footer-premium {
-        padding-top: 40px;
+      #hero {
+        min-height: auto !important;
+        padding: 105px 0 50px !important;
       }
 
-      .footer-links-grid {
-        gap: 9px 18px;
+      #hero h1 {
+        font-size: clamp(35px,6vw,48px) !important;
+        letter-spacing: -1.4px;
       }
 
-    }
-
-    @media (max-width: 767px) {
-
-      .footer-premium {
-        padding: 34px 0 16px;
+      .nb-hero-visual {
+        max-width: 540px;
+        margin: 10px auto 0;
       }
 
-      .footer-links-grid {
-        grid-template-columns: repeat(2, minmax(0,1fr));
+      #main .home-section {
+        padding: 60px 0;
       }
 
-      .footer-bottom {
-        margin-top: 24px;
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 5px;
+      #about .nb-about-heading {
+        font-size: 30px;
       }
 
-      .footer-bottom-note {
-        text-align: left;
+      .nb-footer-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+        gap: 30px;
       }
 
     }
 
-    @media (max-width: 420px) {
+    @media (max-width: 575px) {
 
-      .footer-links-grid {
+      #hero {
+        padding: 95px 0 35px !important;
+      }
+
+      #hero .nb-hero-row {
+        --bs-gutter-x: 1.5rem;
+        --bs-gutter-y: 1.5rem;
+      }
+
+      #hero h1 {
+        font-size: 35px !important;
+        line-height: 1.18 !important;
+        letter-spacing: -1.2px;
+      }
+
+      #hero .nb-hero-description {
+        font-size: 15px;
+        line-height: 1.75;
+        margin-bottom: 20px !important;
+      }
+
+      .nb-eyebrow {
+        font-size: 10px;
+        margin-bottom: 17px;
+      }
+
+      #hero .hero-buttons {
+        gap: 9px;
+      }
+
+      #hero .hero-buttons .btn {
+        font-size: 12px;
+        padding: 11px 15px;
+        min-height: 45px;
+      }
+
+      .nb-hero-note {
+        font-size: 11px;
+      }
+
+      .nb-hero-visual {
+        padding: 15px;
+        border-radius: 18px;
+      }
+
+      .nb-brand-showcase {
+        padding: 12px 8px 16px;
+      }
+
+      #hero .nb-main-logo {
+        width: 115px !important;
+      }
+
+      .nb-brand-name {
+        font-size: 25px;
+      }
+
+      .nb-brand-subtitle {
+        font-size: 9px;
+        letter-spacing: 1px;
+      }
+
+      .nb-visual-grid {
+        gap: 10px;
+      }
+
+      .nb-visual-card {
+        min-height: 120px;
+        padding: 12px;
+      }
+
+      .nb-visual-card h3 {
+        font-size: 13px;
+      }
+
+      #hero .nb-visual-card p {
+        font-size: 11px;
+      }
+
+      .nb-visual-card i {
+        font-size: 22px;
+        margin-bottom: 9px;
+      }
+
+      #main .home-section {
+        padding: 48px 0;
+      }
+
+      #main > #services {
+        padding-top: 42px;
+      }
+
+      #main .section-title h2 {
+        font-size: 28px !important;
+      }
+
+      #main .section-title p {
+        font-size: 14px !important;
+      }
+
+      #main .home-card {
+        padding: 23px;
+      }
+
+      #main .assessment-box {
+        padding: 23px;
+      }
+
+      .nb-about-visual {
+        padding: 20px;
+      }
+
+      .nb-about-item {
+        padding: 14px;
+      }
+
+      .nb-values {
         grid-template-columns: 1fr;
+      }
+
+      .nb-product-mark {
+        font-size: 22px;
+      }
+
+      #main .cta-section {
+        padding: 55px 16px;
+      }
+
+      .nb-footer-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+        gap: 28px 18px;
+      }
+
+      .nb-footer-brand-column,
+      .nb-footer-contact-column {
+        grid-column: 1 / -1;
+      }
+
+      #footer.footer-premium {
+        padding-bottom: 145px;
+      }
+
+      .sticky-cta {
+        right: 12px !important;
+        bottom: 72px !important;
+      }
+
+      .sticky-cta a {
+        min-width: 100px;
+        min-height: 38px;
+        font-size: 12px;
+        padding: 8px 12px;
+      }
+
+      .back-to-top {
+        right: 12px !important;
+        bottom: 14px !important;
+      }
+
+    }
+
+    @media (max-width: 350px) {
+
+      #hero h1 {
+        font-size: 30px !important;
+      }
+
+      .nb-visual-grid,
+      .nb-footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      html {
+        scroll-behavior: auto !important;
+      }
+
+      .home-card,
+      .nb-visual-card,
+      .process-card {
+        transition: none !important;
+      }
+
+      .home-card:hover,
+      .nb-visual-card:hover,
+      .process-card:hover {
+        transform: none !important;
       }
 
     }
@@ -417,22 +1795,21 @@
 
 <body>
 
-<!-- ==================================================
+<!-- ==========================================
      HEADER
-================================================== -->
+========================================== -->
 
-<header id="header" class="fixed-top d-flex align-items-center">
+<header id="header"
+        class="fixed-top d-flex align-items-center">
 
   <div class="container d-flex align-items-center justify-content-between">
 
     <div class="logo">
-
       <a href="/">
         <img src="/assets/img/nano-log.png"
              alt="Nanobricks"
              height="40">
       </a>
-
     </div>
 
     <nav id="navbar" class="navbar">
@@ -440,8 +1817,6 @@
       <ul>
 
         <li><a href="/">Home</a></li>
-
-        <!-- SERVICES DROPDOWN -->
 
         <li class="dropdown">
 
@@ -478,7 +1853,7 @@
 
             <li>
               <a href="/services/devops-automation/">
-                DevOps & Automation
+                DevOps &amp; Automation
               </a>
             </li>
 
@@ -496,7 +1871,7 @@
 
             <li>
               <a href="/services/backup-continuity/">
-                Backup & Continuity
+                Backup &amp; Continuity
               </a>
             </li>
 
@@ -510,8 +1885,6 @@
 
         </li>
 
-        <!-- TOOLS DROPDOWN -->
-
         <li class="dropdown">
 
           <a href="/tools/">
@@ -521,9 +1894,7 @@
 
           <ul>
 
-            <li>
-              <a href="/tools/">All Tools</a>
-            </li>
+            <li><a href="/tools/">All Tools</a></li>
 
             <li>
               <a href="/tools/endpoint-assessment/">
@@ -532,15 +1903,11 @@
             </li>
 
             <li>
-              <a href="/tools/endpoint360/">
-                Endpoint360
-              </a>
+              <a href="/tools/endpoint360/">Endpoint360</a>
             </li>
 
             <li>
-              <a href="/tools/threat360/">
-                Threat360
-              </a>
+              <a href="/tools/threat360/">Threat360</a>
             </li>
 
             <li>
@@ -550,8 +1917,6 @@
           </ul>
 
         </li>
-
-        <!-- CASE STUDIES DROPDOWN -->
 
         <li class="dropdown">
 
@@ -563,9 +1928,7 @@
           <ul>
 
             <li>
-              <a href="/case-studies/">
-                All Case Studies
-              </a>
+              <a href="/case-studies/">All Case Studies</a>
             </li>
 
             <li>
@@ -597,11 +1960,9 @@
         <li><a href="#contact">Contact</a></li>
 
         <li>
-
           <a class="getstarted scrollto" href="#enquiry">
             Talk to Us
           </a>
-
         </li>
 
       </ul>
@@ -614,55 +1975,170 @@
 
 </header>
 
-<!-- ==================================================
-     HERO
-================================================== -->
+<!-- ==========================================
+     PREMIUM COMPACT HERO
+========================================== -->
 
 <section id="hero" class="d-flex align-items-center">
 
   <div class="container">
 
-    <div class="row gy-4 align-items-center">
+    <div class="row nb-hero-row align-items-center">
 
-      <div class="col-lg-6 d-flex flex-column justify-content-center">
+      <!-- LEFT SIDE CONTENT -->
+
+      <div class="col-lg-6 nb-hero-content d-flex flex-column justify-content-center">
+
+        <div class="nb-eyebrow">
+          <i class="bi bi-stars"></i>
+          Your Business Technology Partner
+        </div>
 
         <h1>
-          Software & Technology Solutions for Growing Businesses
+          Build better software.
+          <span>Grow with technology.</span>
         </h1>
 
-        <h2>
-          We build custom software, manage your IT and help your
-          business grow with reliable technology. From digital
-          applications to complete office IT solutions, we bring
-          your technology needs together under one roof.
-        </h2>
+        <p class="nb-hero-description">
+          Custom software, managed IT and complete technology
+          solutions for growing businesses. We help you build
+          digital solutions, manage everyday IT and prepare
+          your business for what comes next.
+        </p>
 
         <div class="hero-buttons">
 
-          <a href="#services" class="btn btn-success">
+          <a href="#services"
+             class="btn btn-success"
+             onclick="gtag('event','explore_services_click');">
+
             Explore Our Services
+            <i class="bi bi-arrow-right"></i>
+
           </a>
 
-          <a href="#enquiry" class="btn btn-outline-dark">
+          <a href="#enquiry"
+             class="btn btn-outline-dark"
+             onclick="gtag('event','hero_enquiry_click');">
+
+            <i class="bi bi-chat-dots"></i>
             Talk to Us
+
           </a>
 
         </div>
 
-        <p class="mt-3"
-           style="font-size:14px;color:#647168;">
+        <div class="nb-hero-note">
 
-          Software Development • Managed IT • Business IT • Cloud • Security
+          <span>
+            <i class="bi bi-check-circle"></i>
+            Custom Solutions
+          </span>
 
-        </p>
+          <span>
+            <i class="bi bi-check-circle"></i>
+            Ongoing IT Support
+          </span>
+
+          <span>
+            <i class="bi bi-check-circle"></i>
+            Business-Focused
+          </span>
+
+        </div>
 
       </div>
 
-      <div class="col-lg-6 text-center">
+      <!-- RIGHT SIDE BRAND SHOWCASE -->
 
-        <img src="/assets/img/nano-logo.jpg"
-             class="img-fluid animated"
-             alt="Nanobricks Software and Technology Solutions">
+      <div class="col-lg-6 nb-hero-brand-column">
+
+        <div class="nb-hero-visual">
+
+          <div class="nb-visual-accent"></div>
+
+          <div class="nb-brand-showcase">
+
+            <img src="/assets/img/nano-log.png"
+                 class="nb-main-logo"
+                 alt="Nanobricks original company logo">
+
+            <div class="nb-brand-name">
+              NANOBRICKS
+            </div>
+
+            <div class="nb-brand-subtitle">
+              Software &amp; Technology Solutions
+            </div>
+
+          </div>
+
+          <div class="nb-visual-grid">
+
+            <a href="/services/web-software/"
+               class="nb-visual-card nb-visual-blue">
+
+              <i class="bi bi-code-slash"></i>
+
+              <h3>Software Development</h3>
+
+              <p>
+                Custom applications, websites
+                and business automation.
+              </p>
+
+            </a>
+
+            <a href="/services/managed-it/"
+               class="nb-visual-card nb-visual-green">
+
+              <i class="bi bi-headset"></i>
+
+              <h3>Managed IT Services</h3>
+
+              <p>
+                Ongoing support, maintenance
+                and technology management.
+              </p>
+
+            </a>
+
+            <a href="/services/business-it-setup/"
+               class="nb-visual-card nb-visual-teal">
+
+              <i class="bi bi-building-gear"></i>
+
+              <h3>Business IT Setup</h3>
+
+              <p>
+                Complete technology solutions
+                for modern workplaces.
+              </p>
+
+            </a>
+
+            <a href="/services/cloud-services/"
+               class="nb-visual-card nb-visual-navy">
+
+              <i class="bi bi-cloud-check"></i>
+
+              <h3>Cloud &amp; Security</h3>
+
+              <p>
+                Modern infrastructure
+                and security-aware solutions.
+              </p>
+
+            </a>
+
+          </div>
+
+          <div class="nb-visual-footer">
+            We pay attention to every minute detail
+            to solve the problem.
+          </div>
+
+        </div>
 
       </div>
 
@@ -674,9 +2150,9 @@
 
 <main id="main">
 
-<!-- ==================================================
+<!-- ==========================================
      PRIMARY SERVICES
-================================================== -->
+========================================== -->
 
 <section id="services" class="home-section alt">
 
@@ -684,24 +2160,23 @@
 
     <div class="section-title">
 
-      <h2>Software & Technology Services</h2>
+      <h2>Software &amp; Technology Services</h2>
 
       <p>
-        Everything your business needs to build, manage and improve
-        its technology, from individual projects to ongoing support.
+        From custom software projects to ongoing IT support,
+        discover technology solutions built around your
+        business requirements.
       </p>
 
     </div>
 
     <div class="row gy-4">
 
-      <!-- SOFTWARE DEVELOPMENT -->
-
       <div class="col-lg-4 col-md-6">
 
         <div class="home-card">
 
-          <div class="home-card-icon">
+          <div class="home-card-icon icon-blue">
             <i class="bi bi-code-slash"></i>
           </div>
 
@@ -709,12 +2184,12 @@
 
           <p>
             Custom business software, professional websites,
-            web applications, customer portals, dashboards,
-            system integrations and workflow automation.
+            web applications, customer portals, dashboards
+            and workflow automation.
           </p>
 
           <a href="/services/web-software/" class="read-more">
-            Learn More
+            Explore Software Services
             <i class="bi bi-arrow-right"></i>
           </a>
 
@@ -722,27 +2197,25 @@
 
       </div>
 
-      <!-- MANAGED IT -->
-
       <div class="col-lg-4 col-md-6">
 
         <div class="home-card">
 
-          <div class="home-card-icon">
+          <div class="home-card-icon icon-green">
             <i class="bi bi-headset"></i>
           </div>
 
           <h3>Managed IT Services</h3>
 
           <p>
-            Ongoing IT support, system maintenance, device
-            management, software updates, business email
-            and backup reviews through monthly or annual
-            service arrangements.
+            Ongoing IT support, device management,
+            system maintenance, software updates,
+            business email and backup reviews through
+            monthly or annual service arrangements.
           </p>
 
           <a href="/services/managed-it/" class="read-more">
-            Learn More
+            Explore Managed IT
             <i class="bi bi-arrow-right"></i>
           </a>
 
@@ -750,13 +2223,11 @@
 
       </div>
 
-      <!-- BUSINESS IT SETUP -->
-
       <div class="col-lg-4 col-md-6">
 
         <div class="home-card">
 
-          <div class="home-card-icon">
+          <div class="home-card-icon icon-teal">
             <i class="bi bi-building-gear"></i>
           </div>
 
@@ -765,12 +2236,12 @@
           <p>
             Complete office technology setup, including
             computers, networking, Wi-Fi, printers,
-            business email, shared storage, software
-            licensing and security configuration.
+            business email, shared storage and
+            software licensing.
           </p>
 
           <a href="/services/business-it-setup/" class="read-more">
-            Learn More
+            Explore Business IT
             <i class="bi bi-arrow-right"></i>
           </a>
 
@@ -778,13 +2249,11 @@
 
       </div>
 
-      <!-- CLOUD SERVICES -->
-
       <div class="col-lg-4 col-md-6">
 
         <div class="home-card">
 
-          <div class="home-card-icon">
+          <div class="home-card-icon icon-cyan">
             <i class="bi bi-cloud"></i>
           </div>
 
@@ -793,11 +2262,11 @@
           <p>
             Cloud setup, migration, infrastructure design,
             ongoing management and cost optimization
-            across AWS, Microsoft Azure and Google Cloud.
+            across cloud environments.
           </p>
 
           <a href="/services/cloud-services/" class="read-more">
-            Learn More
+            Explore Cloud Services
             <i class="bi bi-arrow-right"></i>
           </a>
 
@@ -805,26 +2274,24 @@
 
       </div>
 
-      <!-- DEVOPS AND AUTOMATION -->
-
       <div class="col-lg-4 col-md-6">
 
         <div class="home-card">
 
-          <div class="home-card-icon">
-            <i class="bi bi-git"></i>
+          <div class="home-card-icon icon-navy">
+            <i class="bi bi-diagram-3"></i>
           </div>
 
-          <h3>DevOps & Automation</h3>
+          <h3>DevOps &amp; Automation</h3>
 
           <p>
             Simplify technology operations with automated
-            deployments, CI/CD pipelines, Terraform,
-            containers and infrastructure automation.
+            deployments, connected systems, infrastructure
+            automation and efficient development processes.
           </p>
 
           <a href="/services/devops-automation/" class="read-more">
-            Learn More
+            Explore Automation
             <i class="bi bi-arrow-right"></i>
           </a>
 
@@ -832,27 +2299,25 @@
 
       </div>
 
-      <!-- CYBERSECURITY -->
-
       <div class="col-lg-4 col-md-6">
 
         <div class="home-card">
 
-          <div class="home-card-icon">
+          <div class="home-card-icon icon-green">
             <i class="bi bi-shield-lock"></i>
           </div>
 
           <h3>Cybersecurity</h3>
 
           <p>
-            Protect business systems and information through
+            Protect business systems and information with
             security assessments, vulnerability reviews,
             access controls, endpoint protection and
-            security improvements.
+            practical security improvements.
           </p>
 
           <a href="/services/cybersecurity/" class="read-more">
-            Learn More
+            Explore Cybersecurity
             <i class="bi bi-arrow-right"></i>
           </a>
 
@@ -866,9 +2331,9 @@
 
 </section>
 
-<!-- ==================================================
+<!-- ==========================================
      ADDITIONAL TECHNOLOGY SERVICES
-================================================== -->
+========================================== -->
 
 <section class="home-section">
 
@@ -879,30 +2344,28 @@
       <h2>Additional Technology Services</h2>
 
       <p>
-        Specialized support to protect, improve and plan
-        your business technology.
+        Specialized solutions to help protect, improve
+        and plan your business technology.
       </p>
 
     </div>
 
     <div class="row gy-4">
 
-      <!-- CLOUD SECURITY -->
-
-      <div class="col-lg-4">
+      <div class="col-lg-4 col-md-6">
 
         <div class="home-card">
 
-          <div class="home-card-icon">
-            <i class="bi bi-cloud-lock"></i>
+          <div class="home-card-icon icon-blue">
+            <i class="bi bi-cloud-check"></i>
           </div>
 
           <h3>Cloud Security</h3>
 
           <p>
             Cloud security assessments, identity and access
-            management, CNAPP and CSPM reviews, configuration
-            hardening and security remediation support.
+            reviews, configuration improvements, security
+            monitoring guidance and remediation support.
           </p>
 
           <a href="/services/cloud-security/" class="read-more">
@@ -914,22 +2377,20 @@
 
       </div>
 
-      <!-- BACKUP AND CONTINUITY -->
-
-      <div class="col-lg-4">
+      <div class="col-lg-4 col-md-6">
 
         <div class="home-card">
 
-          <div class="home-card-icon">
+          <div class="home-card-icon icon-teal">
             <i class="bi bi-database-check"></i>
           </div>
 
-          <h3>Backup & Business Continuity</h3>
+          <h3>Backup &amp; Continuity</h3>
 
           <p>
-            Backup assessment, monitoring, recovery readiness
-            and continuity planning for important business
-            systems and information.
+            Backup assessment, monitoring, recovery
+            readiness and continuity planning for
+            important business systems and data.
           </p>
 
           <a href="/services/backup-continuity/" class="read-more">
@@ -941,13 +2402,11 @@
 
       </div>
 
-      <!-- IT CONSULTING -->
-
-      <div class="col-lg-4">
+      <div class="col-lg-4 col-md-6">
 
         <div class="home-card">
 
-          <div class="home-card-icon">
+          <div class="home-card-icon icon-green">
             <i class="bi bi-lightbulb"></i>
           </div>
 
@@ -955,9 +2414,8 @@
 
           <p>
             Practical guidance for software requirements,
-            technology investments, hardware planning,
-            licensing, cloud adoption, IT infrastructure
-            and business modernization.
+            hardware planning, licensing, cloud adoption
+            and technology modernization.
           </p>
 
           <a href="/services/it-consulting/" class="read-more">
@@ -975,100 +2433,157 @@
 
 </section>
 
-<!-- ==================================================
+<!-- ==========================================
      ABOUT NANOBRICKS
-================================================== -->
+========================================== -->
 
-<section id="about" class="about home-section">
+<section id="about" class="home-section alt">
 
   <div class="container">
 
-    <div class="row justify-content-between gy-5">
+    <div class="row gy-5 align-items-center">
 
-      <div class="col-lg-5 d-flex align-items-center justify-content-center about-img">
+      <div class="col-lg-6">
 
-        <img src="/assets/img/about-img.svg"
-             class="img-fluid"
-             alt="About Nanobricks Software and Technology Solutions">
+        <div class="nb-about-visual">
+
+          <h3>One technology partner.</h3>
+
+          <div class="nb-about-item">
+
+            <i class="bi bi-code-slash"></i>
+
+            <div>
+              <strong>Build</strong>
+              <p>
+                Create software, websites and digital
+                solutions that fit your business.
+              </p>
+            </div>
+
+          </div>
+
+          <div class="nb-about-item">
+
+            <i class="bi bi-pc-display"></i>
+
+            <div>
+              <strong>Manage</strong>
+              <p>
+                Keep computers, networks, applications
+                and everyday IT organized and supported.
+              </p>
+            </div>
+
+          </div>
+
+          <div class="nb-about-item">
+
+            <i class="bi bi-graph-up-arrow"></i>
+
+            <div>
+              <strong>Modernize</strong>
+              <p>
+                Improve business processes through
+                automation and modern technology.
+              </p>
+            </div>
+
+          </div>
+
+          <div class="nb-about-item">
+
+            <i class="bi bi-shield-check"></i>
+
+            <div>
+              <strong>Secure</strong>
+              <p>
+                Strengthen technology, access controls
+                and business security practices.
+              </p>
+            </div>
+
+          </div>
+
+        </div>
 
       </div>
 
-      <div class="col-lg-6 pt-lg-0">
+      <div class="col-lg-6">
 
-        <h3>About Nanobricks</h3>
+        <h2 class="nb-about-heading">
+          About Nanobricks
+        </h2>
 
-        <p>
+        <p class="nb-about-copy">
           Nanobricks is a Hyderabad-based software development
           and technology solutions company helping businesses
           build, manage, modernize and secure their technology.
         </p>
 
-        <p>
-          Our services include custom software development,
-          professional websites, managed IT services, complete
-          business IT setup, cloud solutions, automation,
-          cybersecurity and technology consulting.
+        <p class="nb-about-copy">
+          We bring together software development, managed IT,
+          business infrastructure, cloud services and
+          cybersecurity to simplify your technology needs.
         </p>
 
-        <p>
-          Whether you are starting a new business, improving
-          your existing systems or looking for ongoing IT
-          support, we focus on practical solutions that fit
-          your business requirements.
+        <p class="nb-about-copy">
+          Whether you are building a new application, setting
+          up an office or improving your existing systems,
+          our approach focuses on clear communication,
+          practical solutions and long-term support.
         </p>
 
-        <p>
-          Through Nanobricks Academy, we also offer practical
-          technology training, workshops and learning programs
-          for students, professionals and institutions.
+        <p class="nb-about-copy">
+          Through <a href="/academy/">Nanobricks Academy</a>,
+          we also offer technology training, workshops
+          and learning programs.
         </p>
 
-        <div class="mt-4 mb-4">
+        <div class="nb-values">
+
+          <div class="nb-value">
+            <i class="bi bi-check-circle-fill"></i>
+            Business-Focused Solutions
+          </div>
+
+          <div class="nb-value">
+            <i class="bi bi-check-circle-fill"></i>
+            Software &amp; IT Expertise
+          </div>
+
+          <div class="nb-value">
+            <i class="bi bi-check-circle-fill"></i>
+            Flexible Support Models
+          </div>
+
+          <div class="nb-value">
+            <i class="bi bi-check-circle-fill"></i>
+            Continuous Improvement
+          </div>
+
+        </div>
+
+        <div class="d-flex flex-wrap gap-3 mt-4">
 
           <a href="/assets/docs/Nanobricks-Company-Profile.pdf"
-             class="btn btn-success"
+             class="btn btn-success nb-profile-button"
              target="_blank"
              rel="noopener"
              onclick="gtag('event','company_profile_download');">
 
-            <i class="bi bi-file-earmark-pdf me-2"></i>
-            Download Company Profile 2027
+            <i class="bi bi-file-earmark-pdf"></i>
+            Company Profile 2027
 
           </a>
 
-        </div>
+          <a href="/company-story/"
+             class="btn btn-outline-success d-inline-flex align-items-center gap-2">
 
-        <div class="row gy-4 mt-2">
+            Our Story
+            <i class="bi bi-arrow-right"></i>
 
-          <div class="col-md-6">
-
-            <i class="bi bi-check-circle"></i>
-
-            <h4>Why Nanobricks</h4>
-
-            <ul>
-              <li>Complete Technology Solutions</li>
-              <li>Software & IT Expertise</li>
-              <li>Flexible Support Models</li>
-              <li>Business-Focused Approach</li>
-            </ul>
-
-          </div>
-
-          <div class="col-md-6">
-
-            <i class="bi bi-box-seam"></i>
-
-            <h4>Core Values</h4>
-
-            <ul>
-              <li>Commitment</li>
-              <li>Quality</li>
-              <li>Innovation</li>
-              <li>Continuous Improvement</li>
-            </ul>
-
-          </div>
+          </a>
 
         </div>
 
@@ -1080,21 +2595,22 @@
 
 </section>
 
-<!-- ==================================================
+<!-- ==========================================
      SOFTWARE PRODUCTS AND FREE TOOLS
-================================================== -->
+========================================== -->
 
-<section id="products" class="home-section alt">
+<section id="products" class="home-section">
 
   <div class="container">
 
     <div class="section-title">
 
-      <h2>Software Products & Free Tools</h2>
+      <h2>Software Products &amp; Free Tools</h2>
 
       <p>
-        Explore software and online utilities developed by
-        Nanobricks to simplify everyday technology tasks.
+        Explore software and practical online utilities
+        developed by Nanobricks to simplify everyday
+        technology tasks.
       </p>
 
     </div>
@@ -1107,16 +2623,31 @@
 
         <div class="home-card">
 
-          <div class="home-card-icon">
-            <i class="bi bi-pc-display"></i>
+          <div class="nb-product-preview endpoint">
+
+            <div class="nb-product-top">
+              <span>Windows Application</span>
+              <i class="bi bi-windows"></i>
+            </div>
+
+            <div class="nb-product-mark">
+              <i class="bi bi-pc-display"></i>
+              Endpoint360
+            </div>
+
+            <div class="nb-product-bottom">
+              Device Health • Security • Compliance
+            </div>
+
           </div>
 
           <h3>Nanobricks Endpoint360</h3>
 
           <p>
-            Windows endpoint assessment software for system
-            inventory, device health, security configuration,
-            compliance evaluation and interactive reporting.
+            Windows endpoint assessment software for
+            system inventory, device health, security
+            configuration, compliance evaluation
+            and interactive reporting.
           </p>
 
           <a href="/tools/endpoint360/" class="read-more">
@@ -1134,16 +2665,31 @@
 
         <div class="home-card">
 
-          <div class="home-card-icon">
-            <i class="bi bi-shield-check"></i>
+          <div class="nb-product-preview threat">
+
+            <div class="nb-product-top">
+              <span>Online Security Tool</span>
+              <i class="bi bi-globe2"></i>
+            </div>
+
+            <div class="nb-product-mark">
+              <i class="bi bi-shield-check"></i>
+              Threat360
+            </div>
+
+            <div class="nb-product-bottom">
+              Vulnerabilities • CVE Lookup
+            </div>
+
           </div>
 
           <h3>Nanobricks Threat360</h3>
 
           <p>
-            Vulnerability intelligence and CVE lookup tools
-            that help technology professionals explore
-            publicly available security information.
+            Vulnerability intelligence and CVE lookup
+            tools that help technology professionals
+            explore publicly available security
+            information.
           </p>
 
           <a href="/tools/threat360/" class="read-more">
@@ -1161,16 +2707,31 @@
 
         <div class="home-card">
 
-          <div class="home-card-icon">
-            <i class="bi bi-grid"></i>
+          <div class="nb-product-preview utilities">
+
+            <div class="nb-product-top">
+              <span>Browser-Based Utilities</span>
+              <i class="bi bi-browser-chrome"></i>
+            </div>
+
+            <div class="nb-product-mark">
+              <i class="bi bi-grid"></i>
+              Online Tools
+            </div>
+
+            <div class="nb-product-bottom">
+              PDF • Images • Cloud • IT Utilities
+            </div>
+
           </div>
 
           <h3>Free Online Tools</h3>
 
           <p>
-            Access browser-based PDF tools, image utilities,
-            cloud tools, security utilities and everyday
-            productivity tools from one platform.
+            Access browser-based PDF tools, image
+            utilities, cloud tools, security utilities
+            and everyday productivity tools from one
+            platform.
           </p>
 
           <a href="/tools/" class="read-more">
@@ -1197,55 +2758,49 @@
 
 </section>
 
-<!-- ==================================================
+<!-- ==========================================
      CASE STUDIES
-================================================== -->
+========================================== -->
 
-<section id="case-studies" class="home-section">
+<section id="case-studies" class="home-section alt">
 
   <div class="container">
 
     <div class="section-title">
 
-      <h2>Case Studies & Technology Solutions</h2>
+      <h2>Case Studies &amp; Technology Solutions</h2>
 
       <p>
-        Explore our practical approach to business IT,
-        technology improvement and software-driven solutions.
+        Explore our practical approach to improving
+        business technology, software and IT operations.
       </p>
 
     </div>
 
     <div class="row gy-4">
 
-      <!-- SMALL BUSINESS IT STANDARDIZATION -->
-
       <div class="col-lg-6">
 
-        <div class="home-card h-100">
+        <div class="home-card">
 
-          <div class="home-card-icon">
+          <div class="home-card-icon icon-green">
             <i class="bi bi-pc-display-horizontal"></i>
           </div>
 
-          <div class="mb-3">
-
-            <span class="badge bg-success">
-              Case Study
-            </span>
-
-          </div>
+          <span class="nb-case-label">
+            Project Case Study
+          </span>
 
           <h3>Small Business IT Standardization</h3>
 
           <p>
-            A practical approach to improving consistency,
-            security and supportability across business
-            computers, user access, applications, shared
-            data and everyday IT operations.
+            A practical business IT engagement focused
+            on improving computer configuration,
+            user access, shared data, applications,
+            security and everyday IT operations.
           </p>
 
-          <div class="mt-4">
+          <div class="nb-case-action">
 
             <a href="/case-studies/small-business-it-standardization/"
                class="btn btn-success">
@@ -1261,37 +2816,31 @@
 
       </div>
 
-      <!-- GROWING BUSINESS IT MODERNIZATION -->
-
       <div class="col-lg-6">
 
-        <div class="home-card h-100">
+        <div class="home-card">
 
-          <div class="home-card-icon">
+          <div class="home-card-icon icon-blue">
             <i class="bi bi-diagram-3"></i>
           </div>
 
-          <div class="mb-3">
+          <span class="nb-case-label blueprint">
+            Solution Blueprint
+          </span>
 
-            <span class="badge bg-secondary">
-              Solution Blueprint
-            </span>
-
-          </div>
-
-          <h3>Growing Business IT Architecture & Modernization</h3>
+          <h3>Growing Business IT Modernization</h3>
 
           <p>
             A broader technology modernization approach
             covering infrastructure, cloud, identity,
             cybersecurity, backup, business applications,
-            automation, monitoring and IT governance.
+            automation and IT governance.
           </p>
 
-          <div class="mt-4">
+          <div class="nb-case-action">
 
             <a href="/case-studies/mid-size-business-it-standardization/"
-               class="btn btn-success">
+               class="btn btn-outline-success">
 
               Explore Blueprint
               <i class="bi bi-arrow-right ms-2"></i>
@@ -1309,7 +2858,7 @@
     <div class="text-center mt-4">
 
       <a href="/case-studies/" class="btn btn-outline-success">
-        View All Case Studies & Blueprints
+        View All Case Studies &amp; Blueprints
       </a>
 
     </div>
@@ -1318,11 +2867,11 @@
 
 </section>
 
-<!-- ==================================================
-     INDUSTRIES
-================================================== -->
+<!-- ==========================================
+     WHO WE WORK WITH
+========================================== -->
 
-<section id="industries" class="home-section alt">
+<section id="industries" class="home-section">
 
   <div class="container">
 
@@ -1331,140 +2880,123 @@
       <h2>Who We Work With</h2>
 
       <p>
-        Flexible software and technology services for
-        growing businesses, startups and institutions.
+        Flexible software and technology solutions
+        for growing businesses across industries.
       </p>
 
     </div>
 
     <div class="row gy-4">
 
-      <!-- STARTUPS AND SMES -->
-
       <div class="col-lg-4 col-md-6">
 
-        <div class="home-card text-center">
+        <div class="home-card">
 
-          <div class="home-card-icon mx-auto">
+          <div class="home-card-icon icon-blue">
             <i class="bi bi-rocket-takeoff"></i>
           </div>
 
-          <h4>Startups & SMEs</h4>
+          <h4>Startups &amp; SMEs</h4>
 
           <p>
-            Business websites, custom software, cloud
-            infrastructure, office IT and ongoing
-            technology support.
+            Business applications, websites, cloud
+            infrastructure and ongoing IT support.
           </p>
 
         </div>
 
       </div>
 
-      <!-- EDUCATION -->
-
       <div class="col-lg-4 col-md-6">
 
-        <div class="home-card text-center">
+        <div class="home-card">
 
-          <div class="home-card-icon mx-auto">
+          <div class="home-card-icon icon-purple">
             <i class="bi bi-mortarboard"></i>
           </div>
 
-          <h4>Education & Institutions</h4>
+          <h4>Education &amp; Institutions</h4>
 
           <p>
-            Educational software, websites, IT support,
-            cloud solutions, workshops and professional
-            technology training.
+            Educational software, websites, IT support
+            and professional technology training.
           </p>
 
         </div>
 
       </div>
 
-      <!-- PROFESSIONAL SERVICES -->
-
       <div class="col-lg-4 col-md-6">
 
-        <div class="home-card text-center">
+        <div class="home-card">
 
-          <div class="home-card-icon mx-auto">
+          <div class="home-card-icon icon-green">
             <i class="bi bi-briefcase"></i>
           </div>
 
           <h4>Professional Services</h4>
 
           <p>
-            Business applications, managed IT,
-            document management, productivity platforms
-            and ongoing support.
+            Business software, document management,
+            productivity platforms and managed IT.
           </p>
 
         </div>
 
       </div>
 
-      <!-- REAL ESTATE -->
-
       <div class="col-lg-4 col-md-6">
 
-        <div class="home-card text-center">
+        <div class="home-card">
 
-          <div class="home-card-icon mx-auto">
+          <div class="home-card-icon icon-amber">
             <i class="bi bi-house-door"></i>
           </div>
 
           <h4>Real Estate</h4>
 
           <p>
-            Professional websites, enquiry management,
-            business applications, office infrastructure
-            and IT support.
+            Websites, enquiry management, business
+            applications and office IT infrastructure.
           </p>
 
         </div>
 
       </div>
 
-      <!-- RETAIL AND HOSPITALITY -->
-
       <div class="col-lg-4 col-md-6">
 
-        <div class="home-card text-center">
+        <div class="home-card">
 
-          <div class="home-card-icon mx-auto">
+          <div class="home-card-icon icon-red">
             <i class="bi bi-shop"></i>
           </div>
 
-          <h4>Retail & Hospitality</h4>
+          <h4>Retail &amp; Hospitality</h4>
 
           <p>
-            Digital solutions, business websites, workflow
-            automation, office infrastructure and
-            technology support.
+            Digital solutions, business websites,
+            workflow automation and technology support.
           </p>
 
         </div>
 
       </div>
 
-      <!-- ENGINEERING AND MANUFACTURING -->
-
       <div class="col-lg-4 col-md-6">
 
-        <div class="home-card text-center">
+        <div class="home-card">
 
-          <div class="home-card-icon mx-auto">
+          <div class="home-card-icon icon-cyan">
             <i class="bi bi-building"></i>
           </div>
 
-          <h4>Engineering & Manufacturing</h4>
+          <h4>Engineering &amp; Manufacturing</h4>
 
           <p>
-            Business software, computer standardization,
-            shared data management, reporting tools
-            and reliable IT infrastructure.
+            Business software, reporting tools,
+            computer standardization and shared data
+            management.
           </p>
 
         </div>
@@ -1477,11 +3009,11 @@
 
 </section>
 
-<!-- ==================================================
-     OUR PROCESS
-================================================== -->
+<!-- ==========================================
+     HOW WE WORK
+========================================== -->
 
-<section id="process" class="home-section">
+<section id="process" class="home-section alt">
 
   <div class="container">
 
@@ -1491,104 +3023,104 @@
 
       <p>
         A clear and practical approach from understanding
-        your requirements to ongoing support and improvement.
+        your requirements to ongoing support.
       </p>
 
     </div>
 
     <div class="row gy-4">
 
-      <div class="col-lg-2 col-md-4">
+      <div class="col-lg-2 col-md-4 col-6">
 
         <div class="process-card">
+
+          <span class="nb-step-number">STEP 01</span>
 
           <i class="bi bi-chat-dots"></i>
 
           <h4>Understand</h4>
 
-          <p>
-            Learn your business goals, challenges and requirements.
-          </p>
+          <p>Learn your business goals and requirements.</p>
 
         </div>
 
       </div>
 
-      <div class="col-lg-2 col-md-4">
+      <div class="col-lg-2 col-md-4 col-6">
 
         <div class="process-card">
+
+          <span class="nb-step-number">STEP 02</span>
 
           <i class="bi bi-lightbulb"></i>
 
           <h4>Plan</h4>
 
-          <p>
-            Define the right solution, scope and approach.
-          </p>
+          <p>Define the right solution and project scope.</p>
 
         </div>
 
       </div>
 
-      <div class="col-lg-2 col-md-4">
+      <div class="col-lg-2 col-md-4 col-6">
 
         <div class="process-card">
+
+          <span class="nb-step-number">STEP 03</span>
 
           <i class="bi bi-code-slash"></i>
 
           <h4>Build</h4>
 
-          <p>
-            Develop, configure or implement the agreed solution.
-          </p>
+          <p>Develop or implement the agreed solution.</p>
 
         </div>
 
       </div>
 
-      <div class="col-lg-2 col-md-4">
+      <div class="col-lg-2 col-md-4 col-6">
 
         <div class="process-card">
 
-          <i class="bi bi-shield-check"></i>
+          <span class="nb-step-number">STEP 04</span>
+
+          <i class="bi bi-clipboard-check"></i>
 
           <h4>Verify</h4>
 
-          <p>
-            Test functionality, configuration and security.
-          </p>
+          <p>Test functionality, quality and configuration.</p>
 
         </div>
 
       </div>
 
-      <div class="col-lg-2 col-md-4">
+      <div class="col-lg-2 col-md-4 col-6">
 
         <div class="process-card">
+
+          <span class="nb-step-number">STEP 05</span>
 
           <i class="bi bi-headset"></i>
 
           <h4>Support</h4>
 
-          <p>
-            Provide agreed operational and maintenance support.
-          </p>
+          <p>Provide agreed maintenance and IT support.</p>
 
         </div>
 
       </div>
 
-      <div class="col-lg-2 col-md-4">
+      <div class="col-lg-2 col-md-4 col-6">
 
         <div class="process-card">
 
-          <i class="bi bi-arrow-up-circle"></i>
+          <span class="nb-step-number">STEP 06</span>
+
+          <i class="bi bi-graph-up-arrow"></i>
 
           <h4>Improve</h4>
 
-          <p>
-            Review opportunities for better performance and efficiency.
-          </p>
+          <p>Identify opportunities for better performance.</p>
 
         </div>
 
@@ -1600,11 +3132,11 @@
 
 </section>
 
-<!-- ==================================================
+<!-- ==========================================
      BUSINESS IT ASSESSMENT
-================================================== -->
+========================================== -->
 
-<section id="it-assessment" class="home-section alt">
+<section id="it-assessment" class="home-section">
 
   <div class="container">
 
@@ -1614,84 +3146,79 @@
 
       <p>
         Understand your current technology environment
-        before deciding what to fix, replace or improve.
+        before deciding what to improve, fix or replace.
       </p>
 
     </div>
 
     <div class="row justify-content-center">
 
-      <div class="col-lg-10">
+      <div class="col-lg-11">
 
         <div class="assessment-box">
 
-          <div class="row align-items-center gy-4">
+          <div class="row gy-4 align-items-center">
 
             <div class="col-lg-8">
 
-              <h4 class="mb-3">
-                Get a Clear View of Your Business IT
-              </h4>
+              <h4>Get a Clear View of Your Business IT</h4>
 
               <p>
-                Share a few details about your users, computers,
-                business email, backups, cloud, security,
-                networking and current IT challenges.
+                Share a few details about your computers,
+                users, business email, cloud, backups,
+                networks and current IT challenges.
               </p>
 
-              <p class="mb-3">
-                Nanobricks can use this information to understand
-                your requirements and recommend practical next
-                steps for improvements, new projects or ongoing
-                Managed IT and AMC support.
+              <p>
+                Nanobricks can use this information to
+                recommend practical next steps for new
+                projects, technology improvements or
+                ongoing Managed IT and AMC support.
               </p>
 
-              <div class="d-flex flex-wrap gap-3"
-                   style="font-size:14px;color:#526158;">
+              <div class="d-flex flex-wrap gap-2">
 
-                <span>
-                  <i class="bi bi-check-circle-fill text-success me-1"></i>
-                  Computers & Devices
+                <span class="nb-assessment-feature">
+                  <i class="bi bi-check-circle me-1"></i>
+                  Computers
                 </span>
 
-                <span>
-                  <i class="bi bi-check-circle-fill text-success me-1"></i>
+                <span class="nb-assessment-feature">
+                  <i class="bi bi-check-circle me-1"></i>
                   Security
                 </span>
 
-                <span>
-                  <i class="bi bi-check-circle-fill text-success me-1"></i>
+                <span class="nb-assessment-feature">
+                  <i class="bi bi-check-circle me-1"></i>
                   Backup
                 </span>
 
-                <span>
-                  <i class="bi bi-check-circle-fill text-success me-1"></i>
-                  Cloud & Email
+                <span class="nb-assessment-feature">
+                  <i class="bi bi-check-circle me-1"></i>
+                  Cloud &amp; Email
                 </span>
 
-                <span>
-                  <i class="bi bi-check-circle-fill text-success me-1"></i>
-                  Network & IT Support
+                <span class="nb-assessment-feature">
+                  <i class="bi bi-check-circle me-1"></i>
+                  Networking
                 </span>
 
               </div>
 
             </div>
 
-            <div class="col-lg-4 text-lg-end text-center">
+            <div class="col-lg-4 text-center">
 
               <a href="/it-assessment/"
-                 class="btn btn-success btn-lg"
+                 class="btn btn-success"
                  onclick="gtag('event','it_assessment_cta_click',{event_category:'lead_generation',event_label:'homepage_assessment'});">
 
                 Request IT Assessment
-
-                <i class="bi bi-arrow-right ms-2"></i>
+                <i class="bi bi-arrow-right ms-1"></i>
 
               </a>
 
-              <p class="mt-3 mb-0"
-                 style="font-size:12px;color:#7a877e;">
+              <p class="mt-3 mb-0" style="font-size:12px;">
 
                 No passwords or sensitive credentials required.
 
@@ -1711,11 +3238,11 @@
 
 </section>
 
-<!-- ==================================================
+<!-- ==========================================
      CUSTOMER ENQUIRY
-================================================== -->
+========================================== -->
 
-<section id="enquiry" class="home-section">
+<section id="enquiry" class="home-section alt">
 
   <div class="container">
 
@@ -1724,24 +3251,23 @@
       <h2>Tell Us What Your Business Needs</h2>
 
       <p>
-        Planning a software project, setting up an office
-        or looking for ongoing IT support? Share your
-        requirements with Nanobricks.
+        Planning a software project, setting up a new
+        office or looking for ongoing IT support?
+        Share your requirements with Nanobricks.
       </p>
 
     </div>
 
     <div class="row justify-content-center">
 
-      <div class="col-lg-8">
+      <div class="col-lg-9">
 
         <div class="assessment-box">
 
-          <form
-            id="nanobricks-enquiry-form"
-            action="https://script.google.com/macros/s/AKfycbwXjfovv0o1-Z7ob3aCN9PyiizjxE69xQyMyA8mks5z_dNmq7qzaUtrt5BF1NSTKrHn/exec"
-            method="POST"
-            target="enquiry-response-frame">
+          <form id="nanobricks-enquiry-form"
+                action="https://script.google.com/macros/s/AKfycbwXjfovv0o1-Z7ob3aCN9PyiizjxE69xQyMyA8mks5z_dNmq7qzaUtrt5BF1NSTKrHn/exec"
+                method="POST"
+                target="enquiry-response-frame">
 
             <div class="row gy-3">
 
@@ -1755,6 +3281,8 @@
                        type="text"
                        name="name"
                        class="form-control"
+                       autocomplete="name"
+                       placeholder="Your name"
                        required>
 
               </div>
@@ -1768,7 +3296,9 @@
                 <input id="enquiry-organization"
                        type="text"
                        name="organization"
-                       class="form-control">
+                       class="form-control"
+                       autocomplete="organization"
+                       placeholder="Company name">
 
               </div>
 
@@ -1782,6 +3312,8 @@
                        type="tel"
                        name="phone"
                        class="form-control"
+                       autocomplete="tel"
+                       placeholder="Your contact number"
                        required>
 
               </div>
@@ -1796,11 +3328,11 @@
                        type="email"
                        name="email"
                        class="form-control"
+                       autocomplete="email"
+                       placeholder="Your email address"
                        required>
 
               </div>
-
-              <!-- ENQUIRY TYPE -->
 
               <div class="col-md-6">
 
@@ -1813,9 +3345,7 @@
                         class="form-select"
                         required>
 
-                  <option value="">
-                    Select Enquiry Type
-                  </option>
+                  <option value="">Select Enquiry Type</option>
 
                   <option value="Business Services">
                     Business Services
@@ -1837,8 +3367,6 @@
 
               </div>
 
-              <!-- SERVICE SELECTION -->
-
               <div class="col-md-6">
 
                 <label for="enquiry-service" class="form-label">
@@ -1850,14 +3378,12 @@
                         class="form-select"
                         required>
 
-                  <option value="">
-                    Select Service / Program
-                  </option>
+                  <option value="">Select Service / Program</option>
 
                   <optgroup label="Business Services">
 
                     <option value="Software / Web Development">
-                      Software & Website Development
+                      Software &amp; Website Development
                     </option>
 
                     <option value="Managed IT / AMC">
@@ -1873,7 +3399,7 @@
                     </option>
 
                     <option value="DevOps / Automation">
-                      DevOps & Automation
+                      DevOps &amp; Automation
                     </option>
 
                     <option value="Cybersecurity">
@@ -1884,8 +3410,8 @@
                       Cloud Security
                     </option>
 
-                    <option value="Backup & Business Continuity">
-                      Backup & Business Continuity
+                    <option value="Backup &amp; Business Continuity">
+                      Backup &amp; Business Continuity
                     </option>
 
                     <option value="IT Consulting">
@@ -1894,14 +3420,14 @@
 
                   </optgroup>
 
-                  <optgroup label="Academy & Training">
+                  <optgroup label="Academy &amp; Training">
 
                     <option value="Cloud Computing Training">
                       Cloud Computing Training
                     </option>
 
-                    <option value="AWS & DevOps Training">
-                      AWS & DevOps Training
+                    <option value="AWS &amp; DevOps Training">
+                      AWS &amp; DevOps Training
                     </option>
 
                     <option value="Cloud Security Training">
@@ -1912,12 +3438,12 @@
                       Cybersecurity Training
                     </option>
 
-                    <option value="Python & Automation">
-                      Python & Automation
+                    <option value="Python &amp; Automation">
+                      Python &amp; Automation
                     </option>
 
-                    <option value="AI & Emerging Technologies">
-                      AI & Emerging Technologies
+                    <option value="AI &amp; Emerging Technologies">
+                      AI &amp; Emerging Technologies
                     </option>
 
                     <option value="College Workshop">
@@ -1930,15 +3456,11 @@
 
                   </optgroup>
 
-                  <option value="Other">
-                    Other
-                  </option>
+                  <option value="Other">Other</option>
 
                 </select>
 
               </div>
-
-              <!-- PREFERRED CONTACT -->
 
               <div class="col-md-6">
 
@@ -1950,23 +3472,13 @@
                         name="preferredContact"
                         class="form-select">
 
-                  <option value="WhatsApp">
-                    WhatsApp
-                  </option>
-
-                  <option value="Phone Call">
-                    Phone Call
-                  </option>
-
-                  <option value="Email">
-                    Email
-                  </option>
+                  <option value="WhatsApp">WhatsApp</option>
+                  <option value="Phone Call">Phone Call</option>
+                  <option value="Email">Email</option>
 
                 </select>
 
               </div>
-
-              <!-- REQUIREMENT -->
 
               <div class="col-12">
 
@@ -1985,12 +3497,21 @@
 
               <div class="col-12 text-center mt-4">
 
-                <button type="submit"
-                        class="btn btn-success btn-lg">
+                <button type="submit" class="btn btn-success btn-lg">
 
+                  <i class="bi bi-send me-2"></i>
                   Submit Enquiry
 
                 </button>
+
+                <div class="nb-form-note">
+
+                  Your information will be used to
+                  respond to your enquiry.
+
+                  <a href="/privacy-policy/">Privacy Policy</a>
+
+                </div>
 
               </div>
 
@@ -2022,122 +3543,11 @@
 
 </section>
 
-<!-- ==================================================
-     TECHNOLOGIES
-================================================== -->
-
-<section class="home-section alt">
-
-  <div class="container">
-
-    <div class="section-title">
-
-      <h2>Technologies We Work With</h2>
-
-      <p>
-        We select technologies based on your business,
-        software and infrastructure requirements.
-      </p>
-
-    </div>
-
-    <div class="row gy-3 justify-content-center">
-
-      <div class="col-lg-2 col-md-4 col-6">
-        <div class="technology-card">
-          Python
-        </div>
-      </div>
-
-      <div class="col-lg-2 col-md-4 col-6">
-        <div class="technology-card">
-          JavaScript
-        </div>
-      </div>
-
-      <div class="col-lg-2 col-md-4 col-6">
-        <div class="technology-card">
-          HTML & CSS
-        </div>
-      </div>
-
-      <div class="col-lg-2 col-md-4 col-6">
-        <div class="technology-card">
-          SQL
-        </div>
-      </div>
-
-      <div class="col-lg-2 col-md-4 col-6">
-        <div class="technology-card">
-          Git & GitHub
-        </div>
-      </div>
-
-      <div class="col-lg-2 col-md-4 col-6">
-        <div class="technology-card">
-          Windows
-        </div>
-      </div>
-
-      <div class="col-lg-2 col-md-4 col-6">
-        <div class="technology-card">
-          Microsoft 365
-        </div>
-      </div>
-
-      <div class="col-lg-2 col-md-4 col-6">
-        <div class="technology-card">
-          Google Workspace
-        </div>
-      </div>
-
-      <div class="col-lg-2 col-md-4 col-6">
-        <div class="technology-card">
-          AWS
-        </div>
-      </div>
-
-      <div class="col-lg-2 col-md-4 col-6">
-        <div class="technology-card">
-          Microsoft Azure
-        </div>
-      </div>
-
-      <div class="col-lg-2 col-md-4 col-6">
-        <div class="technology-card">
-          Google Cloud
-        </div>
-      </div>
-
-      <div class="col-lg-2 col-md-4 col-6">
-        <div class="technology-card">
-          Terraform
-        </div>
-      </div>
-
-      <div class="col-lg-2 col-md-4 col-6">
-        <div class="technology-card">
-          Docker
-        </div>
-      </div>
-
-      <div class="col-lg-2 col-md-4 col-6">
-        <div class="technology-card">
-          Kubernetes
-        </div>
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-<!-- ==================================================
+<!-- ==========================================
      CONTACT
-================================================== -->
+========================================== -->
 
-<section id="contact" class="contact home-section">
+<section id="contact" class="home-section">
 
   <div class="container">
 
@@ -2158,41 +3568,72 @@
 
         <div class="assessment-box h-100">
 
-          <div class="mb-4">
+          <div class="nb-contact-item">
 
-            <i class="bi bi-geo-alt"></i>
+            <div class="nb-contact-icon">
+              <i class="bi bi-geo-alt"></i>
+            </div>
 
-            <h4>Location</h4>
-
-            <p>Hyderabad, Telangana, India</p>
-
-          </div>
-
-          <div class="mb-4">
-
-            <i class="bi bi-envelope"></i>
-
-            <h4>Email</h4>
-
-            <p>
-              <a href="mailto:info@nanobricks.in">
-                info@nanobricks.in
-              </a>
-            </p>
+            <div>
+              <h4>Location</h4>
+              <p>Hyderabad, Telangana, India</p>
+            </div>
 
           </div>
 
-          <div>
+          <div class="nb-contact-item">
 
-            <i class="bi bi-phone"></i>
+            <div class="nb-contact-icon">
+              <i class="bi bi-envelope"></i>
+            </div>
 
-            <h4>Call / WhatsApp</h4>
+            <div>
+              <h4>Email</h4>
 
-            <p>
-              <a href="tel:+917995720507">
-                +91 79957 20507
-              </a>
-            </p>
+              <p>
+                <a href="mailto:info@nanobricks.in">
+                  info@nanobricks.in
+                </a>
+              </p>
+            </div>
+
+          </div>
+
+          <div class="nb-contact-item">
+
+            <div class="nb-contact-icon">
+              <i class="bi bi-telephone"></i>
+            </div>
+
+            <div>
+              <h4>Call / WhatsApp</h4>
+
+              <p>
+                <a href="tel:+917995720507">
+                  +91 79957 20507
+                </a>
+              </p>
+            </div>
+
+          </div>
+
+          <div class="nb-contact-item">
+
+            <div class="nb-contact-icon">
+              <i class="bi bi-linkedin"></i>
+            </div>
+
+            <div>
+              <h4>LinkedIn</h4>
+
+              <p>
+                <a href="https://www.linkedin.com/company/nanobricks"
+                   target="_blank"
+                   rel="noopener">
+                  Follow Nanobricks
+                </a>
+              </p>
+            </div>
 
           </div>
 
@@ -2202,11 +3643,9 @@
 
       <div class="col-lg-7">
 
-        <div class="assessment-box h-100">
+        <div class="assessment-box h-100 d-flex flex-column justify-content-center">
 
-          <h4>
-            Let's Discuss Your Technology Requirements
-          </h4>
+          <h4>Let's Discuss Your Next Project</h4>
 
           <p>
             Need custom software, a professional website,
@@ -2215,13 +3654,14 @@
           </p>
 
           <p>
-            Submit your requirement or contact us directly
-            on WhatsApp to discuss your next project.
+            Tell us about your requirements and we
+            can discuss a suitable solution for
+            your business.
           </p>
 
-          <a href="#enquiry"
-             class="btn btn-success w-100 mb-3">
+          <a href="#enquiry" class="btn btn-success w-100 mb-3">
 
+            <i class="bi bi-send"></i>
             Submit Enquiry
 
           </a>
@@ -2229,7 +3669,8 @@
           <a href="https://wa.me/917995720507?text=Hi%20I%20would%20like%20to%20discuss%20a%20Nanobricks%20service%20requirement"
              class="btn btn-outline-success w-100"
              target="_blank"
-             rel="noopener">
+             rel="noopener"
+             onclick="gtag('event','whatsapp_click');">
 
             <i class="bi bi-whatsapp"></i>
             Chat on WhatsApp
@@ -2246,26 +3687,32 @@
 
 </section>
 
-<!-- ==================================================
+<!-- ==========================================
      FINAL CTA
-================================================== -->
+========================================== -->
 
 <section class="cta-section">
 
   <div class="container text-center">
 
-    <h2>
-      Let's Build the Right Technology for Your Business
-    </h2>
+    <h2>Your Business. Our Technology Expertise.</h2>
 
     <p>
-      From custom software development to reliable ongoing
-      IT support, Nanobricks is your business technology partner.
+      From building your next application to managing
+      your everyday IT, Nanobricks is here to help
+      your business move forward.
     </p>
 
-    <a href="#enquiry" class="btn btn-light btn-lg mt-3">
-      Submit Enquiry
-    </a>
+    <div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
+
+      <a href="#enquiry" class="btn btn-light">
+
+        Let's Work Together
+        <i class="bi bi-arrow-right ms-2"></i>
+
+      </a>
+
+    </div>
 
   </div>
 
@@ -2273,19 +3720,19 @@
 
 </main>
 
-<!-- ==================================================
-     FOOTER
-================================================== -->
+<!-- ==========================================
+     CORPORATE FOOTER
+========================================== -->
 
 <footer id="footer" class="footer-premium">
 
   <div class="container">
 
-    <div class="row gy-4 align-items-start">
+    <div class="nb-footer-grid">
 
-      <!-- COMPANY INFORMATION -->
+      <!-- BRAND -->
 
-      <div class="col-lg-4 col-md-6">
+      <div class="nb-footer-brand-column">
 
         <a href="/" class="footer-brand">
 
@@ -2298,19 +3745,15 @@
         </a>
 
         <p class="footer-description">
-
           Software development and technology solutions
-          for growing businesses. Custom applications,
+          for growing businesses. Custom software,
           Managed IT, business infrastructure, cloud
           and cybersecurity.
-
         </p>
 
         <p class="footer-description">
-
           We pay attention to every minute detail
           to solve the problem.
-
         </p>
 
         <div class="footer-social">
@@ -2324,23 +3767,24 @@
 
           </a>
 
+          <a href="mailto:info@nanobricks.in"
+             aria-label="Email Nanobricks">
+
+            <i class="bi bi-envelope"></i>
+
+          </a>
+
         </div>
 
       </div>
 
-      <!-- FOOTER LINKS -->
+      <!-- SERVICES -->
 
-      <div class="col-lg-5 col-md-6">
+      <div>
 
-        <h4 class="footer-heading">
-          Explore
-        </h4>
+        <h4 class="footer-heading">Services</h4>
 
-        <div class="footer-links-grid">
-
-          <a href="/#services">
-            Services
-          </a>
+        <div class="nb-footer-links">
 
           <a href="/services/web-software/">
             Software Development
@@ -2354,70 +3798,104 @@
             Business IT Setup
           </a>
 
-          <a href="/case-studies/">
-            Case Studies
+          <a href="/services/cloud-services/">
+            Cloud Services
           </a>
 
-          <a href="/tools/">
-            Tools
+          <a href="/services/devops-automation/">
+            DevOps &amp; Automation
           </a>
 
-          <a href="/academy/">
-            Academy
+          <a href="/services/cybersecurity/">
+            Cybersecurity
           </a>
 
-          <a href="/company-story/">
-            Company Story
+          <a href="/services/cloud-security/">
+            Cloud Security
           </a>
 
-          <a href="/media/">
-            Media & Press
+          <a href="/services/backup-continuity/">
+            Backup &amp; Continuity
           </a>
 
-          <a href="/it-assessment/">
-            IT Assessment
-          </a>
-
-          <a href="/assets/docs/Nanobricks-Company-Profile.pdf"
-             target="_blank"
-             rel="noopener"
-             onclick="gtag('event','company_profile_download');">
-
-            Company Profile
-
-          </a>
-
-          <a href="/#contact">
-            Contact
-          </a>
-
-          <a href="/privacy-policy/">
-            Privacy Policy
-          </a>
-
-          <a href="/terms/">
-            Terms of Use
+          <a href="/services/it-consulting/">
+            IT Consulting
           </a>
 
         </div>
 
       </div>
 
-      <!-- CONTACT DETAILS -->
+      <!-- PRODUCTS -->
 
-      <div class="col-lg-3 col-md-12">
+      <div>
 
-        <h4 class="footer-heading">
-          Contact
-        </h4>
+        <h4 class="footer-heading">Products &amp; Tools</h4>
+
+        <div class="nb-footer-links">
+
+          <a href="/tools/endpoint360/">Endpoint360</a>
+
+          <a href="/tools/threat360/">Threat360</a>
+
+          <a href="/tools/endpoint-assessment/">
+            Endpoint Assessment
+          </a>
+
+          <a href="/tools/pdf/">PDF Tools</a>
+
+          <a href="/tools/">All Online Tools</a>
+
+        </div>
+
+      </div>
+
+      <!-- COMPANY -->
+
+      <div>
+
+        <h4 class="footer-heading">Company</h4>
+
+        <div class="nb-footer-links">
+
+          <a href="/#about">About Us</a>
+
+          <a href="/company-story/">Company Story</a>
+
+          <a href="/assets/docs/Nanobricks-Company-Profile.pdf"
+             target="_blank"
+             rel="noopener"
+             onclick="gtag('event','company_profile_download');">
+
+            Company Profile 2027
+
+          </a>
+
+          <a href="/case-studies/">Case Studies</a>
+
+          <a href="/academy/">Nanobricks Academy</a>
+
+          <a href="/media/">Media &amp; Press</a>
+
+          <a href="/it-assessment/">IT Assessment</a>
+
+          <a href="/#contact">Contact</a>
+
+        </div>
+
+      </div>
+
+      <!-- CONTACT -->
+
+      <div class="nb-footer-contact-column">
+
+        <h4 class="footer-heading">Contact</h4>
 
         <div class="footer-contact-item">
 
           <i class="bi bi-geo-alt"></i>
 
-          <span>
-            Hyderabad, Telangana, India
-          </span>
+          <span>Hyderabad, Telangana, India</span>
 
         </div>
 
@@ -2444,7 +3922,8 @@
         <a href="https://wa.me/917995720507?text=Hi%20I%20would%20like%20to%20discuss%20Nanobricks%20services"
            class="footer-whatsapp"
            target="_blank"
-           rel="noopener">
+           rel="noopener"
+           onclick="gtag('event','whatsapp_click');">
 
           <i class="bi bi-whatsapp"></i>
           WhatsApp
@@ -2455,18 +3934,20 @@
 
     </div>
 
-    <!-- COPYRIGHT -->
-
     <div class="footer-bottom">
 
       <span>
-        &copy; <span id="copyright-year">2026</span>
+        &copy; <span id="copyright-year">2027</span>
         Nanobricks. All Rights Reserved.
       </span>
 
-      <span class="footer-bottom-note">
-        Software & Technology Solutions • Hyderabad, India
-      </span>
+      <div class="footer-legal">
+
+        <a href="/privacy-policy/">Privacy Policy</a>
+
+        <a href="/terms/">Terms of Use</a>
+
+      </div>
 
     </div>
 
@@ -2474,9 +3955,9 @@
 
 </footer>
 
-<!-- ==================================================
+<!-- ==========================================
      BACK TO TOP
-================================================== -->
+========================================== -->
 
 <a href="#"
    class="back-to-top d-flex align-items-center justify-content-center"
@@ -2486,9 +3967,9 @@
 
 </a>
 
-<!-- ==================================================
-     STICKY CONTACT BUTTONS
-================================================== -->
+<!-- ==========================================
+     FLOATING CONTACT BUTTONS
+========================================== -->
 
 <div class="sticky-cta">
 
@@ -2512,9 +3993,9 @@
 
 </div>
 
-<!-- ==================================================
+<!-- ==========================================
      JAVASCRIPT
-================================================== -->
+========================================== -->
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
 </script>
@@ -2526,102 +4007,96 @@
 
 <script>
 
-  const copyrightYear =
-    document.getElementById("copyright-year");
+  (function () {
 
-  if (copyrightYear) {
+    function updateCopyrightYear() {
 
-    copyrightYear.textContent =
-      new Date().getFullYear();
+      const yearElement =
+        document.getElementById("copyright-year");
 
-  }
+      if (yearElement) {
+
+        yearElement.textContent =
+          Math.max(2027, new Date().getFullYear());
+
+      }
+
+    }
+
+    updateCopyrightYear();
+
+    document.addEventListener(
+      "DOMContentLoaded",
+      updateCopyrightYear
+    );
+
+    window.addEventListener(
+      "load",
+      updateCopyrightYear
+    );
+
+  })();
 
 </script>
 
-<!-- ENQUIRY FORM HANDLER -->
+<!-- EXISTING ENQUIRY FORM HANDLER -->
 
 <script>
 
   const enquiryForm =
-    document.getElementById(
-      "nanobricks-enquiry-form"
-    );
+    document.getElementById("nanobricks-enquiry-form");
 
   if (enquiryForm) {
 
-    enquiryForm.addEventListener(
+    enquiryForm.addEventListener("submit", function () {
 
-      "submit",
+      const responseFrame =
+        document.querySelector(
+          'iframe[name="enquiry-response-frame"]'
+        );
 
-      function () {
+      if (typeof gtag === "function") {
 
-        const responseFrame =
-          document.querySelector(
-            'iframe[name="enquiry-response-frame"]'
-          );
+        gtag("event", "enquiry_submit", {
 
-        if (
-          typeof gtag === "function"
-        ) {
+          event_category: "lead_generation",
+          event_label: "homepage_enquiry"
 
-          gtag(
-
-            "event",
-            "enquiry_submit",
-
-            {
-              event_category:
-                "lead_generation",
-
-              event_label:
-                "homepage_enquiry"
-            }
-
-          );
-
-        }
-
-        if (responseFrame) {
-
-          let redirectHandled = false;
-
-          const redirectToThankYou =
-            function () {
-
-              if (redirectHandled) {
-                return;
-              }
-
-              redirectHandled = true;
-
-              window.location.href =
-                "/thank-you/?source=enquiry";
-
-            };
-
-          responseFrame.addEventListener(
-
-            "load",
-
-            redirectToThankYou,
-
-            { once: true }
-
-          );
-
-          setTimeout(
-
-            redirectToThankYou,
-
-            5000
-
-          );
-
-        }
+        });
 
       }
 
-    );
+      if (responseFrame) {
+
+        let redirectHandled = false;
+
+        const redirectToThankYou = function () {
+
+          if (redirectHandled) {
+            return;
+          }
+
+          redirectHandled = true;
+
+          window.location.href =
+            "/thank-you/?source=enquiry";
+
+        };
+
+        responseFrame.addEventListener(
+          "load",
+          redirectToThankYou,
+          { once: true }
+        );
+
+        setTimeout(
+          redirectToThankYou,
+          5000
+        );
+
+      }
+
+    });
 
   }
 
