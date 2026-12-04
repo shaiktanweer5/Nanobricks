@@ -1,1350 +1,1184 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#102638">
 
-  <title>Backup & Business Continuity Services | Nanobricks</title>
+  <title>Backup, Disaster Recovery & Business Continuity Services | Nanobricks</title>
+  <meta name="description" content="Nanobricks provides business data backup, cloud backup, endpoint and server backup, disaster recovery planning, ransomware resilience, recovery testing and ongoing backup support in Hyderabad.">
+  <link rel="canonical" href="https://nanobricks.in/services/backup-continuity/">
 
-  <meta name="description"
-        content="Nanobricks provides backup planning, monitoring, recovery readiness, backup security and business continuity support for business systems, cloud environments and critical data.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Backup & Business Continuity Services | Nanobricks">
+  <meta property="og:description" content="Protect important business information, improve recovery readiness and prepare for technology disruptions with Nanobricks.">
+  <meta property="og:url" content="https://nanobricks.in/services/backup-continuity/">
+  <meta property="og:image" content="https://nanobricks.in/assets/img/nano-log.png">
 
-  <link rel="canonical"
-        href="https://www.nanobricks.in/services/backup-continuity/">
+  <link rel="icon" href="/assets/img/nano-log.png">
+  <link rel="apple-touch-icon" href="/assets/img/nano-log.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <meta property="og:title"
-        content="Backup & Business Continuity Services | Nanobricks">
-
-  <meta property="og:description"
-        content="Backup assessment, monitoring, recovery readiness, backup security and business continuity support from Nanobricks.">
-
-  <meta property="og:type"
-        content="website">
-
-  <meta property="og:url"
-        content="https://www.nanobricks.in/services/backup-continuity/">
-
-  <link href="/assets/img/nano-log.png" rel="icon">
-  <link href="/assets/img/nano-log.png" rel="apple-touch-icon">
-
-  <link
-    href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,600,600i,700,700i"
-    rel="stylesheet">
-
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-    rel="stylesheet">
-
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
-    rel="stylesheet">
-
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
   <link href="/assets/css/style.css" rel="stylesheet">
+  <link href="/assets/css/services.css?v=1.0.0" rel="stylesheet">
 
-  <style>
-
-    .service-hero {
-      margin-top: 72px;
-      padding: 100px 0 80px;
-      background: linear-gradient(135deg,#f8fbf8,#f3f8ff);
-      border-bottom: 1px solid #e7ece9;
-    }
-
-    .service-hero h1 {
-      font-size: 48px;
-      font-weight: 700;
-      color: #25372b;
-      margin-bottom: 18px;
-    }
-
-    .service-hero p {
-      font-size: 20px;
-      color: #647168;
-      line-height: 1.7;
-      max-width: 820px;
-    }
-
-    .service-label {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      color: #2fa93a;
-      font-weight: 700;
-      text-transform: uppercase;
-      font-size: 14px;
-      margin-bottom: 18px;
-    }
-
-    .hero-icon {
-      width: 180px;
-      height: 180px;
-      margin: auto;
-      background: #fff;
-      border-radius: 30px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 18px 60px rgba(0,0,0,.08);
-    }
-
-    .hero-icon i {
-      font-size: 75px;
-      color: #33bc3b;
-    }
-
-    .service-section {
-      padding: 80px 0;
-    }
-
-    .service-section.alt {
-      background: #f8faf9;
-    }
-
-    .service-card,
-    .related-card {
-      background: #fff;
-      border: 1px solid #e6ece7;
-      border-radius: 14px;
-      padding: 30px;
-      height: 100%;
-      box-shadow: 0 8px 28px rgba(0,0,0,.04);
-      transition: .25s ease;
-    }
-
-    .service-card:hover,
-    .related-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 16px 35px rgba(0,0,0,.07);
-    }
-
-    .service-icon {
-      width: 52px;
-      height: 52px;
-      border-radius: 12px;
-      background: #eff9f0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 20px;
-    }
-
-    .service-icon i {
-      color: #2fa93a;
-      font-size: 26px;
-    }
-
-    .service-card h3,
-    .related-card h3 {
-      font-size: 20px;
-      font-weight: 700;
-      color: #25372b;
-      margin-bottom: 12px;
-    }
-
-    .service-card p,
-    .related-card p {
-      color: #647168;
-      line-height: 1.7;
-      margin-bottom: 0;
-    }
-
-    .check-list {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-    }
-
-    .check-list li {
-      position: relative;
-      padding-left: 30px;
-      margin-bottom: 14px;
-      color: #647168;
-      line-height: 1.6;
-    }
-
-    .check-list li::before {
-      content: "✓";
-      position: absolute;
-      left: 0;
-      color: #2fa93a;
-      font-weight: 700;
-    }
-
-    .process-card {
-      background: #fff;
-      border: 1px solid #e6ece7;
-      border-radius: 14px;
-      padding: 28px;
-      height: 100%;
-      text-align: center;
-    }
-
-    .process-card span {
-      color: #33bc3b;
-      font-weight: 700;
-    }
-
-    .process-card h3 {
-      margin-top: 10px;
-      font-size: 20px;
-      font-weight: 700;
-      color: #25372b;
-    }
-
-    .process-card p {
-      color: #647168;
-      line-height: 1.7;
-      margin-bottom: 0;
-    }
-
-    .focus-box {
-      background: #fff;
-      border: 1px solid #e6ece7;
-      border-radius: 18px;
-      padding: 38px;
-      box-shadow: 0 12px 36px rgba(0,0,0,.05);
-    }
-
-    .focus-box h2 {
-      color: #25372b;
-      font-weight: 700;
-    }
-
-    .focus-box p {
-      color: #647168;
-      line-height: 1.75;
-    }
-
-    .highlight-box {
-      background: #f8faf9;
-      border: 1px solid #e6ece7;
-      border-radius: 14px;
-      padding: 26px;
-    }
-
-    .highlight-box h4 {
-      color: #25372b;
-      font-weight: 700;
-      font-size: 18px;
-      margin-bottom: 18px;
-    }
-
-    .highlight-box p {
-      color: #5e6d63;
-      margin-bottom: 11px;
-    }
-
-    .highlight-box i {
-      color: #33bc3b;
-      margin-right: 8px;
-    }
-
-    .service-cta {
-      background: #1f6f2b;
-      color: #fff;
-      padding: 80px 0;
-    }
-
-    .service-cta h2 {
-      color: #fff;
-      font-weight: 700;
-    }
-
-    .service-cta p {
-      color: rgba(255,255,255,.88);
-      font-size: 18px;
-    }
-
-    /* PREMIUM FOOTER */
-
-    .footer-premium {
-      background: #0d1726;
-      color: #cbd5e1;
-      padding: 46px 0 18px;
-    }
-
-    .footer-brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-      color: #fff;
-      text-decoration: none;
-      margin-bottom: 16px;
-    }
-
-    .footer-logo {
-      width: 42px;
-      height: 42px;
-      object-fit: contain;
-      background: #fff;
-      border-radius: 10px;
-      padding: 5px;
-    }
-
-    .footer-brand span {
-      font-family: "Raleway", sans-serif;
-      font-size: 23px;
-      font-weight: 700;
-    }
-
-    .footer-description {
-      max-width: 340px;
-      color: #94a3b8;
-      line-height: 1.7;
-      font-size: 14px;
-      margin-bottom: 18px;
-    }
-
-    .footer-social a {
-      width: 36px;
-      height: 36px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      border: 1px solid rgba(255,255,255,.10);
-      background: rgba(255,255,255,.04);
-      color: #e2e8f0;
-      border-radius: 9px;
-      text-decoration: none;
-    }
-
-    .footer-social a:hover {
-      background: #1f6f2b;
-      border-color: #1f6f2b;
-      color: #fff;
-    }
-
-    .footer-heading {
-      color: #fff;
-      font-size: 15px;
-      font-weight: 700;
-      margin: 4px 0 17px;
-    }
-
-    .footer-links-grid {
-      display: grid;
-      grid-template-columns: repeat(2,minmax(0,1fr));
-      gap: 10px 24px;
-    }
-
-    .footer-links-grid a,
-    .footer-contact-item a {
-      color: #aeb9c8;
-      text-decoration: none;
-      font-size: 14px;
-    }
-
-    .footer-links-grid a:hover,
-    .footer-contact-item a:hover {
-      color: #fff;
-    }
-
-    .footer-contact-item {
-      display: flex;
-      gap: 10px;
-      color: #aeb9c8;
-      font-size: 14px;
-      margin-bottom: 12px;
-    }
-
-    .footer-contact-item i {
-      color: #49c354;
-    }
-
-    .footer-whatsapp {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      margin-top: 5px;
-      padding: 8px 13px;
-      border-radius: 9px;
-      border: 1px solid rgba(73,195,84,.35);
-      background: rgba(73,195,84,.08);
-      color: #67d970;
-      text-decoration: none;
-      font-size: 13px;
-      font-weight: 600;
-    }
-
-    .footer-whatsapp:hover {
-      background: #25D366;
-      color: #fff;
-    }
-
-    .footer-bottom {
-      margin-top: 34px;
-      padding-top: 17px;
-      border-top: 1px solid rgba(255,255,255,.08);
-      display: flex;
-      justify-content: space-between;
-      gap: 16px;
-      color: #718096;
-      font-size: 12.5px;
-    }
-
-    @media(max-width:768px) {
-
-      .service-hero h1 {
-        font-size: 34px;
-      }
-
-      .service-hero p {
-        font-size: 17px;
-      }
-
-      .hero-icon {
-        width: 140px;
-        height: 140px;
-      }
-
-      .footer-links-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-
-      .footer-bottom {
-        flex-direction: column;
-      }
-
-    }
-
-  </style>
-
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-MSKW1ESHK7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-MSKW1ESHK7');
+  </script>
 </head>
 
-<body>
+<body class="nb-service-page">
 
-
-<header id="header"
-        class="fixed-top d-flex align-items-center">
-
-  <div class="container d-flex align-items-center justify-content-between">
-
-    <div class="logo">
-
-      <a href="/">
-        <img src="/assets/img/nano-log.png"
-             alt="Nanobricks"
-             height="40">
-      </a>
-
-    </div>
-
-
-    <nav id="navbar" class="navbar">
-
-      <ul>
-
-        <li>
-          <a href="/">Home</a>
-        </li>
-
-
-        <li class="dropdown">
-
-          <a class="active" href="/#services">
-
-            <span>Services</span>
-            <i class="bi bi-chevron-down"></i>
-
-          </a>
-
-          <ul>
-
-            <li>
-              <a href="/services/managed-it/">
-                Managed IT & AMC
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/business-it-setup/">
-                Business IT Setup
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/cloud-services/">
-                Cloud Services
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/cloud-security/">
-                Cloud Security
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/devops-automation/">
-                DevOps & Automation
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/cybersecurity/">
-                Cybersecurity
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/web-software/">
-                Web & Software
-              </a>
-            </li>
-
-            <li>
-              <a class="active"
-                 href="/services/backup-continuity/">
-                Backup & Continuity
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/it-consulting/">
-                IT Consulting
-              </a>
-            </li>
-
-          </ul>
-
-        </li>
-
-
-        <li class="dropdown">
-
-          <a href="/tools/">
-
-            <span>Tools</span>
-            <i class="bi bi-chevron-down"></i>
-
-          </a>
-
-          <ul>
-
-            <li>
-              <a href="/tools/">All Tools</a>
-            </li>
-
-            <li>
-              <a href="/tools/endpoint-assessment/">
-                Endpoint Assessment
-              </a>
-            </li>
-
-            <li>
-              <a href="/tools/pdf/">
-                PDF Tools
-              </a>
-            </li>
-
-          </ul>
-
-        </li>
-
-
-        <li class="dropdown">
-
-          <a href="/case-studies/">
-
-            <span>Case Studies</span>
-            <i class="bi bi-chevron-down"></i>
-
-          </a>
-
-          <ul>
-
-            <li>
-              <a href="/case-studies/">
-                All Case Studies
-              </a>
-            </li>
-
-            <li>
-              <a href="/case-studies/small-business-it-standardization/">
-                Small Business IT Standardization
-              </a>
-            </li>
-
-            <li>
-              <a href="/case-studies/mid-size-business-it-standardization/">
-                Growing Business IT Modernization
-              </a>
-            </li>
-
-          </ul>
-
-        </li>
-
-
-        <li>
-          <a href="/#about">About</a>
-        </li>
-
-        <li>
-          <a href="/company-story/">Company Story</a>
-        </li>
-
-        <li>
-          <a href="/academy/">Academy</a>
-        </li>
-
-        <li>
-          <a href="/#contact">Contact</a>
-        </li>
-
-        <li>
-
-          <a class="getstarted"
-             href="/#it-assessment">
-
-            Request IT Assessment
-
-          </a>
-
-        </li>
-
-      </ul>
-
-      <i class="bi bi-list mobile-nav-toggle"></i>
-
+<!-- Shared header fallback -->
+<header id="header" class="fixed-top">
+  <div class="container d-flex flex-wrap align-items-center justify-content-between py-2">
+    <a href="/" class="d-flex align-items-center gap-2">
+      <img src="/assets/img/nano-log.png" alt="Nanobricks" width="46">
+      <strong>Nanobricks</strong>
+    </a>
+    <nav aria-label="Main navigation" class="d-flex flex-wrap gap-3">
+      <a href="/">Home</a>
+      <a href="/#services">Services</a>
+      <a href="/tools/">Tools</a>
+      <a href="/case-studies/">Case Studies</a>
+      <a href="/academy/">Academy</a>
+      <a href="/#contact">Contact</a>
     </nav>
-
   </div>
-
 </header>
 
+<main id="nb-main">
 
-<section class="service-hero">
-
+<!-- HERO -->
+<section class="nb-hero">
   <div class="container">
+    <nav class="nb-breadcrumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      <i class="bi bi-chevron-right"></i>
+      <a href="/#services">Services</a>
+      <i class="bi bi-chevron-right"></i>
+      <span aria-current="page">Backup &amp; Business Continuity</span>
+    </nav>
 
-    <div class="row align-items-center gy-4">
-
-      <div class="col-lg-8">
-
-        <div class="service-label">
-
-          <i class="bi bi-database-check"></i>
-          Nanobricks Technology Services
-
+    <div class="row gy-4 gx-lg-5 align-items-center">
+      <div class="col-lg-6 nb-hero-content">
+        <div class="nb-label">
+          <i class="bi bi-database-check"></i> Nanobricks Backup &amp; Continuity
         </div>
 
-        <h1>
-          Backup & Business Continuity
-        </h1>
+        <h1>Protect what matters.<span>Prepare for the unexpected.</span></h1>
 
-        <p>
-
-          Protect important systems and business data through practical
-          backup planning, monitoring, recovery readiness and continuity preparation.
-
+        <p class="nb-hero-description">
+          Your business depends on its information, applications and technology.
+          Nanobricks helps establish practical backup arrangements,
+          improve recovery readiness and prepare for unexpected data loss,
+          equipment failures and technology disruptions.
         </p>
 
-        <div class="d-flex flex-wrap gap-3 mt-4">
-
-          <a href="/#it-assessment"
-             class="btn btn-success btn-lg">
-
-            Review Backup Readiness
-
+        <div class="nb-hero-buttons">
+          <a href="/it-assessment/" class="btn btn-success" onclick="gtag('event','backup_assessment_click');">
+            Review Your Backup Readiness <i class="bi bi-arrow-right"></i>
           </a>
-
-          <a href="#backup-services"
-             class="btn btn-outline-dark btn-lg">
-
-            Explore Backup Services
-
-          </a>
-
+          <a href="#backup-services" class="btn btn-outline-dark">Explore Our Services</a>
         </div>
 
-      </div>
-
-
-      <div class="col-lg-4 text-center">
-
-        <div class="hero-icon">
-          <i class="bi bi-database-check"></i>
+        <div class="nb-hero-notes">
+          <span><i class="bi bi-check-circle"></i> Business Data Protection</span>
+          <span><i class="bi bi-check-circle"></i> Recovery Planning</span>
+          <span><i class="bi bi-check-circle"></i> Ongoing Backup Support</span>
         </div>
-
       </div>
 
+      <div class="col-lg-6 nb-hero-visual-column">
+        <div class="nb-hero-visual">
+          <div class="nb-visual-brand">
+            <img src="/assets/img/nano-log.png" alt="Nanobricks logo">
+            <div>
+              <strong>NANOBRICKS</strong>
+              <span>Backup &amp; Business Continuity</span>
+            </div>
+          </div>
+
+          <div class="nb-visual-grid">
+            <div class="nb-visual-tile nb-blue">
+              <i class="bi bi-database-check"></i>
+              <h3>Data Protection</h3>
+              <p>Backup important business files, systems and information.</p>
+            </div>
+
+            <div class="nb-visual-tile nb-green">
+              <i class="bi bi-cloud-arrow-up"></i>
+              <h3>Cloud &amp; Local Backup</h3>
+              <p>Suitable backup storage and protection arrangements.</p>
+            </div>
+
+            <div class="nb-visual-tile nb-teal">
+              <i class="bi bi-arrow-counterclockwise"></i>
+              <h3>Recovery Readiness</h3>
+              <p>Evaluate restoration capability and recovery requirements.</p>
+            </div>
+
+            <div class="nb-visual-tile nb-navy">
+              <i class="bi bi-shield-check"></i>
+              <h3>Business Resilience</h3>
+              <p>Prepare critical technology for unexpected disruptions.</p>
+            </div>
+          </div>
+
+          <div class="nb-visual-caption">Identify. Protect. Verify. Recover. Improve.</div>
+        </div>
+      </div>
     </div>
-
   </div>
-
 </section>
 
-
-<main>
-
-
-<section id="backup-services"
-         class="service-section alt">
-
+<!-- BACKUP SERVICES -->
+<section id="backup-services" class="nb-section alt">
   <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        Backup & Continuity Services
-      </h2>
-
-      <p>
-        Improve backup coverage, recovery readiness and business resilience.
-      </p>
-
+    <div class="nb-section-heading">
+      <h2>Our Backup &amp; Business Continuity Services</h2>
+      <p>Practical solutions for protecting business information, improving backup coverage and preparing for recovery.</p>
     </div>
-
 
     <div class="row gy-4">
 
       <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-database"></i>
-          </div>
-
-          <h3>Backup Assessment</h3>
-
-          <p>
-            Review what is currently backed up and identify coverage or recovery gaps.
-          </p>
-
-        </div>
-
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-clipboard-data"></i></div>
+          <h3>Backup Assessment &amp; Consulting</h3>
+          <p>Understand your existing backup arrangements and identify important protection and recovery gaps.</p>
+          <ul class="nb-checklist">
+            <li>Existing backup environment assessment</li>
+            <li>Critical system and data identification</li>
+            <li>Backup coverage and retention reviews</li>
+            <li>Recovery improvement recommendations</li>
+          </ul>
+        </article>
       </div>
 
-
       <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-cloud-arrow-up"></i>
-          </div>
-
-          <h3>Cloud Backup</h3>
-
-          <p>
-            Backup planning for suitable cloud workloads and important business data.
-          </p>
-
-        </div>
-
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-folder2-open"></i></div>
+          <h3>Business File &amp; Data Backup</h3>
+          <p>Establish suitable backup arrangements for important documents, shared folders and business information.</p>
+          <ul class="nb-checklist">
+            <li>Business document backup</li>
+            <li>Shared folder backup</li>
+            <li>Centralized storage protection</li>
+            <li>Scheduled file backup configuration</li>
+          </ul>
+        </article>
       </div>
 
-
       <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-arrow-counterclockwise"></i>
-          </div>
-
-          <h3>Recovery Readiness</h3>
-
-          <p>
-            Review whether critical systems and important information can be restored when required.
-          </p>
-
-        </div>
-
+        <article class="nb-card">
+          <div class="nb-card-icon nb-teal"><i class="bi bi-pc-display"></i></div>
+          <h3>Endpoint &amp; Computer Backup</h3>
+          <p>Protect selected business information stored on supported employee computers.</p>
+          <ul class="nb-checklist">
+            <li>Laptop and desktop backup planning</li>
+            <li>Important user data protection</li>
+            <li>Supported system image backup</li>
+            <li>Device replacement recovery planning</li>
+          </ul>
+        </article>
       </div>
 
-
       <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-eye"></i>
-          </div>
-
-          <h3>Backup Monitoring</h3>
-
-          <p>
-            Routine checks to identify backup failures, missed jobs and operational issues.
-          </p>
-
-        </div>
-
+        <article class="nb-card">
+          <div class="nb-card-icon nb-navy"><i class="bi bi-server"></i></div>
+          <h3>Server &amp; Infrastructure Backup</h3>
+          <p>Plan and configure suitable backup arrangements for supported server and infrastructure environments.</p>
+          <ul class="nb-checklist">
+            <li>Physical and virtual server backups</li>
+            <li>Application data protection</li>
+            <li>Database backup planning</li>
+            <li>Infrastructure recovery requirements</li>
+          </ul>
+        </article>
       </div>
 
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-cloud-arrow-up"></i></div>
+          <h3>Cloud Backup Solutions</h3>
+          <p>Protect suitable cloud workloads and business information through appropriate backup services.</p>
+          <ul class="nb-checklist">
+            <li>AWS, Azure and Google Cloud backup</li>
+            <li>Cloud storage and database protection</li>
+            <li>Snapshot and backup configuration</li>
+            <li>Cloud backup retention planning</li>
+          </ul>
+        </article>
+      </div>
 
       <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-envelope-check"></i></div>
+          <h3>Business Email &amp; SaaS Backup</h3>
+          <p>Evaluate independent backup options for supported business communication and collaboration platforms.</p>
+          <ul class="nb-checklist">
+            <li>Microsoft 365 backup planning</li>
+            <li>Google Workspace backup planning</li>
+            <li>Supported mailbox and file recovery</li>
+            <li>Third-party backup solution evaluation</li>
+          </ul>
+        </article>
+      </div>
 
-        <div class="service-card">
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-teal"><i class="bi bi-hdd-network"></i></div>
+          <h3>Local Backup &amp; Storage Solutions</h3>
+          <p>Establish suitable local storage and backup infrastructure based on business data requirements.</p>
+          <ul class="nb-checklist">
+            <li>Network Attached Storage planning</li>
+            <li>External backup storage</li>
+            <li>Centralized backup configuration</li>
+            <li>Storage capacity and retention planning</li>
+          </ul>
+        </article>
+      </div>
 
-          <div class="service-icon">
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-shield-check"></i></div>
+          <h3>Backup Security &amp; Ransomware Resilience</h3>
+          <p>Reduce exposure to backup deletion, unauthorized access and malicious modification.</p>
+          <ul class="nb-checklist">
+            <li>Backup access control reviews</li>
+            <li>Encryption configuration assessment</li>
+            <li>Offline and immutable backup options</li>
+            <li>Backup isolation and protection planning</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-navy"><i class="bi bi-arrow-counterclockwise"></i></div>
+          <h3>Recovery Testing &amp; Validation</h3>
+          <p>Evaluate whether important information and supported systems can be restored from available backups.</p>
+          <ul class="nb-checklist">
+            <li>Controlled file restoration tests</li>
+            <li>Supported system recovery validation</li>
+            <li>Recovery procedure reviews</li>
+            <li>Test evidence and improvement findings</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-diagram-3"></i></div>
+          <h3>Disaster Recovery Planning</h3>
+          <p>Prepare a practical technology recovery approach for significant system failures and service disruptions.</p>
+          <ul class="nb-checklist">
+            <li>Critical workload identification</li>
+            <li>Recovery Point Objective planning</li>
+            <li>Recovery Time Objective planning</li>
+            <li>Disaster recovery procedures</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-teal"><i class="bi bi-building-check"></i></div>
+          <h3>Business Continuity Readiness</h3>
+          <p>Understand important business technology dependencies and prepare for operational disruptions.</p>
+          <ul class="nb-checklist">
+            <li>Critical business process identification</li>
+            <li>Technology dependency reviews</li>
+            <li>Recovery priority planning</li>
+            <li>Continuity documentation assistance</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-activity"></i></div>
+          <h3>Managed Backup Support</h3>
+          <p>Maintain agreed backup arrangements through periodic reviews and operational support.</p>
+          <ul class="nb-checklist">
+            <li>Backup job status reviews</li>
+            <li>Failure investigation and coordination</li>
+            <li>Storage and retention reviews</li>
+            <li>Monthly and annual support options</li>
+          </ul>
+        </article>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- BACKUP ARCHITECTURE -->
+<section class="nb-section">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>A Backup Is Useful Only If You Can Recover From It</h2>
+      <p>Having backup software or scheduled jobs does not automatically mean your business is prepared for data loss.</p>
+    </div>
+
+    <div class="row gy-4 align-items-center">
+      <div class="col-lg-6">
+        <div class="nb-panel gradient">
+          <h2>Build a practical recovery foundation.</h2>
+          <p>Backup coverage, storage, access controls, retention and restoration capability need to work together.</p>
+
+          <div class="nb-panel-item">
+            <i class="bi bi-folder2-open"></i>
+            <div>
+              <strong>Identify Important Information</strong>
+              <p>Understand which files, applications and systems are critical to business operations.</p>
+            </div>
+          </div>
+
+          <div class="nb-panel-item">
+            <i class="bi bi-database-check"></i>
+            <div>
+              <strong>Establish Suitable Backup Coverage</strong>
+              <p>Configure backup destinations, schedules and retention according to business requirements.</p>
+            </div>
+          </div>
+
+          <div class="nb-panel-item">
             <i class="bi bi-shield-check"></i>
+            <div>
+              <strong>Protect the Backups</strong>
+              <p>Review access restrictions, encryption, isolation and appropriate backup protection controls.</p>
+            </div>
           </div>
 
-          <h3>Backup Security</h3>
-
-          <p>
-            Review access controls and protection around important backup systems and data.
-          </p>
-
+          <div class="nb-panel-item">
+            <i class="bi bi-arrow-counterclockwise"></i>
+            <div>
+              <strong>Verify Recovery Readiness</strong>
+              <p>Perform agreed restore tests and document recovery procedures and remaining limitations.</p>
+            </div>
+          </div>
         </div>
-
       </div>
 
+      <div class="col-lg-6">
+        <div class="nb-showcase">
+          <div class="nb-showcase-header">
+            <div class="nb-showcase-brand">
+              <img src="/assets/img/nano-log.png" alt=""> Nanobricks
+            </div>
+            <span>Data Protection Model</span>
+          </div>
+
+          <div class="nb-showcase-body">
+            <div class="nb-showcase-title">Your Business Backup Environment</div>
+
+            <div class="nb-two-grid">
+              <div class="nb-module">
+                <i class="bi bi-pc-display"></i>
+                <strong>Employee Devices</strong>
+                <span>Important user information and business files</span>
+              </div>
+
+              <div class="nb-module">
+                <i class="bi bi-server"></i>
+                <strong>Business Systems</strong>
+                <span>Servers, applications and databases</span>
+              </div>
+
+              <div class="nb-module">
+                <i class="bi bi-hdd-network"></i>
+                <strong>Local Backup</strong>
+                <span>Dedicated storage and supported backup infrastructure</span>
+              </div>
+
+              <div class="nb-module">
+                <i class="bi bi-cloud-arrow-up"></i>
+                <strong>Offsite Backup</strong>
+                <span>Remote or cloud-based backup storage</span>
+              </div>
+
+              <div class="nb-module">
+                <i class="bi bi-shield-check"></i>
+                <strong>Backup Protection</strong>
+                <span>Access restrictions and data protection controls</span>
+              </div>
+
+              <div class="nb-module">
+                <i class="bi bi-arrow-counterclockwise"></i>
+                <strong>Recovery</strong>
+                <span>Restoration procedures and verification</span>
+              </div>
+            </div>
+
+            <div class="nb-workflow">
+              <span>Identify</span><i class="bi bi-arrow-right"></i>
+              <span>Backup</span><i class="bi bi-arrow-right"></i>
+              <span>Verify</span><i class="bi bi-arrow-right"></i>
+              <span>Recover</span>
+            </div>
+          </div>
+
+          <div class="nb-showcase-caption">Illustrative backup architecture. Actual backup destinations, retention and recovery procedures depend on agreed business requirements.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-4">
+      <a href="/it-assessment/" class="btn btn-success" onclick="gtag('event','backup_readiness_assessment');">
+        Understand Your Current Backup Readiness <i class="bi bi-arrow-right"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- BACKUP STRATEGY -->
+<section class="nb-section alt">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Build a More Resilient Backup Strategy</h2>
+      <p>The 3-2-1 backup principle provides a useful starting point when planning business data protection.</p>
+    </div>
+
+    <div class="row gy-4">
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-files"></i></div>
+          <div class="nb-plan-type">3 Copies</div>
+          <h3>Maintain Multiple Copies</h3>
+          <p>Maintain at least three copies of important information, including the original and two backup copies.</p>
+          <ul class="nb-checklist">
+            <li>Primary business information</li>
+            <li>First backup copy</li>
+            <li>Additional independent backup copy</li>
+          </ul>
+        </article>
+      </div>
 
       <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-diagram-3"></i>
-          </div>
-
-          <h3>Continuity Planning</h3>
-
-          <p>
-            Identify critical systems, dependencies and practical recovery priorities.
-          </p>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<section class="service-section">
-
-  <div class="container">
-
-    <div class="focus-box">
-
-      <div class="row align-items-center gy-4">
-
-        <div class="col-lg-7">
-
-          <div class="service-label">
-
-            <i class="bi bi-arrow-repeat"></i>
-            Recovery Readiness
-
-          </div>
-
-          <h2>
-            A Backup Is Useful Only If You Can Recover From It
-          </h2>
-
-          <p>
-
-            Having backup software or scheduled jobs does not automatically mean
-            a business is prepared for data loss or service disruption.
-
-          </p>
-
-          <p>
-
-            Nanobricks can help review backup coverage, retention,
-            recovery capability, access controls and monitoring so
-            critical information has a practical recovery path.
-
-          </p>
-
-          <div class="d-flex flex-wrap gap-3 mt-4">
-
-            <a href="/#it-assessment"
-               class="btn btn-success">
-
-              Request Backup Review
-
-            </a>
-
-            <a href="/services/managed-it/"
-               class="btn btn-outline-success">
-
-              Explore Managed IT
-
-            </a>
-
-          </div>
-
-        </div>
-
-
-        <div class="col-lg-5">
-
-          <div class="highlight-box">
-
-            <h4>
-              Review Areas
-            </h4>
-
-            <p><i class="bi bi-check-circle-fill"></i> Backup coverage</p>
-            <p><i class="bi bi-check-circle-fill"></i> Backup schedules</p>
-            <p><i class="bi bi-check-circle-fill"></i> Retention</p>
-            <p><i class="bi bi-check-circle-fill"></i> Restore capability</p>
-            <p><i class="bi bi-check-circle-fill"></i> Backup access controls</p>
-            <p><i class="bi bi-check-circle-fill"></i> Monitoring</p>
-            <p><i class="bi bi-check-circle-fill"></i> Recovery priorities</p>
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<section class="service-section alt">
-
-  <div class="container">
-
-    <div class="row gy-5">
-
-      <div class="col-lg-6">
-
-        <div class="service-card">
-
-          <h3>
-            What We Can Review
-          </h3>
-
-          <ul class="check-list mt-4">
-
-            <li>Critical business systems</li>
-            <li>Files and databases</li>
-            <li>Cloud resources</li>
-            <li>Backup schedules</li>
-            <li>Retention settings</li>
-            <li>Recovery capability</li>
-            <li>Backup access controls</li>
-            <li>Operational monitoring</li>
-
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-device-ssd"></i></div>
+          <div class="nb-plan-type">2 Media Types</div>
+          <h3>Diversify Backup Storage</h3>
+          <p>Use at least two different storage media types to reduce reliance on a single storage technology.</p>
+          <ul class="nb-checklist">
+            <li>Suitable independent storage systems</li>
+            <li>Separate backup destinations</li>
+            <li>Reduced shared failure exposure</li>
           </ul>
-
-        </div>
-
+        </article>
       </div>
 
-
-      <div class="col-lg-6">
-
-        <div class="service-card">
-
-          <h3>
-            Ideal For
-          </h3>
-
-          <ul class="check-list mt-4">
-
-            <li>Businesses without formal backup processes</li>
-            <li>Organizations adopting cloud systems</li>
-            <li>Teams dependent on critical business data</li>
-            <li>Companies reviewing disaster recovery readiness</li>
-            <li>Managed IT customers</li>
-            <li>Businesses wanting recurring backup monitoring</li>
-
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-teal"><i class="bi bi-cloud-check"></i></div>
+          <div class="nb-plan-type">1 Offsite Copy</div>
+          <h3>Keep an Offsite Backup</h3>
+          <p>Maintain at least one backup copy away from the primary business location.</p>
+          <ul class="nb-checklist">
+            <li>Suitable remote backup storage</li>
+            <li>Cloud or alternate location options</li>
+            <li>Protection from local disruptions</li>
           </ul>
-
-        </div>
-
+        </article>
       </div>
-
     </div>
 
-  </div>
+    <div class="nb-panel soft mt-4">
+      <h3>Go Beyond Basic Backup Copies</h3>
+      <p>Where appropriate, offline or immutable backup copies, separate administrative access and verified restoration exercises can help improve resilience against ransomware and accidental deletion.</p>
 
+      <div class="row gy-3 mt-2">
+        <div class="col-lg-3 col-md-6">
+          <div class="nb-feature-item"><i class="bi bi-lock"></i>Protected Backup Copies</div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="nb-feature-item"><i class="bi bi-person-lock"></i>Independent Access Controls</div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="nb-feature-item"><i class="bi bi-shield-check"></i>Immutable Storage Options</div>
+        </div>
+        <div class="col-lg-3 col-md-6">
+          <div class="nb-feature-item"><i class="bi bi-clipboard-check"></i>Restore Verification</div>
+        </div>
+      </div>
+    </div>
+
+    <p class="nb-center-note">Backup strategies are tailored to workload criticality, recovery objectives, information sensitivity, budget and supported technology. No individual backup strategy guarantees complete protection.</p>
+  </div>
 </section>
 
-
-<section class="service-section">
-
+<!-- BUSINESS INFORMATION COVERAGE -->
+<section class="nb-section">
   <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        Our Backup Readiness Approach
-      </h2>
-
-      <p>
-        A simple process focused on understanding what matters and whether it can be recovered.
-      </p>
-
+    <div class="nb-section-heading">
+      <h2>What Business Information Can We Help Protect?</h2>
+      <p>Backup requirements depend on where your information is stored and how your business uses it.</p>
     </div>
-
 
     <div class="row gy-4">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-file-earmark-text"></i></div>
+        <h3>Business Documents</h3>
+        <p>Important office documents, operational records, spreadsheets, reports and project files.</p>
+      </article></div>
 
-      <div class="col-lg-3 col-md-6">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-folder2-open"></i></div>
+        <h3>Shared Business Storage</h3>
+        <p>Centralized folders, network drives, NAS environments and supported shared storage systems.</p>
+      </article></div>
 
-        <div class="process-card">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-teal"><i class="bi bi-envelope-check"></i></div>
+        <h3>Email &amp; Collaboration Data</h3>
+        <p>Supported mailboxes, collaboration files and business communication information.</p>
+      </article></div>
 
-          <span>01</span>
-          <h3>Identify</h3>
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-navy"><i class="bi bi-database"></i></div>
+        <h3>Application Databases</h3>
+        <p>Supported business databases, customer records and application-generated information.</p>
+      </article></div>
 
-          <p>
-            Identify critical systems, applications and business information.
-          </p>
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-globe2"></i></div>
+        <h3>Websites &amp; Digital Applications</h3>
+        <p>Website files, application configurations, supported databases and digital platform information.</p>
+      </article></div>
 
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-3 col-md-6">
-
-        <div class="process-card">
-
-          <span>02</span>
-          <h3>Review</h3>
-
-          <p>
-            Review current backup coverage, schedules, storage and access.
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-3 col-md-6">
-
-        <div class="process-card">
-
-          <span>03</span>
-          <h3>Assess Recovery</h3>
-
-          <p>
-            Review restore readiness and practical recovery expectations.
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-3 col-md-6">
-
-        <div class="process-card">
-
-          <span>04</span>
-          <h3>Improve</h3>
-
-          <p>
-            Address gaps and define monitoring or continuity improvements.
-          </p>
-
-        </div>
-
-      </div>
-
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-cloud"></i></div>
+        <h3>Cloud Infrastructure &amp; Workloads</h3>
+        <p>Supported virtual machines, cloud storage, managed databases and cloud application resources.</p>
+      </article></div>
     </div>
-
   </div>
-
 </section>
 
-
-<section class="service-section alt">
-
+<!-- BACKUP PROCUREMENT -->
+<section class="nb-section alt">
   <div class="container">
+    <div class="nb-panel soft">
+      <div class="row gy-4 gx-lg-5 align-items-center">
+        <div class="col-lg-6">
+          <div class="nb-label"><i class="bi bi-cart-check"></i> Backup Technology Solutions</div>
+          <h2>Choose the right backup hardware and software.</h2>
+          <p>Different businesses require different backup storage capacities, recovery capabilities and protection arrangements.</p>
+          <p>Nanobricks can assist with backup technology evaluation, procurement coordination, configuration and implementation according to your business requirements.</p>
 
-    <div class="section-title">
+          <a href="/#enquiry" class="btn btn-success" onclick="gtag('event','backup_solution_quotation');">
+            Request a Backup Solution Quotation <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
 
-      <h2>
-        Related Nanobricks Services
-      </h2>
+        <div class="col-lg-6">
+          <div class="nb-two-grid nb-feature-grid">
+            <div class="nb-feature-item"><i class="bi bi-hdd-network"></i>NAS Storage Systems</div>
+            <div class="nb-feature-item"><i class="bi bi-hdd"></i>External Backup Storage</div>
+            <div class="nb-feature-item"><i class="bi bi-cloud"></i>Cloud Backup Storage</div>
+            <div class="nb-feature-item"><i class="bi bi-server"></i>Server Backup Solutions</div>
+            <div class="nb-feature-item"><i class="bi bi-pc-display"></i>Endpoint Backup Software</div>
+            <div class="nb-feature-item"><i class="bi bi-envelope-check"></i>SaaS Backup Solutions</div>
+            <div class="nb-feature-item"><i class="bi bi-lock"></i>Protected Backup Storage</div>
+            <div class="nb-feature-item"><i class="bi bi-arrow-counterclockwise"></i>Recovery Solutions</div>
+          </div>
 
-      <p>
-        Backup and recovery work best as part of a broader IT and cloud strategy.
-      </p>
-
+          <p class="nb-scope-note">Hardware availability, software licenses, storage consumption, warranties and supplier arrangements are confirmed before procurement. No specific vendor partnership or reseller authorization is implied.</p>
+        </div>
+      </div>
     </div>
+  </div>
+</section>
 
+<!-- RECOVERY OBJECTIVES -->
+<section id="disaster-recovery" class="nb-section">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Plan Recovery Around Your Business Requirements</h2>
+      <p>Understand how much data loss and operational disruption your business can reasonably tolerate.</p>
+    </div>
 
     <div class="row gy-4">
-
-      <div class="col-lg-4">
-
-        <div class="related-card">
-
-          <div class="service-icon">
-            <i class="bi bi-tools"></i>
-          </div>
-
-          <h3>Managed IT & AMC</h3>
-
-          <p>
-            Ongoing device, infrastructure, patching, backup and operational support.
-          </p>
-
-          <a href="/services/managed-it/"
-             class="btn btn-outline-success mt-4">
-
-            Explore Managed IT
-
-          </a>
-
-        </div>
-
+      <div class="col-lg-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-clock-history"></i></div>
+          <div class="nb-plan-type">RPO</div>
+          <h3>Recovery Point Objective</h3>
+          <p>RPO defines the targeted maximum tolerable amount of data loss, expressed as a period of time.</p>
+          <p>For example, an RPO of four hours means the recovery strategy aims to limit data loss to four hours of changes before a disruption.</p>
+          <ul class="nb-checklist">
+            <li>Business data criticality</li>
+            <li>Frequency of information changes</li>
+            <li>Backup scheduling requirements</li>
+            <li>Replication and recovery point planning</li>
+          </ul>
+        </article>
       </div>
 
-
-      <div class="col-lg-4">
-
-        <div class="related-card">
-
-          <div class="service-icon">
-            <i class="bi bi-cloud"></i>
-          </div>
-
-          <h3>Cloud Services</h3>
-
-          <p>
-            Cloud infrastructure, migration, operations, backup and resilience support.
-          </p>
-
-          <a href="/services/cloud-services/"
-             class="btn btn-outline-success mt-4">
-
-            Explore Cloud Services
-
-          </a>
-
-        </div>
-
+      <div class="col-lg-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-stopwatch"></i></div>
+          <div class="nb-plan-type">RTO</div>
+          <h3>Recovery Time Objective</h3>
+          <p>RTO defines the targeted amount of time within which a system or service should be restored after a disruption.</p>
+          <p>For example, an RTO of eight hours means the recovery plan aims to restore the relevant service within eight hours.</p>
+          <ul class="nb-checklist">
+            <li>Business downtime tolerance</li>
+            <li>Critical application dependencies</li>
+            <li>Available recovery infrastructure</li>
+            <li>Recovery procedures and validation</li>
+          </ul>
+        </article>
       </div>
-
-
-      <div class="col-lg-4">
-
-        <div class="related-card">
-
-          <div class="service-icon">
-            <i class="bi bi-shield-lock"></i>
-          </div>
-
-          <h3>Cybersecurity</h3>
-
-          <p>
-            Review backup security, access controls, vulnerabilities and broader business risk.
-          </p>
-
-          <a href="/services/cybersecurity/"
-             class="btn btn-outline-success mt-4">
-
-            Explore Cybersecurity
-
-          </a>
-
-        </div>
-
-      </div>
-
     </div>
 
-  </div>
+    <div class="nb-panel soft mt-4">
+      <h3>Backup, Disaster Recovery and Business Continuity</h3>
 
+      <div class="row gy-3 mt-2">
+        <div class="col-lg-4">
+          <div class="nb-module">
+            <i class="bi bi-database-check"></i>
+            <strong>Backup</strong>
+            <span>Maintain recoverable copies of important information.</span>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <div class="nb-module">
+            <i class="bi bi-arrow-counterclockwise"></i>
+            <strong>Disaster Recovery</strong>
+            <span>Restore important technology systems after a disruption.</span>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <div class="nb-module">
+            <i class="bi bi-building-check"></i>
+            <strong>Business Continuity</strong>
+            <span>Prepare critical business processes to continue or resume operations.</span>
+          </div>
+        </div>
+      </div>
+
+      <p class="nb-scope-note">Recovery objectives are planning targets, not guaranteed outcomes. Achievable recovery performance depends on architecture, available backups, infrastructure, testing and the nature of the disruption.</p>
+    </div>
+  </div>
 </section>
 
+<!-- ENGAGEMENT MODELS -->
+<section id="engagement-models" class="nb-section alt">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Flexible Backup &amp; Recovery Engagements</h2>
+      <p>Start with a readiness assessment, implement a backup solution or establish ongoing backup maintenance.</p>
+    </div>
 
-<section class="service-cta">
+    <div class="row gy-4">
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card nb-plan">
+          <div class="nb-plan-type">Assessment &amp; Consulting</div>
+          <div class="nb-card-icon nb-blue"><i class="bi bi-clipboard-data"></i></div>
+          <h3>Backup Readiness Assessment</h3>
+          <p>Understand current backup coverage, protection arrangements and recovery gaps.</p>
 
+          <ul class="nb-checklist">
+            <li>Critical data and system review</li>
+            <li>Existing backup configuration review</li>
+            <li>Retention and storage assessment</li>
+            <li>Recovery-readiness evaluation</li>
+            <li>Prioritized recommendations</li>
+          </ul>
+
+          <a href="/it-assessment/" class="btn btn-outline-success mt-auto" onclick="gtag('event','backup_readiness_enquiry');">
+            Request Backup Assessment
+          </a>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card nb-plan green">
+          <div class="nb-plan-type">Project-Based Implementation</div>
+          <div class="nb-card-icon nb-green"><i class="bi bi-database-check"></i></div>
+          <h3>Backup Solution Implementation</h3>
+          <p>Establish an agreed backup and recovery solution around your technology environment.</p>
+
+          <ul class="nb-checklist">
+            <li>Backup architecture planning</li>
+            <li>Hardware and software coordination</li>
+            <li>Backup configuration and scheduling</li>
+            <li>Agreed recovery validation</li>
+            <li>Documentation and project handover</li>
+          </ul>
+
+          <a href="/#enquiry" class="btn btn-success mt-auto" onclick="gtag('event','backup_implementation_enquiry');">
+            Discuss Backup Implementation
+          </a>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card nb-plan teal">
+          <div class="nb-plan-type">Ongoing Service Arrangement</div>
+          <div class="nb-card-icon nb-teal"><i class="bi bi-calendar-check"></i></div>
+          <h3>Managed Backup Support</h3>
+          <p>Maintain supported backup arrangements through agreed recurring operational assistance.</p>
+
+          <ul class="nb-checklist">
+            <li>Periodic backup job reviews</li>
+            <li>Backup failure coordination</li>
+            <li>Storage and retention reviews</li>
+            <li>Agreed restoration exercises</li>
+            <li>Reporting and improvement recommendations</li>
+          </ul>
+
+          <a href="/#enquiry" class="btn btn-outline-success mt-auto" onclick="gtag('event','managed_backup_enquiry');">
+            Discuss Ongoing Backup Support
+          </a>
+        </article>
+      </div>
+    </div>
+
+    <p class="nb-center-note">Engagement models are indicative. Protected systems, storage requirements, recovery testing, service hours, responsibilities and commercial terms are agreed individually.</p>
+  </div>
+</section>
+
+<!-- DELIVERY PROCESS -->
+<section id="backup-process" class="nb-section">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Our Backup &amp; Recovery Approach</h2>
+      <p>A structured process focused on identifying important information and establishing a practical recovery strategy.</p>
+    </div>
+
+    <div class="row gy-4 nb-process-row">
+      <div class="col-lg-2 col-md-4 col-6"><div class="nb-process-card">
+        <span class="nb-step-number">STEP 01</span>
+        <i class="bi bi-clipboard-data"></i>
+        <h3>Identify</h3>
+        <p>Understand critical systems, data and business dependencies.</p>
+      </div></div>
+
+      <div class="col-lg-2 col-md-4 col-6"><div class="nb-process-card">
+        <span class="nb-step-number">STEP 02</span>
+        <i class="bi bi-search"></i>
+        <h3>Assess</h3>
+        <p>Review existing backup coverage, storage and recovery gaps.</p>
+      </div></div>
+
+      <div class="col-lg-2 col-md-4 col-6"><div class="nb-process-card">
+        <span class="nb-step-number">STEP 03</span>
+        <i class="bi bi-diagram-3"></i>
+        <h3>Design</h3>
+        <p>Define backup destinations, schedules and recovery objectives.</p>
+      </div></div>
+
+      <div class="col-lg-2 col-md-4 col-6"><div class="nb-process-card">
+        <span class="nb-step-number">STEP 04</span>
+        <i class="bi bi-database-check"></i>
+        <h3>Implement</h3>
+        <p>Configure the agreed backup solution and protection controls.</p>
+      </div></div>
+
+      <div class="col-lg-2 col-md-4 col-6"><div class="nb-process-card">
+        <span class="nb-step-number">STEP 05</span>
+        <i class="bi bi-clipboard-check"></i>
+        <h3>Verify</h3>
+        <p>Review backup results and perform agreed recovery tests.</p>
+      </div></div>
+
+      <div class="col-lg-2 col-md-4 col-6"><div class="nb-process-card">
+        <span class="nb-step-number">STEP 06</span>
+        <i class="bi bi-arrow-repeat"></i>
+        <h3>Maintain</h3>
+        <p>Document the solution and establish ongoing review arrangements.</p>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ONGOING BACKUP SUPPORT -->
+<section id="managed-backup-support" class="nb-section alt">
+  <div class="container">
+    <div class="nb-panel gradient">
+      <div class="row gy-4 gx-lg-5 align-items-center">
+        <div class="col-lg-6">
+          <div class="nb-label"><i class="bi bi-calendar-check"></i> Monthly &amp; Annual Backup Support</div>
+          <h2>Keep your backups working as your business grows.</h2>
+          <p>Backup jobs can fail, storage capacity can become insufficient and business information can change over time.</p>
+          <p>Nanobricks helps maintain agreed backup arrangements through periodic status reviews, issue coordination and recovery-readiness activities.</p>
+
+          <a href="/#enquiry" class="btn btn-success" onclick="gtag('event','backup_maintenance_enquiry');">
+            Discuss Managed Backup Support <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="nb-two-grid nb-feature-grid">
+            <div class="nb-feature-item"><i class="bi bi-activity"></i>Backup Job Reviews</div>
+            <div class="nb-feature-item"><i class="bi bi-exclamation-circle"></i>Failure Coordination</div>
+            <div class="nb-feature-item"><i class="bi bi-hdd"></i>Storage Capacity Checks</div>
+            <div class="nb-feature-item"><i class="bi bi-calendar-check"></i>Retention Reviews</div>
+            <div class="nb-feature-item"><i class="bi bi-shield-check"></i>Backup Security Checks</div>
+            <div class="nb-feature-item"><i class="bi bi-arrow-counterclockwise"></i>Agreed Restore Tests</div>
+            <div class="nb-feature-item"><i class="bi bi-list-check"></i>Coverage Reviews</div>
+            <div class="nb-feature-item"><i class="bi bi-file-earmark-text"></i>Backup Reporting</div>
+          </div>
+
+          <p class="nb-scope-note">Backup review frequency, failure notification arrangements, restoration assistance and response expectations are defined in the service agreement. Cloud storage, software subscriptions and additional recovery infrastructure may be charged separately.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DELIVERABLES -->
+<section class="nb-section">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Clear Backup Documentation &amp; Recovery Procedures</h2>
+      <p>Understand what is protected, how backups are maintained and how recovery activities should be coordinated.</p>
+    </div>
+
+    <div class="row gy-4">
+      <div class="col-lg-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-file-earmark-text"></i></div>
+          <h3>Backup Implementation Deliverables</h3>
+          <p>Depending on the approved project scope, documentation can include:</p>
+
+          <ul class="nb-checklist">
+            <li>Protected system and data inventory</li>
+            <li>Backup architecture summary</li>
+            <li>Backup schedules and retention settings</li>
+            <li>Backup storage configuration</li>
+            <li>Access and protection arrangements</li>
+            <li>Backup verification results</li>
+            <li>Identified limitations and recommendations</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-journal-check"></i></div>
+          <h3>Recovery &amp; Continuity Deliverables</h3>
+          <p>Agreed recovery planning and validation activities can include:</p>
+
+          <ul class="nb-checklist">
+            <li>Critical system recovery priorities</li>
+            <li>Target recovery objectives</li>
+            <li>Recovery procedures and dependencies</li>
+            <li>Roles and responsibilities</li>
+            <li>Controlled restoration test results</li>
+            <li>Recovery gaps and improvement actions</li>
+            <li>Ongoing testing and review recommendations</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+
+    <p class="nb-center-note">Recovery testing is conducted within authorized boundaries using agreed methods. Production restoration and disruptive testing require appropriate customer approval.</p>
+  </div>
+</section>
+
+<!-- BUSINESS BENEFITS -->
+<section class="nb-section alt">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Why Invest in Backup &amp; Business Continuity?</h2>
+      <p>Prepare your organization to respond more effectively when important technology or business information becomes unavailable.</p>
+    </div>
+
+    <div class="row gy-4">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-database-check"></i></div>
+        <h3>Better Data Protection</h3>
+        <p>Maintain suitable backup copies of important business information.</p>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-arrow-counterclockwise"></i></div>
+        <h3>Improved Recovery Readiness</h3>
+        <p>Establish documented recovery procedures and verify supported restoration capabilities.</p>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-teal"><i class="bi bi-shield-check"></i></div>
+        <h3>Stronger Backup Resilience</h3>
+        <p>Reduce exposure to unauthorized backup changes, accidental deletion and shared failures.</p>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-navy"><i class="bi bi-clock-history"></i></div>
+        <h3>Reduced Recovery Uncertainty</h3>
+        <p>Understand recovery requirements, dependencies and available backup limitations.</p>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-file-earmark-check"></i></div>
+        <h3>Clear Operational Responsibilities</h3>
+        <p>Define backup maintenance, monitoring and recovery responsibilities.</p>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-building-check"></i></div>
+        <h3>Business Continuity Preparation</h3>
+        <p>Identify critical processes and plan technology recovery around operational priorities.</p>
+      </article></div>
+    </div>
+  </div>
+</section>
+
+<!-- IDEAL CUSTOMERS -->
+<section class="nb-section">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Backup Solutions for Different Businesses</h2>
+      <p>From small offices protecting everyday documents to organizations operating critical cloud workloads.</p>
+    </div>
+
+    <div class="row gy-4">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-building"></i></div>
+        <h3>Small &amp; Medium Businesses</h3>
+        <p>Establish structured backup arrangements for computers, shared files and important business records.</p>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-briefcase"></i></div>
+        <h3>Professional Services</h3>
+        <p>Protect confidential documents, customer information and important operational records.</p>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-teal"><i class="bi bi-gear"></i></div>
+        <h3>Engineering &amp; Technical Offices</h3>
+        <p>Plan protection for project files, technical documents and shared business storage.</p>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-navy"><i class="bi bi-cloud"></i></div>
+        <h3>Cloud &amp; Software Businesses</h3>
+        <p>Review application data, databases, cloud workload backups and recovery requirements.</p>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-mortarboard"></i></div>
+        <h3>Education &amp; Institutions</h3>
+        <p>Protect supported administrative information, institutional records and important digital resources.</p>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-shop"></i></div>
+        <h3>Retail &amp; Service Businesses</h3>
+        <p>Plan backup coverage for business applications, transaction records and operational information.</p>
+      </article></div>
+    </div>
+  </div>
+</section>
+
+<!-- RELATED SERVICES -->
+<section class="nb-section alt">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Connect Backup With Your Complete IT Strategy</h2>
+      <p>Combine data protection with ongoing IT management, cloud infrastructure and cybersecurity.</p>
+    </div>
+
+    <div class="row gy-4">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-headset"></i></div>
+        <h3>Managed IT Services</h3>
+        <p>Extend backup maintenance into ongoing business IT administration and technical support.</p>
+        <a href="/services/managed-it/" class="nb-card-link">Explore Managed IT <i class="bi bi-arrow-right"></i></a>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-teal"><i class="bi bi-cloud"></i></div>
+        <h3>Cloud Services</h3>
+        <p>Deploy and maintain suitable cloud infrastructure, storage, applications and backup resources.</p>
+        <a href="/services/cloud-services/" class="nb-card-link">Explore Cloud Services <i class="bi bi-arrow-right"></i></a>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-shield-check"></i></div>
+        <h3>Cybersecurity Services</h3>
+        <p>Strengthen endpoint protection, access controls, backup security and broader business security.</p>
+        <a href="/services/cybersecurity/" class="nb-card-link">Explore Cybersecurity <i class="bi bi-arrow-right"></i></a>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-building-gear"></i></div>
+        <h3>Business IT Setup</h3>
+        <p>Establish office computers, shared storage, networking and suitable backup arrangements.</p>
+        <a href="/services/business-it-setup/" class="nb-card-link">Explore Business IT Setup <i class="bi bi-arrow-right"></i></a>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-teal"><i class="bi bi-cloud-lock"></i></div>
+        <h3>Cloud Security</h3>
+        <p>Review cloud storage exposure, backup access permissions and data protection configurations.</p>
+        <a href="/services/cloud-security/" class="nb-card-link">Explore Cloud Security <i class="bi bi-arrow-right"></i></a>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-lightbulb"></i></div>
+        <h3>IT Consulting</h3>
+        <p>Plan technology investments, recovery requirements and long-term business IT resilience.</p>
+        <a href="/services/it-consulting/" class="nb-card-link">Explore IT Consulting <i class="bi bi-arrow-right"></i></a>
+      </article></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="nb-section">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Frequently Asked Questions</h2>
+      <p>Common questions about business backup, data protection, disaster recovery and ongoing support.</p>
+    </div>
+
+    <div class="nb-faq">
+      <details>
+        <summary>What does a business backup assessment include?</summary>
+        <div class="nb-faq-answer"><p>An assessment can include critical system identification, existing backup coverage, schedules, retention, storage, access controls and recovery readiness according to the agreed scope.</p></div>
+      </details>
+
+      <details>
+        <summary>Can you configure backups for office laptops and desktops?</summary>
+        <div class="nb-faq-answer"><p>Yes. Suitable backup arrangements can be configured for supported employee devices and important business files based on storage capacity, software compatibility and recovery requirements.</p></div>
+      </details>
+
+      <details>
+        <summary>Can you help us set up centralized backup storage or NAS?</summary>
+        <div class="nb-faq-answer"><p>We can assist with storage requirement planning, NAS evaluation, procurement coordination and supported backup configuration. Hardware and licensing requirements are quoted separately where applicable.</p></div>
+      </details>
+
+      <details>
+        <summary>Do you provide cloud backup services?</summary>
+        <div class="nb-faq-answer"><p>Yes. We can plan and configure supported cloud backup solutions across AWS, Microsoft Azure and Google Cloud, including suitable storage, snapshot and backup services.</p></div>
+      </details>
+
+      <details>
+        <summary>Can you back up Microsoft 365 and Google Workspace data?</summary>
+        <div class="nb-faq-answer"><p>We can evaluate and configure suitable independent backup solutions for supported Microsoft 365 and Google Workspace workloads. Actual coverage depends on the selected product, licensing and platform capabilities.</p></div>
+      </details>
+
+      <details>
+        <summary>Is cloud file synchronization the same as backup?</summary>
+        <div class="nb-faq-answer"><p>No. Synchronization keeps files updated across supported locations, but deletions or unwanted changes may also synchronize. Independent backups can provide additional recovery points and protection.</p></div>
+      </details>
+
+      <details>
+        <summary>Can backup solutions protect against ransomware?</summary>
+        <div class="nb-faq-answer"><p>Properly protected, isolated or immutable backups can improve recovery options after ransomware incidents. Backup is one part of a broader security strategy and does not prevent ransomware infection by itself.</p></div>
+      </details>
+
+      <details>
+        <summary>Can you test whether our backups can actually be restored?</summary>
+        <div class="nb-faq-answer"><p>Yes. Controlled restoration exercises can be included in the agreed scope. Testing depends on available backup data, compatible recovery environments, permissions and customer approval.</p></div>
+      </details>
+
+      <details>
+        <summary>What is the difference between backup and disaster recovery?</summary>
+        <div class="nb-faq-answer"><p>Backup creates recoverable copies of information. Disaster recovery focuses on restoring technology systems and services after a disruption, including infrastructure, applications, dependencies and recovery procedures.</p></div>
+      </details>
+
+      <details>
+        <summary>Do you provide monthly or annual backup maintenance?</summary>
+        <div class="nb-faq-answer"><p>Yes. Agreed ongoing support arrangements can include backup status reviews, failure coordination, retention reviews, storage checks, restoration exercises and reporting.</p></div>
+      </details>
+
+      <details>
+        <summary>Can you guarantee that all lost information will be recovered?</summary>
+        <div class="nb-faq-answer"><p>No. Recovery depends on backup availability, integrity, recovery points, encryption access, system compatibility and the nature of the disruption. Recovery targets and service limitations are defined during planning.</p></div>
+      </details>
+
+      <details>
+        <summary>How much do business backup services cost?</summary>
+        <div class="nb-faq-answer"><p>Pricing depends on the number of protected systems, data volume, storage requirements, retention, backup software, recovery testing and ongoing support. A customized quotation is prepared after assessment.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="nb-final-cta">
   <div class="container text-center">
-
-    <h2>
-      Would Your Business Recover From Data Loss?
-    </h2>
-
-    <p>
-      We can review your current backup coverage and recovery readiness.
-    </p>
+    <h2>Would Your Business Be Ready to Recover From Data Loss?</h2>
+    <p>Whether you need your first backup solution, better protection for existing business information or ongoing backup maintenance, Nanobricks can help evaluate the right approach.</p>
 
     <div class="d-flex justify-content-center flex-wrap gap-3 mt-4">
-
-      <a href="/#it-assessment"
-         class="btn btn-light btn-lg">
-
-        Request Backup Review
-
+      <a href="/it-assessment/" class="btn btn-light" onclick="gtag('event','backup_final_assessment');">
+        Request Backup Assessment <i class="bi bi-arrow-right"></i>
       </a>
 
-      <a href="/#enquiry"
-         class="btn btn-outline-light btn-lg">
-
-        Submit Requirement
-
+      <a href="/#enquiry" class="btn btn-outline-light" onclick="gtag('event','backup_final_enquiry');">
+        <i class="bi bi-send"></i>Discuss Your Requirements
       </a>
 
+      <a href="https://wa.me/917995720507?text=Hi%20Nanobricks%2C%20I%20would%20like%20to%20discuss%20Backup%20and%20Business%20Continuity%20Services." class="btn btn-outline-light" target="_blank" rel="noopener" onclick="gtag('event','whatsapp_click',{service:'backup_continuity'});">
+        <i class="bi bi-whatsapp"></i>Chat on WhatsApp
+      </a>
     </div>
-
   </div>
-
 </section>
-
 
 </main>
 
-
-<footer id="footer"
-        class="footer-premium">
-
+<!-- Shared footer fallback -->
+<footer id="footer" class="bg-dark text-white py-4">
   <div class="container">
-
-    <div class="row gy-4 align-items-start">
-
-      <div class="col-lg-4 col-md-6">
-
-        <a href="/"
-           class="footer-brand">
-
-          <img src="/assets/img/nano-log.png"
-               alt="Nanobricks"
-               class="footer-logo">
-
-          <span>Nanobricks</span>
-
-        </a>
-
-        <p class="footer-description">
-
-          Practical technology services for growing businesses across
-          Managed IT, Cloud, Cybersecurity, DevOps and Software Solutions.
-
-        </p>
-
-        <div class="footer-social">
-
-          <a href="https://www.linkedin.com/company/nanobricks"
-             target="_blank"
-             rel="noopener"
-             aria-label="Nanobricks LinkedIn">
-
-            <i class="bi bi-linkedin"></i>
-
-          </a>
-
-        </div>
-
+    <div class="row gy-3">
+      <div class="col-md-6">
+        <strong>Nanobricks</strong>
+        <div>Software &amp; Technology Solutions</div>
+        <div>Hyderabad, Telangana, India</div>
+        <div>We pay attention to every minute detail to solve the problem.</div>
       </div>
 
-
-      <div class="col-lg-5 col-md-6">
-
-        <h4 class="footer-heading">
-          Explore
-        </h4>
-
-        <div class="footer-links-grid">
-
-          <a href="/#services">Services</a>
-          <a href="/case-studies/">Case Studies</a>
-          <a href="/tools/">Tools</a>
-          <a href="/academy/">Academy</a>
-          <a href="/company-story/">Company Story</a>
-          <a href="/media/">Media & Press</a>
-          <a href="/#it-assessment">IT Assessment</a>
-          <a href="/#contact">Contact</a>
-          <a href="/privacy-policy/">Privacy Policy</a>
-          <a href="/terms/">Terms of Use</a>
-
-        </div>
-
+      <div class="col-md-6">
+        <a class="text-white" href="mailto:info@nanobricks.in">info@nanobricks.in</a><br>
+        <a class="text-white" href="tel:+917995720507">+91 79957 20507</a><br>
+        <a class="text-white" href="/privacy-policy/">Privacy Policy</a> |
+        <a class="text-white" href="/terms/">Terms of Use</a>
       </div>
-
-
-      <div class="col-lg-3 col-md-12">
-
-        <h4 class="footer-heading">
-          Contact
-        </h4>
-
-        <div class="footer-contact-item">
-
-          <i class="bi bi-geo-alt"></i>
-          <span>Hyderabad, Telangana, India</span>
-
-        </div>
-
-        <div class="footer-contact-item">
-
-          <i class="bi bi-telephone"></i>
-          <a href="tel:+917995720507">+91 79957 20507</a>
-
-        </div>
-
-        <div class="footer-contact-item">
-
-          <i class="bi bi-envelope"></i>
-          <a href="mailto:info@nanobricks.in">info@nanobricks.in</a>
-
-        </div>
-
-        <a href="https://wa.me/917995720507?text=Hi%20I%20would%20like%20to%20discuss%20Backup%20and%20Business%20Continuity"
-           class="footer-whatsapp"
-           target="_blank"
-           rel="noopener">
-
-          <i class="bi bi-whatsapp"></i>
-          WhatsApp
-
-        </a>
-
-      </div>
-
     </div>
 
-
-    <div class="footer-bottom">
-
-      <span>© 2026 Nanobricks. All Rights Reserved.</span>
-
-      <span>
-        Backup & Business Continuity • Hyderabad, India
-      </span>
-
-    </div>
-
+    <hr>
+    <small>&copy; Nanobricks. All Rights Reserved.</small>
   </div>
-
 </footer>
 
+<!-- Floating contact controls -->
+<div class="nb-floating-contact">
+  <a href="tel:+917995720507" class="nb-call"><i class="bi bi-telephone"></i>Call</a>
+  <a href="https://wa.me/917995720507?text=Hi%20Nanobricks%2C%20I%20would%20like%20to%20discuss%20Backup%20and%20Business%20Continuity%20Services." class="nb-whatsapp" target="_blank" rel="noopener" onclick="gtag('event','whatsapp_click',{service:'backup_continuity'});">
+    <i class="bi bi-whatsapp"></i>WhatsApp
+  </a>
+</div>
 
-<a href="https://wa.me/917995720507?text=Hi%20I%20would%20like%20to%20discuss%20Backup%20and%20Business%20Continuity"
-   class="whatsapp-float"
-   target="_blank"
-   rel="noopener">
-
-  <i class="bi bi-whatsapp"></i>
-
-</a>
-
-
-<a href="#"
-   class="back-to-top d-flex align-items-center justify-content-center">
-
+<a href="#" class="back-to-top d-flex align-items-center justify-content-center" aria-label="Back to top">
   <i class="bi bi-arrow-up-short"></i>
-
 </a>
-
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script src="/assets/js/main.js"></script>
 
 </body>
-
 </html>
