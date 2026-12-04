@@ -1,1856 +1,966 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#102638">
 
-  <title>
-    DevOps & Automation Services | Nanobricks
-  </title>
+  <title>DevOps & Automation Services in Hyderabad | Nanobricks</title>
+  <meta name="description" content="Nanobricks provides DevOps consulting, CI/CD pipelines, Terraform, Infrastructure as Code, Docker, Kubernetes, Python automation, DevSecOps and ongoing deployment support.">
+  <link rel="canonical" href="https://nanobricks.in/services/devops-automation/">
 
-  <meta name="description"
-        content="Nanobricks provides DevOps and automation services including CI/CD pipelines, Terraform, Infrastructure as Code, Docker, Kubernetes, DevSecOps and cloud deployment automation across AWS, Azure and Google Cloud.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="DevOps & Automation Services | Nanobricks">
+  <meta property="og:description" content="Automate software delivery, infrastructure deployment and repetitive business operations with Nanobricks.">
+  <meta property="og:url" content="https://nanobricks.in/services/devops-automation/">
+  <meta property="og:image" content="https://nanobricks.in/assets/img/nano-log.png">
 
-  <link rel="canonical"
-        href="https://www.nanobricks.in/services/devops-automation/">
+  <link rel="icon" href="/assets/img/nano-log.png">
+  <link rel="apple-touch-icon" href="/assets/img/nano-log.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <meta property="og:title"
-        content="DevOps & Automation Services | Nanobricks">
-
-  <meta property="og:description"
-        content="CI/CD, Terraform, Infrastructure as Code, Docker, Kubernetes, DevSecOps and cloud deployment automation services.">
-
-  <meta property="og:type"
-        content="website">
-
-  <meta property="og:url"
-        content="https://www.nanobricks.in/services/devops-automation/">
-
-  <link href="/assets/img/nano-log.png" rel="icon">
-  <link href="/assets/img/nano-log.png" rel="apple-touch-icon">
-
-  <link
-    href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,600,600i,700,700i"
-    rel="stylesheet">
-
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-    rel="stylesheet">
-
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
-    rel="stylesheet">
-
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
   <link href="/assets/css/style.css" rel="stylesheet">
+  <link href="/assets/css/services.css?v=1.0.0" rel="stylesheet">
 
-  <style>
-
-    .service-hero {
-      margin-top: 72px;
-      padding: 100px 0 80px;
-      background: linear-gradient(135deg,#f8fbf8,#f3f8ff);
-      border-bottom: 1px solid #e7ece9;
-    }
-
-    .service-hero h1 {
-      font-size: 48px;
-      font-weight: 700;
-      color: #25372b;
-      margin-bottom: 18px;
-    }
-
-    .service-hero p {
-      font-size: 20px;
-      color: #647168;
-      line-height: 1.7;
-      max-width: 820px;
-    }
-
-    .service-label {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      color: #2fa93a;
-      font-weight: 700;
-      text-transform: uppercase;
-      font-size: 14px;
-      margin-bottom: 18px;
-    }
-
-    .hero-icon {
-      width: 180px;
-      height: 180px;
-      margin: auto;
-      background: #fff;
-      border-radius: 30px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 18px 60px rgba(0,0,0,.08);
-    }
-
-    .hero-icon i {
-      font-size: 75px;
-      color: #33bc3b;
-    }
-
-    .service-section {
-      padding: 80px 0;
-    }
-
-    .service-section.alt {
-      background: #f8faf9;
-    }
-
-    .service-card,
-    .related-card {
-      background: #fff;
-      border: 1px solid #e6ece7;
-      border-radius: 14px;
-      padding: 30px;
-      height: 100%;
-      box-shadow: 0 8px 28px rgba(0,0,0,.04);
-      transition: .25s ease;
-    }
-
-    .service-card:hover,
-    .related-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 16px 35px rgba(0,0,0,.07);
-    }
-
-    .service-card h3,
-    .related-card h3 {
-      color: #25372b;
-      font-size: 20px;
-      font-weight: 700;
-      margin-bottom: 12px;
-    }
-
-    .service-card p,
-    .related-card p {
-      color: #647168;
-      line-height: 1.7;
-      margin-bottom: 0;
-    }
-
-    .service-icon {
-      width: 52px;
-      height: 52px;
-      border-radius: 12px;
-      background: #eff9f0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 20px;
-    }
-
-    .service-icon i {
-      color: #2fa93a;
-      font-size: 26px;
-    }
-
-    .check-list {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-    }
-
-    .check-list li {
-      position: relative;
-      padding-left: 30px;
-      margin-bottom: 14px;
-      color: #647168;
-      line-height: 1.6;
-    }
-
-    .check-list li::before {
-      content: "✓";
-      position: absolute;
-      left: 0;
-      color: #2fa93a;
-      font-weight: 700;
-    }
-
-    .tech-card {
-      background: #fff;
-      border: 1px solid #e6ece7;
-      border-radius: 12px;
-      padding: 22px;
-      text-align: center;
-      font-weight: 700;
-      color: #25372b;
-      height: 100%;
-    }
-
-    .process-card {
-      background: #fff;
-      border: 1px solid #e6ece7;
-      border-radius: 14px;
-      padding: 28px;
-      height: 100%;
-      text-align: center;
-    }
-
-    .process-card span {
-      color: #33bc3b;
-      font-weight: 700;
-    }
-
-    .process-card h3 {
-      margin-top: 10px;
-      color: #25372b;
-      font-size: 20px;
-      font-weight: 700;
-    }
-
-    .process-card p {
-      color: #647168;
-      line-height: 1.7;
-      margin-bottom: 0;
-    }
-
-    .devops-focus-box {
-      background: #fff;
-      border: 1px solid #e6ece7;
-      border-radius: 18px;
-      padding: 38px;
-      box-shadow: 0 12px 36px rgba(0,0,0,.05);
-    }
-
-    .devops-focus-box h2 {
-      color: #25372b;
-      font-weight: 700;
-    }
-
-    .devops-focus-box p {
-      color: #647168;
-      line-height: 1.75;
-    }
-
-    .devops-highlight {
-      background: #f8faf9;
-      border: 1px solid #e6ece7;
-      border-radius: 14px;
-      padding: 26px;
-    }
-
-    .devops-highlight h4 {
-      color: #25372b;
-      font-size: 18px;
-      font-weight: 700;
-      margin-bottom: 18px;
-    }
-
-    .devops-highlight p {
-      color: #5e6d63;
-      margin-bottom: 11px;
-    }
-
-    .devops-highlight i {
-      color: #33bc3b;
-      margin-right: 8px;
-    }
-
-    .faq-section .service-card {
-      height: auto;
-      margin-bottom: 16px;
-    }
-
-    .faq-section .service-card:hover {
-      transform: none;
-    }
-
-    .service-cta {
-      background: #1f6f2b;
-      color: #fff;
-      padding: 80px 0;
-    }
-
-    .service-cta h2 {
-      color: #fff;
-      font-weight: 700;
-    }
-
-    .service-cta p {
-      color: rgba(255,255,255,.88);
-      font-size: 18px;
-    }
-
-    /* PREMIUM FOOTER */
-
-    .footer-premium {
-      background: #0d1726;
-      color: #cbd5e1;
-      padding: 46px 0 18px;
-    }
-
-    .footer-brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-      color: #fff;
-      text-decoration: none;
-      margin-bottom: 16px;
-    }
-
-    .footer-logo {
-      width: 42px;
-      height: 42px;
-      object-fit: contain;
-      background: #fff;
-      border-radius: 10px;
-      padding: 5px;
-    }
-
-    .footer-brand span {
-      font-family: "Raleway", sans-serif;
-      font-size: 23px;
-      font-weight: 700;
-    }
-
-    .footer-description {
-      max-width: 340px;
-      color: #94a3b8;
-      line-height: 1.7;
-      font-size: 14px;
-      margin-bottom: 18px;
-    }
-
-    .footer-social a {
-      width: 36px;
-      height: 36px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      border: 1px solid rgba(255,255,255,.10);
-      background: rgba(255,255,255,.04);
-      color: #e2e8f0;
-      border-radius: 9px;
-      text-decoration: none;
-    }
-
-    .footer-social a:hover {
-      background: #1f6f2b;
-      border-color: #1f6f2b;
-      color: #fff;
-    }
-
-    .footer-heading {
-      color: #fff;
-      font-size: 15px;
-      font-weight: 700;
-      margin: 4px 0 17px;
-    }
-
-    .footer-links-grid {
-      display: grid;
-      grid-template-columns: repeat(2,minmax(0,1fr));
-      gap: 10px 24px;
-    }
-
-    .footer-links-grid a,
-    .footer-contact-item a {
-      color: #aeb9c8;
-      text-decoration: none;
-      font-size: 14px;
-    }
-
-    .footer-links-grid a:hover,
-    .footer-contact-item a:hover {
-      color: #fff;
-    }
-
-    .footer-contact-item {
-      display: flex;
-      gap: 10px;
-      color: #aeb9c8;
-      font-size: 14px;
-      margin-bottom: 12px;
-    }
-
-    .footer-contact-item i {
-      color: #49c354;
-    }
-
-    .footer-whatsapp {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      margin-top: 5px;
-      padding: 8px 13px;
-      border-radius: 9px;
-      border: 1px solid rgba(73,195,84,.35);
-      background: rgba(73,195,84,.08);
-      color: #67d970;
-      text-decoration: none;
-      font-size: 13px;
-      font-weight: 600;
-    }
-
-    .footer-whatsapp:hover {
-      background: #25D366;
-      color: #fff;
-    }
-
-    .footer-bottom {
-      margin-top: 34px;
-      padding-top: 17px;
-      border-top: 1px solid rgba(255,255,255,.08);
-      display: flex;
-      justify-content: space-between;
-      gap: 16px;
-      color: #718096;
-      font-size: 12.5px;
-    }
-
-    @media(max-width:768px) {
-
-      .service-hero h1 {
-        font-size: 34px;
-      }
-
-      .service-hero p {
-        font-size: 17px;
-      }
-
-      .hero-icon {
-        width: 140px;
-        height: 140px;
-      }
-
-      .footer-links-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-
-      .footer-bottom {
-        flex-direction: column;
-      }
-
-    }
-
-  </style>
-
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-MSKW1ESHK7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-MSKW1ESHK7');
+  </script>
 </head>
 
-<body>
+<body class="nb-service-page">
 
-
-<header id="header" class="fixed-top d-flex align-items-center">
-
-  <div class="container d-flex align-items-center justify-content-between">
-
-    <div class="logo">
-
-      <a href="/">
-        <img src="/assets/img/nano-log.png"
-             alt="Nanobricks"
-             height="40">
-      </a>
-
-    </div>
-
-
-    <nav id="navbar" class="navbar">
-
-      <ul>
-
-        <li>
-          <a href="/">Home</a>
-        </li>
-
-
-        <li class="dropdown">
-
-          <a class="active" href="/#services">
-
-            <span>Services</span>
-            <i class="bi bi-chevron-down"></i>
-
-          </a>
-
-          <ul>
-
-            <li>
-              <a href="/services/managed-it/">
-                Managed IT & AMC
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/business-it-setup/">
-                Business IT Setup
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/cloud-services/">
-                Cloud Services
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/cloud-security/">
-                Cloud Security
-              </a>
-            </li>
-
-            <li>
-              <a class="active"
-                 href="/services/devops-automation/">
-                DevOps & Automation
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/cybersecurity/">
-                Cybersecurity
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/web-software/">
-                Web & Software
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/backup-continuity/">
-                Backup & Continuity
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/it-consulting/">
-                IT Consulting
-              </a>
-            </li>
-
-          </ul>
-
-        </li>
-
-
-        <li class="dropdown">
-
-          <a href="/tools/">
-
-            <span>Tools</span>
-            <i class="bi bi-chevron-down"></i>
-
-          </a>
-
-          <ul>
-
-            <li>
-              <a href="/tools/">All Tools</a>
-            </li>
-
-            <li>
-              <a href="/tools/endpoint-assessment/">
-                Endpoint Assessment
-              </a>
-            </li>
-
-            <li>
-              <a href="/tools/pdf/">
-                PDF Tools
-              </a>
-            </li>
-
-          </ul>
-
-        </li>
-
-
-        <li class="dropdown">
-
-          <a href="/case-studies/">
-
-            <span>Case Studies</span>
-            <i class="bi bi-chevron-down"></i>
-
-          </a>
-
-          <ul>
-
-            <li>
-              <a href="/case-studies/">
-                All Case Studies
-              </a>
-            </li>
-
-            <li>
-              <a href="/case-studies/small-business-it-standardization/">
-                Small Business IT Standardization
-              </a>
-            </li>
-
-            <li>
-              <a href="/case-studies/mid-size-business-it-standardization/">
-                Growing Business IT Modernization
-              </a>
-            </li>
-
-          </ul>
-
-        </li>
-
-
-        <li>
-          <a href="/#about">About</a>
-        </li>
-
-        <li>
-          <a href="/company-story/">Company Story</a>
-        </li>
-
-        <li>
-          <a href="/academy/">Academy</a>
-        </li>
-
-        <li>
-          <a href="/#contact">Contact</a>
-        </li>
-
-        <li>
-
-          <a class="getstarted"
-             href="/#it-assessment">
-
-            Request IT Assessment
-
-          </a>
-
-        </li>
-
-      </ul>
-
-      <i class="bi bi-list mobile-nav-toggle"></i>
-
+<!-- Shared header fallback -->
+<header id="header" class="fixed-top">
+  <div class="container d-flex flex-wrap align-items-center justify-content-between py-2">
+    <a href="/" class="d-flex align-items-center gap-2">
+      <img src="/assets/img/nano-log.png" alt="Nanobricks" width="46">
+      <strong>Nanobricks</strong>
+    </a>
+    <nav aria-label="Main navigation" class="d-flex flex-wrap gap-3">
+      <a href="/">Home</a>
+      <a href="/#services">Services</a>
+      <a href="/tools/">Tools</a>
+      <a href="/case-studies/">Case Studies</a>
+      <a href="/academy/">Academy</a>
+      <a href="/#contact">Contact</a>
     </nav>
-
   </div>
-
 </header>
 
+<main id="nb-main">
 
-<section class="service-hero">
-
+<!-- HERO -->
+<section class="nb-hero">
   <div class="container">
+    <nav class="nb-breadcrumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      <i class="bi bi-chevron-right"></i>
+      <a href="/#services">Services</a>
+      <i class="bi bi-chevron-right"></i>
+      <span aria-current="page">DevOps &amp; Automation</span>
+    </nav>
 
-    <div class="row align-items-center gy-4">
-
-      <div class="col-lg-8">
-
-        <div class="service-label">
-
-          <i class="bi bi-git"></i>
-          Nanobricks Technology Services
-
+    <div class="row gy-4 gx-lg-5 align-items-center">
+      <div class="col-lg-6 nb-hero-content">
+        <div class="nb-label">
+          <i class="bi bi-diagram-3"></i> Nanobricks DevOps &amp; Automation
         </div>
-
-        <h1>
-          DevOps & Automation
-        </h1>
-
-        <p>
-
-          Improve software delivery, automate infrastructure and build
-          repeatable deployment workflows using CI/CD, Terraform,
-          containers, Kubernetes and cloud automation.
-
+        <h1>Automate the routine.<span>Accelerate your business.</span></h1>
+        <p class="nb-hero-description">
+          Reduce repetitive work, simplify software delivery and build
+          consistent technology environments. Nanobricks helps businesses
+          introduce practical automation across applications, cloud
+          infrastructure and everyday operations.
         </p>
 
-        <div class="d-flex flex-wrap gap-3 mt-4">
-
-          <a href="/#it-assessment"
-             class="btn btn-success btn-lg">
-
-            Discuss DevOps Requirement
-
+        <div class="nb-hero-buttons">
+          <a href="/#enquiry" class="btn btn-success" onclick="gtag('event','devops_project_enquiry');">
+            Discuss Your Automation Project <i class="bi bi-arrow-right"></i>
           </a>
-
-          <a href="#devops-services"
-             class="btn btn-outline-dark btn-lg">
-
-            Explore DevOps Services
-
-          </a>
-
+          <a href="#devops-services" class="btn btn-outline-dark">Explore Our Services</a>
         </div>
 
-      </div>
-
-
-      <div class="col-lg-4 text-center">
-
-        <div class="hero-icon">
-          <i class="bi bi-git"></i>
+        <div class="nb-hero-notes">
+          <span><i class="bi bi-check-circle"></i> Repeatable Deployments</span>
+          <span><i class="bi bi-check-circle"></i> Practical Automation</span>
+          <span><i class="bi bi-check-circle"></i> Security-Aware Workflows</span>
         </div>
-
       </div>
 
+      <div class="col-lg-6 nb-hero-visual-column">
+        <div class="nb-hero-visual">
+          <div class="nb-visual-brand">
+            <img src="/assets/img/nano-log.png" alt="Nanobricks logo">
+            <div>
+              <strong>NANOBRICKS</strong>
+              <span>DevOps &amp; Automation</span>
+            </div>
+          </div>
+
+          <div class="nb-visual-grid">
+            <div class="nb-visual-tile nb-blue">
+              <i class="bi bi-arrow-repeat"></i>
+              <h3>CI/CD Pipelines</h3>
+              <p>Automated application build, testing and deployment.</p>
+            </div>
+            <div class="nb-visual-tile nb-green">
+              <i class="bi bi-code-square"></i>
+              <h3>Infrastructure as Code</h3>
+              <p>Repeatable and version-controlled infrastructure.</p>
+            </div>
+            <div class="nb-visual-tile nb-teal">
+              <i class="bi bi-box-seam"></i>
+              <h3>Container Workflows</h3>
+              <p>Consistent application packaging and deployment.</p>
+            </div>
+            <div class="nb-visual-tile nb-navy">
+              <i class="bi bi-terminal"></i>
+              <h3>Business Automation</h3>
+              <p>Reduce repetitive operational and technical tasks.</p>
+            </div>
+          </div>
+
+          <div class="nb-visual-caption">Understand. Automate. Validate. Deliver. Improve.</div>
+        </div>
+      </div>
     </div>
-
   </div>
-
 </section>
 
-
-<main>
-
-
-<section class="service-section">
-
+<!-- DEVOPS SERVICES -->
+<section id="devops-services" class="nb-section alt">
   <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        Practical DevOps for Modern Technology Teams
-      </h2>
-
-      <p>
-        Reduce manual effort and improve consistency across application delivery and infrastructure operations.
-      </p>
-
+    <div class="nb-section-heading">
+      <h2>Our DevOps &amp; Automation Services</h2>
+      <p>Practical solutions for improving software delivery, infrastructure management and business technology operations.</p>
     </div>
-
 
     <div class="row gy-4">
-
-      <div class="col-lg-4">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-speedometer2"></i>
-          </div>
-
-          <h3>
-            Faster Delivery
-          </h3>
-
-          <p>
-
-            Automate repetitive build and deployment activities
-            to improve application delivery workflows.
-
-          </p>
-
-        </div>
-
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-clipboard-data"></i></div>
+          <h3>DevOps Consulting &amp; Assessment</h3>
+          <p>Understand your existing delivery workflows and identify suitable automation opportunities.</p>
+          <ul class="nb-checklist">
+            <li>Application deployment assessment</li>
+            <li>Repository and workflow reviews</li>
+            <li>Infrastructure automation assessment</li>
+            <li>DevOps improvement roadmap</li>
+          </ul>
+        </article>
       </div>
 
-
-      <div class="col-lg-4">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-arrow-repeat"></i>
-          </div>
-
-          <h3>
-            Repeatable Processes
-          </h3>
-
-          <p>
-
-            Standardize infrastructure and deployment workflows
-            using reusable automation patterns.
-
-          </p>
-
-        </div>
-
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-arrow-repeat"></i></div>
+          <h3>CI/CD Pipeline Development</h3>
+          <p>Automate application delivery through consistent build, testing and deployment workflows.</p>
+          <ul class="nb-checklist">
+            <li>Continuous integration workflows</li>
+            <li>Automated builds and testing</li>
+            <li>Deployment pipeline configuration</li>
+            <li>Release approvals and rollback planning</li>
+          </ul>
+        </article>
       </div>
 
-
-      <div class="col-lg-4">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-cloud-check"></i>
-          </div>
-
-          <h3>
-            Cloud Automation
-          </h3>
-
-          <p>
-
-            Improve deployment workflows across
-            AWS, Microsoft Azure and Google Cloud.
-
-          </p>
-
-        </div>
-
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-teal"><i class="bi bi-code-square"></i></div>
+          <h3>Terraform &amp; Infrastructure as Code</h3>
+          <p>Provision infrastructure through repeatable, documented and version-controlled configurations.</p>
+          <ul class="nb-checklist">
+            <li>Terraform infrastructure development</li>
+            <li>Reusable infrastructure modules</li>
+            <li>Infrastructure state management</li>
+            <li>Plan and deployment workflows</li>
+          </ul>
+        </article>
       </div>
 
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-navy"><i class="bi bi-box-seam"></i></div>
+          <h3>Docker &amp; Containerization</h3>
+          <p>Package supported applications into consistent container-based deployment environments.</p>
+          <ul class="nb-checklist">
+            <li>Application containerization</li>
+            <li>Dockerfile configuration</li>
+            <li>Container image build workflows</li>
+            <li>Container registry configuration</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-diagram-3"></i></div>
+          <h3>Kubernetes Support</h3>
+          <p>Support suitable container orchestration and application deployment requirements.</p>
+          <ul class="nb-checklist">
+            <li>Kubernetes deployment assistance</li>
+            <li>Workload and service configuration</li>
+            <li>Configuration and secrets management</li>
+            <li>Deployment and operational reviews</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-cloud-arrow-up"></i></div>
+          <h3>Cloud Deployment Automation</h3>
+          <p>Introduce consistent infrastructure and application deployment workflows across supported cloud platforms.</p>
+          <ul class="nb-checklist">
+            <li>AWS deployment automation</li>
+            <li>Azure deployment automation</li>
+            <li>Google Cloud deployment automation</li>
+            <li>Repeatable environment provisioning</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-teal"><i class="bi bi-terminal"></i></div>
+          <h3>Python &amp; Scripting Automation</h3>
+          <p>Reduce repetitive technology operations using practical scripts and automation utilities.</p>
+          <ul class="nb-checklist">
+            <li>Python automation scripts</li>
+            <li>API-based automation</li>
+            <li>System and cloud administration tasks</li>
+            <li>Automated data collection and reporting</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-navy"><i class="bi bi-git"></i></div>
+          <h3>Git &amp; Repository Management</h3>
+          <p>Establish organized source code management and collaboration workflows.</p>
+          <ul class="nb-checklist">
+            <li>Git repository configuration</li>
+            <li>Branching and release strategies</li>
+            <li>Pull request and review workflows</li>
+            <li>Repository access configuration</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-shield-check"></i></div>
+          <h3>DevSecOps Integration</h3>
+          <p>Introduce appropriate security practices into development and infrastructure delivery workflows.</p>
+          <ul class="nb-checklist">
+            <li>Pipeline access and permissions</li>
+            <li>Secrets handling improvements</li>
+            <li>Security scanning integration</li>
+            <li>Infrastructure configuration reviews</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-sliders"></i></div>
+          <h3>Environment Standardization</h3>
+          <p>Improve consistency between development, testing, staging and production environments.</p>
+          <ul class="nb-checklist">
+            <li>Environment configuration management</li>
+            <li>Infrastructure standardization</li>
+            <li>Configuration documentation</li>
+            <li>Repeatable deployment processes</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-teal"><i class="bi bi-activity"></i></div>
+          <h3>Monitoring &amp; Observability</h3>
+          <p>Improve operational visibility into supported applications, infrastructure and delivery workflows.</p>
+          <ul class="nb-checklist">
+            <li>Application and infrastructure monitoring</li>
+            <li>Centralized logging configuration</li>
+            <li>Deployment status visibility</li>
+            <li>Operational alert configuration</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-gear"></i></div>
+          <h3>Business &amp; Operational Automation</h3>
+          <p>Automate suitable recurring business and administrative activities through scripts, integrations and workflows.</p>
+          <ul class="nb-checklist">
+            <li>Repetitive task automation</li>
+            <li>Business reporting workflows</li>
+            <li>File and data processing</li>
+            <li>System and application integrations</li>
+          </ul>
+        </article>
+      </div>
     </div>
-
   </div>
-
 </section>
 
-
-<section id="devops-services"
-         class="service-section alt">
-
+<!-- AUTOMATION WORKFLOW -->
+<section class="nb-section">
   <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        DevOps & Automation Services
-      </h2>
-
-      <p>
-        Practical automation based on your applications, cloud platforms and workflows.
-      </p>
-
+    <div class="nb-section-heading">
+      <h2>Replace Manual Work With Repeatable Workflows</h2>
+      <p>Build a more organized delivery process that reduces unnecessary manual steps and improves visibility.</p>
     </div>
 
+    <div class="row gy-4 align-items-center">
+      <div class="col-lg-6">
+        <div class="nb-panel gradient">
+          <h2>Make technology work more efficiently.</h2>
+          <p>Manual deployments, inconsistent environments and repetitive administration become harder to manage as applications and businesses grow.</p>
 
-    <div class="row gy-4">
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-git"></i>
-          </div>
-
-          <h3>
-            Git & Repository Workflows
-          </h3>
-
-          <p>
-            Repository organization, branching guidance and practical source-control workflows.
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
+          <div class="nb-panel-item">
             <i class="bi bi-arrow-repeat"></i>
+            <div><strong>Reduce Manual Deployments</strong><p>Introduce automated workflows for builds, testing and application releases.</p></div>
           </div>
-
-          <h3>
-            CI/CD Pipelines
-          </h3>
-
-          <p>
-            Automated build, testing and deployment workflows for consistent application delivery.
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
+          <div class="nb-panel-item">
             <i class="bi bi-code-square"></i>
+            <div><strong>Standardize Infrastructure</strong><p>Use version-controlled infrastructure definitions and repeatable configurations.</p></div>
           </div>
-
-          <h3>
-            Infrastructure as Code
-          </h3>
-
-          <p>
-            Repeatable infrastructure provisioning using Terraform and Infrastructure as Code practices.
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-box"></i>
-          </div>
-
-          <h3>
-            Docker & Containers
-          </h3>
-
-          <p>
-            Containerization support for modern application packaging and deployment workflows.
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-diagram-3"></i>
-          </div>
-
-          <h3>
-            Kubernetes Support
-          </h3>
-
-          <p>
-            Kubernetes deployment and configuration assistance based on the agreed technical scope.
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-cloud-arrow-up"></i>
-          </div>
-
-          <h3>
-            Cloud Deployment Automation
-          </h3>
-
-          <p>
-            Automate infrastructure and application deployment workflows across major cloud platforms.
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-terminal"></i>
-          </div>
-
-          <h3>
-            Automation Scripts
-          </h3>
-
-          <p>
-            Automate repetitive operational and deployment tasks using practical scripting and tooling.
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-sliders"></i>
-          </div>
-
-          <h3>
-            Environment Standardization
-          </h3>
-
-          <p>
-            Improve consistency across development, testing and production environments.
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
+          <div class="nb-panel-item">
             <i class="bi bi-shield-check"></i>
+            <div><strong>Integrate Security Practices</strong><p>Include appropriate access controls, reviews and security checks.</p></div>
           </div>
-
-          <h3>
-            DevSecOps Practices
-          </h3>
-
-          <p>
-            Improve access controls, secrets handling and security considerations within delivery workflows.
-          </p>
-
+          <div class="nb-panel-item">
+            <i class="bi bi-gear"></i>
+            <div><strong>Automate Recurring Tasks</strong><p>Reduce repetitive operational activities through suitable scripts and integrations.</p></div>
+          </div>
         </div>
-
       </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<section class="service-section">
-
-  <div class="container">
-
-    <div class="devops-focus-box">
-
-      <div class="row gy-4 align-items-center">
-
-        <div class="col-lg-7">
-
-          <div class="service-label">
-
-            <i class="bi bi-arrow-repeat"></i>
-            Automation First
-
-          </div>
-
-          <h2>
-            Replace Manual Work With Repeatable Workflows
-          </h2>
-
-          <p>
-
-            Manual deployments and infrastructure changes become harder
-            to control as applications and cloud environments grow.
-
-          </p>
-
-          <p>
-
-            Nanobricks can help introduce practical automation through
-            CI/CD pipelines, Infrastructure as Code, containerization
-            and repeatable cloud deployment workflows.
-
-          </p>
-
-          <div class="d-flex flex-wrap gap-3 mt-4">
-
-            <a href="/#it-assessment"
-               class="btn btn-success">
-
-              Discuss DevOps Automation
-
-            </a>
-
-            <a href="/services/cloud-security/"
-               class="btn btn-outline-success">
-
-              Explore Cloud Security
-
-            </a>
-
-          </div>
-
-        </div>
-
-
-        <div class="col-lg-5">
-
-          <div class="devops-highlight">
-
-            <h4>
-              Automation Areas
-            </h4>
-
-            <p>
-              <i class="bi bi-check-circle-fill"></i>
-              Build & deployment
-            </p>
-
-            <p>
-              <i class="bi bi-check-circle-fill"></i>
-              CI/CD pipelines
-            </p>
-
-            <p>
-              <i class="bi bi-check-circle-fill"></i>
-              Terraform deployments
-            </p>
-
-            <p>
-              <i class="bi bi-check-circle-fill"></i>
-              Infrastructure provisioning
-            </p>
-
-            <p>
-              <i class="bi bi-check-circle-fill"></i>
-              Container workflows
-            </p>
-
-            <p>
-              <i class="bi bi-check-circle-fill"></i>
-              Cloud deployments
-            </p>
-
-            <p>
-              <i class="bi bi-check-circle-fill"></i>
-              Operational scripting
-            </p>
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<section class="service-section alt">
-
-  <div class="container">
-
-    <div class="row gy-5">
 
       <div class="col-lg-6">
+        <div class="nb-showcase">
+          <div class="nb-showcase-header">
+            <div class="nb-showcase-brand">
+              <img src="/assets/img/nano-log.png" alt=""> Nanobricks
+            </div>
+            <span>DevOps Workflow Model</span>
+          </div>
 
-        <div class="service-card">
+          <div class="nb-showcase-body">
+            <div class="nb-showcase-title">Automated Software Delivery</div>
+            <div class="nb-two-grid">
+              <div class="nb-module">
+                <i class="bi bi-git"></i>
+                <strong>Source Code</strong>
+                <span>Repositories, branches and code reviews</span>
+              </div>
+              <div class="nb-module">
+                <i class="bi bi-box-seam"></i>
+                <strong>Build</strong>
+                <span>Application packages and container images</span>
+              </div>
+              <div class="nb-module">
+                <i class="bi bi-clipboard-check"></i>
+                <strong>Test</strong>
+                <span>Automated checks and validation</span>
+              </div>
+              <div class="nb-module">
+                <i class="bi bi-shield-check"></i>
+                <strong>Security</strong>
+                <span>Scanning, permissions and approval controls</span>
+              </div>
+              <div class="nb-module">
+                <i class="bi bi-cloud-arrow-up"></i>
+                <strong>Deploy</strong>
+                <span>Controlled application and infrastructure releases</span>
+              </div>
+              <div class="nb-module">
+                <i class="bi bi-activity"></i>
+                <strong>Monitor</strong>
+                <span>Operational visibility and delivery feedback</span>
+              </div>
+            </div>
 
-          <h3>
-            What We Can Help Automate
-          </h3>
+            <div class="nb-workflow">
+              <span>Commit</span><i class="bi bi-arrow-right"></i>
+              <span>Build</span><i class="bi bi-arrow-right"></i>
+              <span>Validate</span><i class="bi bi-arrow-right"></i>
+              <span>Release</span>
+            </div>
+          </div>
 
-          <ul class="check-list mt-4">
-
-            <li>Application build and deployment workflows</li>
-            <li>Infrastructure provisioning</li>
-            <li>Terraform deployments</li>
-            <li>Development and test environments</li>
-            <li>CI/CD pipeline execution</li>
-            <li>Container build and deployment</li>
-            <li>Repeatable cloud deployments</li>
-            <li>Routine operational tasks</li>
-
-          </ul>
-
+          <div class="nb-showcase-caption">Illustrative DevOps workflow. Actual delivery stages and controls depend on your application and infrastructure requirements.</div>
         </div>
-
       </div>
-
-
-      <div class="col-lg-6">
-
-        <div class="service-card">
-
-          <h3>
-            Ideal For
-          </h3>
-
-          <ul class="check-list mt-4">
-
-            <li>Startups building their first deployment workflow</li>
-            <li>Teams currently deploying applications manually</li>
-            <li>Organizations adopting Terraform</li>
-            <li>Cloud teams requiring repeatable environments</li>
-            <li>Development teams adopting CI/CD</li>
-            <li>Businesses modernizing application delivery</li>
-            <li>Teams moving workloads to cloud environments</li>
-
-          </ul>
-
-        </div>
-
-      </div>
-
     </div>
 
+    <div class="text-center mt-4">
+      <a href="/#enquiry" class="btn btn-success" onclick="gtag('event','devops_workflow_enquiry');">
+        Discuss Your Existing Workflow <i class="bi bi-arrow-right"></i>
+      </a>
+    </div>
   </div>
-
 </section>
 
-
-<section class="service-section">
-
+<!-- AUTOMATION USE CASES -->
+<section class="nb-section alt">
   <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        Technologies & Platforms
-      </h2>
-
-      <p>
-        DevOps solutions can be designed around your existing technology environment.
-      </p>
-
+    <div class="nb-section-heading">
+      <h2>Practical Solutions We Can Help Automate</h2>
+      <p>Automation is not limited to large software companies. Businesses can benefit from simplifying everyday technical and operational activities.</p>
     </div>
 
+    <div class="row gy-4">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-globe2"></i></div>
+        <h3>Website &amp; Application Deployment</h3>
+        <p>Automate suitable website and application releases from approved source code changes.</p>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-cloud"></i></div>
+        <h3>Cloud Infrastructure Provisioning</h3>
+        <p>Create repeatable cloud resources using approved infrastructure definitions and deployment workflows.</p>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-teal"><i class="bi bi-bar-chart-line"></i></div>
+        <h3>Automated Reports &amp; Assessments</h3>
+        <p>Collect authorized system information and generate structured technical or operational reports.</p>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-navy"><i class="bi bi-file-earmark-code"></i></div>
+        <h3>File &amp; Data Processing</h3>
+        <p>Automate suitable file processing, data formatting, extraction and recurring information-handling tasks.</p>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-arrow-left-right"></i></div>
+        <h3>Application Integrations</h3>
+        <p>Connect compatible business applications through APIs, scripts and automated data exchange.</p>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-clipboard-check"></i></div>
+        <h3>Business Workflow Automation</h3>
+        <p>Simplify recurring requests, approvals, notifications and internal operational processes.</p>
+      </article></div>
+    </div>
+
+    <p class="nb-center-note">These are example automation opportunities, not ready-made products. Each solution is evaluated for feasibility, access requirements and business value.</p>
+  </div>
+</section>
+
+<!-- TECHNOLOGY STACK -->
+<section class="nb-section">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Technologies &amp; Platforms</h2>
+      <p>Choose appropriate tools based on your existing applications, infrastructure and automation requirements.</p>
+    </div>
 
     <div class="row gy-3 justify-content-center">
-
-      <div class="col-lg-2 col-md-4 col-6">
-        <div class="tech-card">AWS</div>
+      <div class="col-lg-3 col-md-4 col-6">
+        <div class="nb-feature-item"><i class="bi bi-cloud-fill"></i>Amazon Web Services</div>
       </div>
-
-      <div class="col-lg-2 col-md-4 col-6">
-        <div class="tech-card">Microsoft Azure</div>
+      <div class="col-lg-3 col-md-4 col-6">
+        <div class="nb-feature-item"><i class="bi bi-microsoft"></i>Microsoft Azure</div>
       </div>
-
-      <div class="col-lg-2 col-md-4 col-6">
-        <div class="tech-card">Google Cloud</div>
+      <div class="col-lg-3 col-md-4 col-6">
+        <div class="nb-feature-item"><i class="bi bi-google"></i>Google Cloud</div>
       </div>
-
-      <div class="col-lg-2 col-md-4 col-6">
-        <div class="tech-card">Terraform</div>
+      <div class="col-lg-3 col-md-4 col-6">
+        <div class="nb-feature-item"><i class="bi bi-code-square"></i>Terraform</div>
       </div>
-
-      <div class="col-lg-2 col-md-4 col-6">
-        <div class="tech-card">Git</div>
+      <div class="col-lg-3 col-md-4 col-6">
+        <div class="nb-feature-item"><i class="bi bi-git"></i>Git</div>
       </div>
-
-      <div class="col-lg-2 col-md-4 col-6">
-        <div class="tech-card">GitHub</div>
+      <div class="col-lg-3 col-md-4 col-6">
+        <div class="nb-feature-item"><i class="bi bi-github"></i>GitHub</div>
       </div>
-
-      <div class="col-lg-2 col-md-4 col-6">
-        <div class="tech-card">Docker</div>
+      <div class="col-lg-3 col-md-4 col-6">
+        <div class="nb-feature-item"><i class="bi bi-arrow-repeat"></i>GitHub Actions</div>
       </div>
-
-      <div class="col-lg-2 col-md-4 col-6">
-        <div class="tech-card">Kubernetes</div>
+      <div class="col-lg-3 col-md-4 col-6">
+        <div class="nb-feature-item"><i class="bi bi-box-seam"></i>Docker</div>
       </div>
-
-      <div class="col-lg-2 col-md-4 col-6">
-        <div class="tech-card">CI/CD</div>
+      <div class="col-lg-3 col-md-4 col-6">
+        <div class="nb-feature-item"><i class="bi bi-diagram-3"></i>Kubernetes</div>
       </div>
-
-      <div class="col-lg-2 col-md-4 col-6">
-        <div class="tech-card">Linux</div>
+      <div class="col-lg-3 col-md-4 col-6">
+        <div class="nb-feature-item"><i class="bi bi-filetype-py"></i>Python</div>
       </div>
-
+      <div class="col-lg-3 col-md-4 col-6">
+        <div class="nb-feature-item"><i class="bi bi-terminal"></i>Linux &amp; Shell</div>
+      </div>
+      <div class="col-lg-3 col-md-4 col-6">
+        <div class="nb-feature-item"><i class="bi bi-braces"></i>REST APIs</div>
+      </div>
     </div>
 
+    <p class="nb-center-note">Technology names identify supported implementation areas. Tool selection, licensing and implementation feasibility are determined during project scoping.</p>
   </div>
-
 </section>
 
-
-<section class="service-section alt">
-
+<!-- BUSINESS BENEFITS -->
+<section class="nb-section alt">
   <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        Our DevOps Approach
-      </h2>
-
-      <p>
-        Practical automation and repeatable delivery without unnecessary complexity.
-      </p>
-
+    <div class="nb-section-heading">
+      <h2>Why Invest in DevOps &amp; Automation?</h2>
+      <p>Improve how your applications, infrastructure and technology operations are delivered and maintained.</p>
     </div>
-
 
     <div class="row gy-4">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-lightning-charge"></i></div>
+        <h3>Efficient Software Delivery</h3>
+        <p>Reduce repetitive deployment activities and establish consistent release processes.</p>
+      </article></div>
 
-      <div class="col-lg-3 col-md-6">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-arrow-repeat"></i></div>
+        <h3>Repeatable Infrastructure</h3>
+        <p>Build documented infrastructure configurations that can be reviewed and reused.</p>
+      </article></div>
 
-        <div class="process-card">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-teal"><i class="bi bi-person-check"></i></div>
+        <h3>Reduced Manual Effort</h3>
+        <p>Free employees from suitable repetitive technology and operational tasks.</p>
+      </article></div>
 
-          <span>01</span>
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-navy"><i class="bi bi-shield-check"></i></div>
+        <h3>Security-Aware Delivery</h3>
+        <p>Include appropriate security controls and validation within delivery workflows.</p>
+      </article></div>
 
-          <h3>Assess</h3>
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-activity"></i></div>
+        <h3>Better Operational Visibility</h3>
+        <p>Understand deployment status, workflow results and supported infrastructure conditions.</p>
+      </article></div>
 
-          <p>
-            Understand applications, infrastructure, repositories and deployment workflows.
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-3 col-md-6">
-
-        <div class="process-card">
-
-          <span>02</span>
-
-          <h3>Design</h3>
-
-          <p>
-            Identify practical automation opportunities and define the appropriate workflow.
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-3 col-md-6">
-
-        <div class="process-card">
-
-          <span>03</span>
-
-          <h3>Implement</h3>
-
-          <p>
-            Configure pipelines, Infrastructure as Code, containers and automation based on scope.
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-3 col-md-6">
-
-        <div class="process-card">
-
-          <span>04</span>
-
-          <h3>Improve</h3>
-
-          <p>
-            Review workflows and identify further automation and reliability improvements.
-          </p>
-
-        </div>
-
-      </div>
-
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-graph-up-arrow"></i></div>
+        <h3>Prepared for Growth</h3>
+        <p>Establish maintainable workflows that can evolve alongside your technology requirements.</p>
+      </article></div>
     </div>
-
   </div>
-
 </section>
 
-
-<section class="service-section">
-
+<!-- DEVSECOPS -->
+<section id="devsecops" class="nb-section">
   <div class="container">
+    <div class="nb-panel soft">
+      <div class="row gy-4 gx-lg-5 align-items-center">
+        <div class="col-lg-6">
+          <div class="nb-label"><i class="bi bi-shield-check"></i> Security-Aware Automation</div>
+          <h2>Build security into your delivery process.</h2>
+          <p>Security should be considered throughout application development and infrastructure deployment, rather than only after implementation.</p>
+          <p>Nanobricks helps introduce practical security controls into supported DevOps workflows according to the application's requirements and risk profile.</p>
+          <div class="d-flex flex-wrap gap-3 mt-4">
+            <a href="/#enquiry" class="btn btn-success" onclick="gtag('event','devsecops_enquiry');">Discuss DevSecOps <i class="bi bi-arrow-right"></i></a>
+            <a href="/services/cloud-security/" class="btn btn-outline-success">Explore Cloud Security</a>
+          </div>
+        </div>
 
-    <div class="section-title">
-
-      <h2>
-        Ways to Engage Nanobricks
-      </h2>
-
-      <p>
-        Start with an assessment or engage us for an implementation project.
-      </p>
-
+        <div class="col-lg-6">
+          <div class="nb-two-grid nb-feature-grid">
+            <div class="nb-feature-item"><i class="bi bi-person-lock"></i>Pipeline Access Controls</div>
+            <div class="nb-feature-item"><i class="bi bi-key"></i>Secrets Management</div>
+            <div class="nb-feature-item"><i class="bi bi-search"></i>Dependency Scanning</div>
+            <div class="nb-feature-item"><i class="bi bi-box-seam"></i>Container Image Scanning</div>
+            <div class="nb-feature-item"><i class="bi bi-code-square"></i>IaC Security Reviews</div>
+            <div class="nb-feature-item"><i class="bi bi-shield-check"></i>Security Validation</div>
+            <div class="nb-feature-item"><i class="bi bi-clipboard-check"></i>Release Approvals</div>
+            <div class="nb-feature-item"><i class="bi bi-file-earmark-text"></i>Audit Evidence</div>
+          </div>
+          <p class="nb-scope-note">Security tools, scan coverage and enforcement policies are defined according to the agreed project scope. Automated checks do not guarantee that applications or infrastructure are free of vulnerabilities.</p>
+        </div>
+      </div>
     </div>
+  </div>
+</section>
 
+<!-- ENGAGEMENT MODELS -->
+<section id="engagement-models" class="nb-section alt">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Flexible Ways to Work With Nanobricks</h2>
+      <p>Start with an assessment, implement a defined automation project or establish ongoing DevOps support.</p>
+    </div>
 
     <div class="row gy-4">
-
-      <div class="col-lg-4">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-clipboard-data"></i>
-          </div>
-
-          <h3>
-            DevOps Assessment
-          </h3>
-
-          <p>
-            Review repositories, deployment workflows and infrastructure to identify automation opportunities.
-          </p>
-
-        </div>
-
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card nb-plan">
+          <div class="nb-plan-type">Assessment &amp; Consulting</div>
+          <div class="nb-card-icon nb-blue"><i class="bi bi-clipboard-data"></i></div>
+          <h3>DevOps Assessment</h3>
+          <p>Understand your current delivery environment and identify practical improvement opportunities.</p>
+          <ul class="nb-checklist">
+            <li>Application and repository review</li>
+            <li>Existing deployment workflow assessment</li>
+            <li>Infrastructure automation review</li>
+            <li>Security and operational considerations</li>
+            <li>Findings and improvement recommendations</li>
+          </ul>
+          <a href="/it-assessment/" class="btn btn-outline-success mt-auto" onclick="gtag('event','devops_assessment_enquiry');">Request an Assessment</a>
+        </article>
       </div>
 
-
-      <div class="col-lg-4">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-arrow-repeat"></i>
-          </div>
-
-          <h3>
-            CI/CD Implementation
-          </h3>
-
-          <p>
-            Build or improve automated pipelines for application build, test and deployment workflows.
-          </p>
-
-        </div>
-
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card nb-plan green">
+          <div class="nb-plan-type">Project-Based Implementation</div>
+          <div class="nb-card-icon nb-green"><i class="bi bi-code-slash"></i></div>
+          <h3>Automation Implementation</h3>
+          <p>Design and implement a defined automation solution based on your business or technical requirements.</p>
+          <ul class="nb-checklist">
+            <li>CI/CD pipeline development</li>
+            <li>Terraform infrastructure automation</li>
+            <li>Container deployment workflows</li>
+            <li>Custom scripts and integrations</li>
+            <li>Testing, documentation and handover</li>
+          </ul>
+          <a href="/#enquiry" class="btn btn-success mt-auto" onclick="gtag('event','automation_implementation_enquiry');">Discuss Your Project</a>
+        </article>
       </div>
 
-
-      <div class="col-lg-4">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-code-square"></i>
-          </div>
-
-          <h3>
-            Infrastructure Automation
-          </h3>
-
-          <p>
-            Terraform and Infrastructure as Code support for repeatable cloud infrastructure deployment.
-          </p>
-
-        </div>
-
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card nb-plan teal">
+          <div class="nb-plan-type">Ongoing Service Arrangement</div>
+          <div class="nb-card-icon nb-teal"><i class="bi bi-headset"></i></div>
+          <h3>Managed DevOps Support</h3>
+          <p>Maintain supported delivery workflows and automation environments through agreed ongoing assistance.</p>
+          <ul class="nb-checklist">
+            <li>Pipeline maintenance and troubleshooting</li>
+            <li>Infrastructure configuration reviews</li>
+            <li>Automation script maintenance</li>
+            <li>Deployment and release assistance</li>
+            <li>Periodic improvement recommendations</li>
+          </ul>
+          <a href="/#enquiry" class="btn btn-outline-success mt-auto" onclick="gtag('event','managed_devops_enquiry');">Discuss Ongoing Support</a>
+        </article>
       </div>
-
     </div>
 
+    <p class="nb-center-note">Engagement models are indicative. Supported repositories, applications, environments, deliverables, service hours and pricing are agreed individually.</p>
   </div>
-
 </section>
 
-
-<section class="service-section alt">
-
+<!-- DELIVERY PROCESS -->
+<section id="devops-process" class="nb-section">
   <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        Related Nanobricks Services
-      </h2>
-
-      <p>
-        Connect DevOps automation with cloud infrastructure and security.
-      </p>
-
+    <div class="nb-section-heading">
+      <h2>How We Deliver Automation Solutions</h2>
+      <p>A structured approach that starts with understanding your existing process before introducing automation.</p>
     </div>
 
+    <div class="row gy-4 nb-process-row">
+      <div class="col-lg-2 col-md-4 col-6"><div class="nb-process-card">
+        <span class="nb-step-number">STEP 01</span><i class="bi bi-clipboard-data"></i>
+        <h3>Assess</h3><p>Understand applications, infrastructure and manual workflows.</p>
+      </div></div>
+
+      <div class="col-lg-2 col-md-4 col-6"><div class="nb-process-card">
+        <span class="nb-step-number">STEP 02</span><i class="bi bi-diagram-3"></i>
+        <h3>Design</h3><p>Identify suitable tools, controls and automation requirements.</p>
+      </div></div>
+
+      <div class="col-lg-2 col-md-4 col-6"><div class="nb-process-card">
+        <span class="nb-step-number">STEP 03</span><i class="bi bi-code-slash"></i>
+        <h3>Build</h3><p>Develop the agreed pipelines, scripts and infrastructure definitions.</p>
+      </div></div>
+
+      <div class="col-lg-2 col-md-4 col-6"><div class="nb-process-card">
+        <span class="nb-step-number">STEP 04</span><i class="bi bi-clipboard-check"></i>
+        <h3>Validate</h3><p>Test automation behavior, configurations and expected results.</p>
+      </div></div>
+
+      <div class="col-lg-2 col-md-4 col-6"><div class="nb-process-card">
+        <span class="nb-step-number">STEP 05</span><i class="bi bi-cloud-arrow-up"></i>
+        <h3>Deploy</h3><p>Implement approved workflows and complete documentation.</p>
+      </div></div>
+
+      <div class="col-lg-2 col-md-4 col-6"><div class="nb-process-card">
+        <span class="nb-step-number">STEP 06</span><i class="bi bi-graph-up-arrow"></i>
+        <h3>Improve</h3><p>Review results and identify ongoing optimization opportunities.</p>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ONGOING SUPPORT -->
+<section id="devops-support" class="nb-section alt">
+  <div class="container">
+    <div class="nb-panel gradient">
+      <div class="row gy-4 gx-lg-5 align-items-center">
+        <div class="col-lg-6">
+          <div class="nb-label"><i class="bi bi-calendar-check"></i> Monthly &amp; Annual Support</div>
+          <h2>Keep your automation working as technology evolves.</h2>
+          <p>Applications, dependencies, cloud platforms and deployment requirements change over time. Automation workflows also need periodic maintenance and improvements.</p>
+          <p>Nanobricks can provide ongoing DevOps support through separately agreed monthly or annual arrangements.</p>
+          <a href="/#enquiry" class="btn btn-success" onclick="gtag('event','devops_maintenance_enquiry');">Discuss DevOps Support <i class="bi bi-arrow-right"></i></a>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="nb-two-grid nb-feature-grid">
+            <div class="nb-feature-item"><i class="bi bi-arrow-repeat"></i>Pipeline Maintenance</div>
+            <div class="nb-feature-item"><i class="bi bi-bug"></i>Workflow Troubleshooting</div>
+            <div class="nb-feature-item"><i class="bi bi-code-square"></i>Terraform Updates</div>
+            <div class="nb-feature-item"><i class="bi bi-box-seam"></i>Container Reviews</div>
+            <div class="nb-feature-item"><i class="bi bi-shield-check"></i>Security Reviews</div>
+            <div class="nb-feature-item"><i class="bi bi-terminal"></i>Script Maintenance</div>
+            <div class="nb-feature-item"><i class="bi bi-activity"></i>Deployment Reviews</div>
+            <div class="nb-feature-item"><i class="bi bi-file-earmark-text"></i>Agreed Reporting</div>
+          </div>
+          <p class="nb-scope-note">Service availability, maintenance frequency, included activities and response expectations are defined in the support agreement. Major new implementations may require separate quotations.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IDEAL CUSTOMERS -->
+<section class="nb-section">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Who Can Benefit From Our Automation Services?</h2>
+      <p>From software development teams to traditional businesses looking to reduce repetitive work.</p>
+    </div>
 
     <div class="row gy-4">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-rocket-takeoff"></i></div>
+        <h3>Startups</h3>
+        <p>Establish practical development, deployment and infrastructure workflows from the beginning.</p>
+      </article></div>
 
-      <div class="col-lg-4">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-code-slash"></i></div>
+        <h3>Software Development Teams</h3>
+        <p>Improve source code management, automated testing and application release processes.</p>
+      </article></div>
 
-        <div class="related-card">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-teal"><i class="bi bi-cloud"></i></div>
+        <h3>Cloud &amp; Infrastructure Teams</h3>
+        <p>Introduce repeatable provisioning, infrastructure configuration and operational automation.</p>
+      </article></div>
 
-          <div class="service-icon">
-            <i class="bi bi-cloud"></i>
-          </div>
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-navy"><i class="bi bi-building"></i></div>
+        <h3>Small &amp; Medium Businesses</h3>
+        <p>Identify suitable opportunities to automate recurring administrative and technology activities.</p>
+      </article></div>
 
-          <h3>
-            Cloud Services
-          </h3>
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-window-stack"></i></div>
+        <h3>Digital Product Businesses</h3>
+        <p>Establish organized release workflows and infrastructure configurations for digital products.</p>
+      </article></div>
 
-          <p>
-            Architecture, migration, operations and cloud infrastructure support.
-          </p>
-
-          <a href="/services/cloud-services/"
-             class="btn btn-outline-success mt-4">
-
-            Explore Cloud Services
-
-          </a>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4">
-
-        <div class="related-card">
-
-          <div class="service-icon">
-            <i class="bi bi-cloud-lock"></i>
-          </div>
-
-          <h3>
-            Cloud Security
-          </h3>
-
-          <p>
-            Integrate cloud security, IAM, posture and DevSecOps considerations.
-          </p>
-
-          <a href="/services/cloud-security/"
-             class="btn btn-outline-success mt-4">
-
-            Explore Cloud Security
-
-          </a>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4">
-
-        <div class="related-card">
-
-          <div class="service-icon">
-            <i class="bi bi-shield-lock"></i>
-          </div>
-
-          <h3>
-            Cybersecurity
-          </h3>
-
-          <p>
-            Broader security assessments, vulnerabilities and security improvement support.
-          </p>
-
-          <a href="/services/cybersecurity/"
-             class="btn btn-outline-success mt-4">
-
-            Explore Cybersecurity
-
-          </a>
-
-        </div>
-
-      </div>
-
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-gear"></i></div>
+        <h3>IT &amp; Operations Teams</h3>
+        <p>Simplify recurring technical tasks, data collection, reporting and system administration activities.</p>
+      </article></div>
     </div>
-
   </div>
-
 </section>
 
-
-<section class="service-section faq-section">
-
+<!-- RELATED SERVICES -->
+<section class="nb-section alt">
   <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        Frequently Asked Questions
-      </h2>
-
-      <p>
-        Common questions about Nanobricks DevOps & Automation Services.
-      </p>
-
+    <div class="nb-section-heading">
+      <h2>Connect Automation With Your Technology Strategy</h2>
+      <p>Extend DevOps and automation with complementary Nanobricks services.</p>
     </div>
 
+    <div class="row gy-4">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-code-slash"></i></div>
+        <h3>Software Development</h3>
+        <p>Build custom applications, business portals, websites and digital workflow solutions.</p>
+        <a href="/services/web-software/" class="nb-card-link">Explore Software Development <i class="bi bi-arrow-right"></i></a>
+      </article></div>
 
-    <div class="row justify-content-center">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-teal"><i class="bi bi-cloud"></i></div>
+        <h3>Cloud Services</h3>
+        <p>Plan, deploy, migrate and operate suitable cloud infrastructure and applications.</p>
+        <a href="/services/cloud-services/" class="nb-card-link">Explore Cloud Services <i class="bi bi-arrow-right"></i></a>
+      </article></div>
 
-      <div class="col-lg-9">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-cloud-lock"></i></div>
+        <h3>Cloud Security</h3>
+        <p>Review identity, access, cloud posture, resource exposure and workload security.</p>
+        <a href="/services/cloud-security/" class="nb-card-link">Explore Cloud Security <i class="bi bi-arrow-right"></i></a>
+      </article></div>
 
-        <div class="service-card">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-shield-check"></i></div>
+        <h3>Cybersecurity Services</h3>
+        <p>Identify security improvement opportunities through specialized reviews and assessments.</p>
+        <a href="/services/cybersecurity/" class="nb-card-link">Explore Cybersecurity <i class="bi bi-arrow-right"></i></a>
+      </article></div>
 
-          <h3>
-            What DevOps services does Nanobricks provide?
-          </h3>
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-teal"><i class="bi bi-headset"></i></div>
+        <h3>Managed IT Services</h3>
+        <p>Extend automation into ongoing business technology support and administration.</p>
+        <a href="/services/managed-it/" class="nb-card-link">Explore Managed IT <i class="bi bi-arrow-right"></i></a>
+      </article></div>
 
-          <p>
-            Nanobricks supports CI/CD pipelines, Terraform, Infrastructure as Code, containerization, cloud automation and related DevOps workflows.
-          </p>
-
-        </div>
-
-
-        <div class="service-card">
-
-          <h3>
-            Can you build a CI/CD pipeline?
-          </h3>
-
-          <p>
-            Yes. CI/CD workflows can be designed and implemented based on your applications, repositories and deployment requirements.
-          </p>
-
-        </div>
-
-
-        <div class="service-card">
-
-          <h3>
-            Do you support Terraform?
-          </h3>
-
-          <p>
-            Yes. Terraform can be used to create repeatable Infrastructure as Code workflows for supported environments.
-          </p>
-
-        </div>
-
-
-        <div class="service-card">
-
-          <h3>
-            Do you work with Docker and Kubernetes?
-          </h3>
-
-          <p>
-            Yes. Containerization and Kubernetes implementation support can be provided based on the agreed technical scope.
-          </p>
-
-        </div>
-
-
-        <div class="service-card">
-
-          <h3>
-            Which cloud platforms can you work with?
-          </h3>
-
-          <p>
-            DevOps and infrastructure automation can support AWS, Microsoft Azure and Google Cloud.
-          </p>
-
-        </div>
-
-
-        <div class="service-card">
-
-          <h3>
-            How is DevOps project pricing calculated?
-          </h3>
-
-          <p>
-            Pricing depends on application count, infrastructure complexity, pipelines, cloud environments and the level of automation required.
-          </p>
-
-        </div>
-
-      </div>
-
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-lightbulb"></i></div>
+        <h3>IT Consulting</h3>
+        <p>Evaluate technology improvements, automation opportunities and future requirements.</p>
+        <a href="/services/it-consulting/" class="nb-card-link">Explore IT Consulting <i class="bi bi-arrow-right"></i></a>
+      </article></div>
     </div>
-
   </div>
-
 </section>
 
+<!-- FAQ -->
+<section id="faq" class="nb-section">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Frequently Asked Questions</h2>
+      <p>Common questions about DevOps, infrastructure automation and operational workflows.</p>
+    </div>
 
-<section class="service-cta">
+    <div class="nb-faq">
+      <details>
+        <summary>What DevOps services does Nanobricks provide?</summary>
+        <div class="nb-faq-answer"><p>We provide agreed services across CI/CD pipelines, Terraform, Infrastructure as Code, containerization, cloud deployment automation, DevSecOps and operational scripting.</p></div>
+      </details>
 
+      <details>
+        <summary>Can you build a CI/CD pipeline for our existing application?</summary>
+        <div class="nb-faq-answer"><p>Yes. We can assess your application, repository, testing approach and deployment environment to design an appropriate CI/CD workflow.</p></div>
+      </details>
+
+      <details>
+        <summary>Do you support Terraform and Infrastructure as Code?</summary>
+        <div class="nb-faq-answer"><p>Yes. Terraform can be used to create repeatable infrastructure deployments, reusable modules and version-controlled configurations for supported cloud environments.</p></div>
+      </details>
+
+      <details>
+        <summary>Can you help with Docker and Kubernetes?</summary>
+        <div class="nb-faq-answer"><p>We can assist with containerization, container build workflows, deployment configuration and suitable Kubernetes requirements based on technical feasibility and agreed scope.</p></div>
+      </details>
+
+      <details>
+        <summary>Which cloud platforms can you work with?</summary>
+        <div class="nb-faq-answer"><p>Our infrastructure automation services can support AWS, Microsoft Azure and Google Cloud according to the technologies and workloads involved.</p></div>
+      </details>
+
+      <details>
+        <summary>Can you automate tasks using Python?</summary>
+        <div class="nb-faq-answer"><p>Yes. Python scripts can be developed for suitable data processing, reporting, API integrations, system administration and recurring operational activities.</p></div>
+      </details>
+
+      <details>
+        <summary>Can automation help businesses that do not develop software?</summary>
+        <div class="nb-faq-answer"><p>Yes. Businesses may benefit from automating repetitive reporting, file processing, notifications, data exchange and administrative workflows. We evaluate each opportunity before implementation.</p></div>
+      </details>
+
+      <details>
+        <summary>Can you integrate security checks into our deployment pipelines?</summary>
+        <div class="nb-faq-answer"><p>Yes. Depending on your requirements, workflows can include dependency scanning, container scanning, infrastructure checks, access controls and release approval mechanisms.</p></div>
+      </details>
+
+      <details>
+        <summary>Will we receive the automation code and documentation?</summary>
+        <div class="nb-faq-answer"><p>Source code ownership, configuration handover, documentation and usage rights are defined in the project agreement, including applicable third-party licensing requirements.</p></div>
+      </details>
+
+      <details>
+        <summary>Do you provide ongoing DevOps support?</summary>
+        <div class="nb-faq-answer"><p>Yes. Monthly or annual support arrangements can include agreed pipeline maintenance, script updates, troubleshooting, deployment assistance and periodic reviews.</p></div>
+      </details>
+
+      <details>
+        <summary>How much does a DevOps or automation project cost?</summary>
+        <div class="nb-faq-answer"><p>Pricing depends on application count, infrastructure complexity, repositories, integrations, delivery workflows and ongoing support requirements. We prepare customized quotations after assessment.</p></div>
+      </details>
+
+      <details>
+        <summary>How do we start an automation project with Nanobricks?</summary>
+        <div class="nb-faq-answer"><p>Share your existing process, technology environment, repetitive tasks and expected outcomes. We can evaluate automation opportunities and discuss an appropriate implementation proposal.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="nb-final-cta">
   <div class="container text-center">
-
-    <h2>
-      Still Managing Deployments Manually?
-    </h2>
-
-    <p>
-      Tell us about your applications, cloud environment and current deployment process.
-    </p>
+    <h2>Spend Less Time on Manual Work. Build More With Automation.</h2>
+    <p>Looking to automate software deployments, cloud infrastructure or recurring business activities? Let's discuss a practical solution for your requirements.</p>
 
     <div class="d-flex justify-content-center flex-wrap gap-3 mt-4">
-
-      <a href="/#it-assessment"
-         class="btn btn-light btn-lg">
-
-        Discuss DevOps Automation
-
-      </a>
-
-      <a href="/#enquiry"
-         class="btn btn-outline-light btn-lg">
-
-        Submit Enquiry
-
-      </a>
-
+      <a href="/#enquiry" class="btn btn-light" onclick="gtag('event','devops_final_enquiry');">Discuss Your Automation Project <i class="bi bi-arrow-right"></i></a>
+      <a href="/it-assessment/" class="btn btn-outline-light" onclick="gtag('event','devops_final_assessment');"><i class="bi bi-clipboard-check"></i>Request Assessment</a>
+      <a href="https://wa.me/917995720507?text=Hi%20Nanobricks%2C%20I%20would%20like%20to%20discuss%20DevOps%20and%20Automation%20Services." class="btn btn-outline-light" target="_blank" rel="noopener" onclick="gtag('event','whatsapp_click',{service:'devops_automation'});"><i class="bi bi-whatsapp"></i>Chat on WhatsApp</a>
     </div>
-
   </div>
-
 </section>
-
 
 </main>
 
-
-<footer id="footer"
-        class="footer-premium">
-
+<!-- Shared footer fallback -->
+<footer id="footer" class="bg-dark text-white py-4">
   <div class="container">
-
-    <div class="row gy-4 align-items-start">
-
-      <div class="col-lg-4 col-md-6">
-
-        <a href="/"
-           class="footer-brand">
-
-          <img src="/assets/img/nano-log.png"
-               alt="Nanobricks"
-               class="footer-logo">
-
-          <span>
-            Nanobricks
-          </span>
-
-        </a>
-
-        <p class="footer-description">
-
-          Practical technology services for growing businesses across
-          Managed IT, Cloud, Cybersecurity, DevOps and Software Solutions.
-
-        </p>
-
-        <div class="footer-social">
-
-          <a href="https://www.linkedin.com/company/nanobricks"
-             target="_blank"
-             rel="noopener"
-             aria-label="Nanobricks LinkedIn">
-
-            <i class="bi bi-linkedin"></i>
-
-          </a>
-
-        </div>
-
+    <div class="row gy-3">
+      <div class="col-md-6">
+        <strong>Nanobricks</strong>
+        <div>Software &amp; Technology Solutions</div>
+        <div>Hyderabad, Telangana, India</div>
+        <div>We pay attention to every minute detail to solve the problem.</div>
       </div>
-
-
-      <div class="col-lg-5 col-md-6">
-
-        <h4 class="footer-heading">
-          Explore
-        </h4>
-
-        <div class="footer-links-grid">
-
-          <a href="/#services">Services</a>
-          <a href="/case-studies/">Case Studies</a>
-          <a href="/tools/">Tools</a>
-          <a href="/academy/">Academy</a>
-          <a href="/company-story/">Company Story</a>
-          <a href="/media/">Media & Press</a>
-          <a href="/#it-assessment">IT Assessment</a>
-          <a href="/#contact">Contact</a>
-          <a href="/privacy-policy/">Privacy Policy</a>
-          <a href="/terms/">Terms of Use</a>
-
-        </div>
-
+      <div class="col-md-6">
+        <a class="text-white" href="mailto:info@nanobricks.in">info@nanobricks.in</a><br>
+        <a class="text-white" href="tel:+917995720507">+91 79957 20507</a><br>
+        <a class="text-white" href="/privacy-policy/">Privacy Policy</a> |
+        <a class="text-white" href="/terms/">Terms of Use</a>
       </div>
-
-
-      <div class="col-lg-3 col-md-12">
-
-        <h4 class="footer-heading">
-          Contact
-        </h4>
-
-        <div class="footer-contact-item">
-
-          <i class="bi bi-geo-alt"></i>
-
-          <span>
-            Hyderabad, Telangana, India
-          </span>
-
-        </div>
-
-        <div class="footer-contact-item">
-
-          <i class="bi bi-telephone"></i>
-
-          <a href="tel:+917995720507">
-            +91 79957 20507
-          </a>
-
-        </div>
-
-        <div class="footer-contact-item">
-
-          <i class="bi bi-envelope"></i>
-
-          <a href="mailto:info@nanobricks.in">
-            info@nanobricks.in
-          </a>
-
-        </div>
-
-        <a href="https://wa.me/917995720507?text=Hi%20I%20would%20like%20to%20discuss%20DevOps%20and%20Automation%20services"
-           class="footer-whatsapp"
-           target="_blank"
-           rel="noopener">
-
-          <i class="bi bi-whatsapp"></i>
-          WhatsApp
-
-        </a>
-
-      </div>
-
     </div>
-
-
-    <div class="footer-bottom">
-
-      <span>
-        © 2026 Nanobricks. All Rights Reserved.
-      </span>
-
-      <span>
-        DevOps & Automation • Hyderabad, India
-      </span>
-
-    </div>
-
+    <hr>
+    <small>&copy; 2027 Nanobricks. All Rights Reserved.</small>
   </div>
-
 </footer>
 
+<!-- Floating contact controls -->
+<div class="nb-floating-contact">
+  <a href="tel:+917995720507" class="nb-call"><i class="bi bi-telephone"></i>Call</a>
+  <a href="https://wa.me/917995720507?text=Hi%20Nanobricks%2C%20I%20would%20like%20to%20discuss%20DevOps%20and%20Automation." class="nb-whatsapp" target="_blank" rel="noopener" onclick="gtag('event','whatsapp_click',{service:'devops_automation'});"><i class="bi bi-whatsapp"></i>WhatsApp</a>
+</div>
 
-<a href="https://wa.me/917995720507?text=Hi%20I%20would%20like%20to%20discuss%20DevOps%20and%20Automation%20services"
-   class="whatsapp-float"
-   target="_blank"
-   rel="noopener">
-
-  <i class="bi bi-whatsapp"></i>
-
-</a>
-
-
-<a href="#"
-   class="back-to-top d-flex align-items-center justify-content-center">
-
+<a href="#" class="back-to-top d-flex align-items-center justify-content-center" aria-label="Back to top">
   <i class="bi bi-arrow-up-short"></i>
-
 </a>
-
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script src="/assets/js/main.js"></script>
 
 </body>
-
 </html>
