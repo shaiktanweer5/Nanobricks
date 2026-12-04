@@ -1,41 +1,61 @@
-
 /* ==========================================================
    NANOBRICKS SHARED HEADER
-   Version: 1.0.0
-   Centralized Desktop and Mobile Navigation
+   Version: 1.1.0
+
+   - Centralized desktop and mobile navigation
+   - Software-first corporate positioning
+   - Responsive dropdown menus
+   - Keyboard accessibility
+   - Blue-green brand alignment
+   - Threat360 compatibility
    ========================================================== */
 
 :root {
   --nb-header-height: 72px;
   --nb-header-bg: #ffffff;
-  --nb-brand-color: #172d40;
+  --nb-brand-color: #102638;
   --nb-nav-color: #475569;
-  --nb-nav-hover: #238b38;
-  --nb-nav-border: #e5eaf0;
-  --nb-nav-surface: #f3f8f5;
+  --nb-nav-hover: #248f3d;
+  --nb-nav-blue: #087da8;
+  --nb-nav-border: #e2e9ed;
+  --nb-nav-surface: #edf7ef;
+  --nb-nav-muted: #64748b;
+  --nb-nav-radius: 9px;
+  --nb-nav-font: "Inter", "Segoe UI", Arial, sans-serif;
 }
 
-/* HEADER CONTAINER */
+
+/* ==========================================================
+   HEADER CONTAINER
+   ========================================================== */
 
 #header.nb-header {
   position: fixed;
   top: 0;
   left: 0;
   right: 0;
+
   z-index: 1050;
+
   width: 100%;
   height: var(--nb-header-height);
+
   padding: 0;
   margin: 0;
+
   background: var(--nb-header-bg);
+
   border-bottom: 1px solid var(--nb-nav-border);
-  box-shadow: 0 2px 12px rgba(15, 23, 42, .035);
-  font-family: "Segoe UI", Arial, sans-serif;
+
+  box-shadow: 0 2px 12px rgba(16, 38, 56, .035);
+
+  font-family: var(--nb-nav-font);
+
   transition: box-shadow .2s ease;
 }
 
 #header.nb-header.header-scrolled {
-  box-shadow: 0 5px 20px rgba(15, 23, 42, .07);
+  box-shadow: 0 5px 22px rgba(16, 38, 56, .09);
 }
 
 .nb-header *,
@@ -48,62 +68,85 @@
   display: none !important;
 }
 
-.nb-header-inner {
+.nb-header .nb-header-inner {
   width: 100%;
   max-width: 1560px;
   height: 100%;
+
   margin: 0 auto;
   padding: 0 32px;
+
   display: flex;
   align-items: center;
   justify-content: space-between;
+
   gap: 28px;
 }
 
-/* NANOBRICKS BRAND */
+
+/* ==========================================================
+   NANOBRICKS BRAND
+   ========================================================== */
 
 .nb-header .nb-brand {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
+
+  gap: 11px;
+
   flex-shrink: 0;
-  text-decoration: none;
+
   color: var(--nb-brand-color);
+
+  text-decoration: none;
 }
 
 .nb-header .nb-brand:hover {
   color: var(--nb-brand-color);
+  text-decoration: none;
 }
 
-.nb-brand img {
+.nb-header .nb-brand img {
+  display: block;
+
   width: 46px;
   height: 40px;
+
   object-fit: contain;
-  display: block;
+
   margin: 0;
   padding: 0;
 }
 
-.nb-brand-name {
-  font-family: "Segoe UI", Arial, sans-serif;
-  font-size: 22px;
-  font-weight: 750;
-  line-height: 1;
-  letter-spacing: -.5px;
-  white-space: nowrap;
+.nb-header .nb-brand-name {
   color: var(--nb-brand-color);
+
+  font-family: var(--nb-nav-font);
+  font-size: 23px;
+  font-weight: 750;
+
+  line-height: 1.15;
+  letter-spacing: -.7px;
+
+  white-space: nowrap;
 }
 
-/* DESKTOP NAVIGATION */
 
-.nb-nav {
+/* ==========================================================
+   DESKTOP NAVIGATION
+   ========================================================== */
+
+.nb-header .nb-nav {
   display: flex;
   align-items: center;
+
+  min-width: 0;
 }
 
 .nb-header .nb-menu,
 .nb-header .nb-submenu {
   list-style: none;
+
   padding: 0;
   margin: 0;
 }
@@ -111,206 +154,501 @@
 .nb-header .nb-menu {
   display: flex;
   align-items: center;
-  gap: 3px;
+
+  gap: 4px;
 }
 
-.nb-menu-item {
+.nb-header .nb-menu-item {
   position: relative;
+
   flex-shrink: 0;
+
+  margin: 0;
+  padding: 0;
 }
 
-.nb-menu-row {
+.nb-header .nb-menu-row {
   display: flex;
   align-items: center;
+
   gap: 0;
+
+  border-radius: var(--nb-nav-radius);
+
+  transition: background .15s ease;
 }
 
 .nb-header .nb-link {
   position: relative;
+
   display: inline-flex;
   align-items: center;
-  padding: 11px 10px;
+
+  padding: 11px 11px;
+
   color: var(--nb-nav-color);
+
+  font-family: var(--nb-nav-font);
   font-size: 14px;
-  font-weight: 550;
-  line-height: 1.4;
+  font-weight: 600;
+
+  line-height: 1.45;
+
   text-decoration: none;
   white-space: nowrap;
-  border-radius: 7px;
-  transition: color .15s ease, background .15s ease;
+
+  border-radius: var(--nb-nav-radius);
+
+  transition:
+    color .15s ease,
+    background .15s ease;
 }
 
-.nb-header .nb-link:hover,
-.nb-header .nb-link.nb-active {
+.nb-header .nb-link:hover {
+  color: var(--nb-nav-hover);
+  background: var(--nb-nav-surface);
+
+  text-decoration: none;
+}
+
+.nb-header .nb-link.nb-active,
+.nb-header .nb-link[aria-current="page"] {
+  color: var(--nb-nav-hover);
+  background: var(--nb-nav-surface);
+
+  font-weight: 650;
+}
+
+
+/* ==========================================================
+   DROPDOWN TOGGLE
+   ========================================================== */
+
+.nb-header .nb-dropdown-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 26px;
+  height: 34px;
+
+  flex-shrink: 0;
+
+  padding: 0;
+
+  margin-left: -6px;
+  margin-right: 4px;
+
+  color: var(--nb-nav-color);
+
+  background: transparent;
+
+  border: 0;
+  border-radius: 7px;
+
+  cursor: pointer;
+
+  transition:
+    color .15s ease,
+    background .15s ease;
+}
+
+.nb-header .nb-dropdown-toggle:hover,
+.nb-header .nb-dropdown-toggle[aria-expanded="true"] {
   color: var(--nb-nav-hover);
   background: var(--nb-nav-surface);
 }
 
-.nb-header .nb-link[aria-current="page"] {
-  color: var(--nb-nav-hover);
-}
+.nb-header .nb-chevron {
+  display: block;
 
-/* DROPDOWN TOGGLE */
-
-.nb-dropdown-toggle {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 24px;
-  height: 32px;
-  padding: 0;
-  margin-left: -7px;
-  margin-right: 4px;
-  background: transparent;
-  border: 0;
-  border-radius: 6px;
-  cursor: pointer;
-  color: var(--nb-nav-color);
-}
-
-.nb-chevron {
   width: 7px;
   height: 7px;
-  border-right: 1.5px solid currentColor;
-  border-bottom: 1.5px solid currentColor;
+
+  border-right: 1.6px solid currentColor;
+  border-bottom: 1.6px solid currentColor;
+
   transform: rotate(45deg) translateY(-2px);
+
   transition: transform .15s ease;
 }
 
-.nb-dropdown-toggle[aria-expanded="true"] .nb-chevron {
+.nb-header
+.nb-dropdown-toggle[aria-expanded="true"]
+.nb-chevron {
   transform: rotate(225deg) translateY(-2px);
 }
 
-.nb-dropdown-toggle:hover {
-  color: var(--nb-nav-hover);
-  background: var(--nb-nav-surface);
-}
 
-/* DROPDOWN MENU */
+/* ==========================================================
+   DESKTOP DROPDOWN MENUS
+   ========================================================== */
 
 .nb-header .nb-submenu {
   position: absolute;
+
   top: 100%;
   left: 0;
-  min-width: 240px;
-  padding: 8px;
+
+  min-width: 270px;
+  width: max-content;
+  max-width: 340px;
+
+  max-height: calc(100vh - 90px);
+  max-height: calc(100dvh - 90px);
+
+  overflow-y: auto;
+  overscroll-behavior: contain;
+
+  padding: 9px;
+
   background: #ffffff;
+
   border: 1px solid var(--nb-nav-border);
-  border-radius: 12px;
-  box-shadow: 0 12px 35px rgba(15, 23, 42, .11);
+  border-radius: 13px;
+
+  box-shadow:
+    0 12px 35px rgba(16, 38, 56, .12),
+    0 3px 8px rgba(16, 38, 56, .035);
+
   z-index: 1051;
+
+  scrollbar-width: thin;
+  scrollbar-color: #c8d8d1 transparent;
+}
+
+.nb-header .nb-submenu li {
+  margin: 0;
+  padding: 0;
 }
 
 .nb-header .nb-submenu a {
+  position: relative;
+
   display: block;
-  padding: 10px 13px;
+
+  padding: 11px 14px;
+
+  color: var(--nb-nav-color);
+
+  font-family: var(--nb-nav-font);
   font-size: 13px;
   font-weight: 500;
-  line-height: 1.6;
-  color: var(--nb-nav-color);
+
+  line-height: 1.55;
+
   text-decoration: none;
-  border-radius: 7px;
-  white-space: nowrap;
+
+  border-radius: 8px;
+
+  white-space: normal;
+  overflow-wrap: break-word;
+
+  transition:
+    color .15s ease,
+    background .15s ease;
 }
 
-.nb-header .nb-submenu a:hover,
-.nb-header .nb-submenu a.nb-active {
-  background: var(--nb-nav-surface);
+.nb-header .nb-submenu a:hover {
   color: var(--nb-nav-hover);
+  background: var(--nb-nav-surface);
+
+  text-decoration: none;
 }
 
-/* KEYBOARD ACCESSIBILITY */
+.nb-header .nb-submenu a.nb-active,
+.nb-header .nb-submenu a[aria-current="page"] {
+  color: var(--nb-nav-hover);
+  background: var(--nb-nav-surface);
+
+  font-weight: 650;
+}
+
+.nb-header .nb-submenu a.nb-active::before {
+  content: "";
+
+  position: absolute;
+
+  top: 10px;
+  bottom: 10px;
+  left: 0;
+
+  width: 3px;
+
+  background: var(--nb-nav-hover);
+
+  border-radius: 3px;
+}
+
+
+/* ==========================================================
+   DROPDOWN POSITIONING
+
+   Keep Company and other right-side dropdowns
+   inside the desktop viewport.
+   ========================================================== */
+
+@media (min-width: 1200px) {
+
+  .nb-header .nb-menu-item:nth-last-child(-n+3)
+  .nb-submenu {
+    left: auto;
+    right: 0;
+  }
+
+}
+
+
+/* ==========================================================
+   PDF RESOURCE LINKS
+   ========================================================== */
+
+.nb-header .nb-submenu a[href$=".pdf"] {
+  color: var(--nb-nav-blue);
+}
+
+.nb-header .nb-submenu a[href$=".pdf"]:hover {
+  color: #086184;
+  background: #e7f3fa;
+}
+
+.nb-header .nb-submenu a[href$=".pdf"]::after {
+  content: "\2197";
+
+  display: inline-block;
+
+  margin-left: 8px;
+
+  font-size: 12px;
+  font-weight: 600;
+
+  color: var(--nb-nav-muted);
+}
+
+
+/* ==========================================================
+   DROPDOWN SCROLLBAR
+   ========================================================== */
+
+.nb-header .nb-submenu::-webkit-scrollbar {
+  width: 6px;
+}
+
+.nb-header .nb-submenu::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.nb-header .nb-submenu::-webkit-scrollbar-thumb {
+  background: #ccd9d3;
+  border-radius: 8px;
+}
+
+
+/* ==========================================================
+   KEYBOARD ACCESSIBILITY
+   ========================================================== */
 
 .nb-header a:focus-visible,
 .nb-header button:focus-visible {
-  outline: 2px solid #258b50;
+  outline: 2px solid var(--nb-nav-blue);
   outline-offset: 3px;
 }
 
-/* MOBILE MENU BUTTON */
+.nb-header .nb-submenu a:focus-visible {
+  outline-offset: -2px;
+}
 
-.nb-menu-toggle {
+
+/* ==========================================================
+   MOBILE MENU BUTTON
+   ========================================================== */
+
+.nb-header .nb-menu-toggle {
   display: none;
-  width: 42px;
-  height: 42px;
+
+  width: 44px;
+  height: 44px;
+
   flex-shrink: 0;
-  border: 1px solid var(--nb-nav-border);
-  border-radius: 9px;
-  background: #ffffff;
-  cursor: pointer;
+
   align-items: center;
   justify-content: center;
   flex-direction: column;
+
   gap: 5px;
+
   padding: 9px;
+
+  background: #ffffff;
+
+  border: 1px solid var(--nb-nav-border);
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  transition:
+    background .15s ease,
+    border-color .15s ease;
 }
 
-.nb-menu-toggle span {
-  width: 20px;
+.nb-header .nb-menu-toggle:hover,
+.nb-header .nb-menu-toggle[aria-expanded="true"] {
+  background: var(--nb-nav-surface);
+
+  border-color: #c8dfcd;
+}
+
+.nb-header .nb-menu-toggle span {
+  display: block;
+
+  width: 21px;
   height: 2px;
+
+  flex-shrink: 0;
+
   background: var(--nb-brand-color);
+
   border-radius: 2px;
-  transition: transform .2s ease, opacity .2s ease;
+
+  transition:
+    transform .2s ease,
+    opacity .2s ease;
 }
 
-.nb-menu-toggle[aria-expanded="true"] span:nth-child(1) {
+.nb-header
+.nb-menu-toggle[aria-expanded="true"]
+span:nth-child(1) {
   transform: translateY(7px) rotate(45deg);
 }
 
-.nb-menu-toggle[aria-expanded="true"] span:nth-child(2) {
+.nb-header
+.nb-menu-toggle[aria-expanded="true"]
+span:nth-child(2) {
   opacity: 0;
 }
 
-.nb-menu-toggle[aria-expanded="true"] span:nth-child(3) {
+.nb-header
+.nb-menu-toggle[aria-expanded="true"]
+span:nth-child(3) {
   transform: translateY(-7px) rotate(-45deg);
 }
 
-/* SMALL DESKTOP */
+
+/* ==========================================================
+   LARGE DESKTOP
+   ========================================================== */
+
+@media (min-width: 1440px) {
+
+  .nb-header .nb-header-inner {
+    padding: 0 40px;
+  }
+
+  .nb-header .nb-menu {
+    gap: 5px;
+  }
+
+  .nb-header .nb-link {
+    padding-left: 13px;
+    padding-right: 13px;
+  }
+
+}
+
+
+/* ==========================================================
+   SMALL DESKTOP
+   ========================================================== */
 
 @media (min-width: 1200px) and (max-width: 1350px) {
 
-  .nb-header-inner {
-    padding: 0 24px;
-    gap: 16px;
+  .nb-header .nb-header-inner {
+    padding: 0 22px;
+
+    gap: 18px;
+  }
+
+  .nb-header .nb-brand {
+    gap: 9px;
+  }
+
+  .nb-header .nb-brand-name {
+    font-size: 21px;
+  }
+
+  .nb-header .nb-menu {
+    gap: 2px;
   }
 
   .nb-header .nb-link {
     font-size: 13px;
-    padding: 10px 7px;
+
+    padding: 10px 8px;
   }
 
-  .nb-brand-name {
-    font-size: 20px;
+  .nb-header .nb-dropdown-toggle {
+    width: 24px;
+
+    margin-left: -5px;
+    margin-right: 3px;
+  }
+
+  .nb-header .nb-submenu {
+    min-width: 250px;
   }
 
 }
 
-/* TABLET AND MOBILE */
+
+/* ==========================================================
+   TABLET AND MOBILE NAVIGATION
+
+   Breakpoint must remain aligned with main.js.
+   ========================================================== */
 
 @media (max-width: 1199px) {
 
-  .nb-header-inner {
-    padding: 0 20px;
+  .nb-header .nb-header-inner {
+    padding: 0 22px;
+
+    gap: 16px;
   }
 
-  .nb-menu-toggle {
+  .nb-header .nb-menu-toggle {
     display: inline-flex;
   }
 
   .nb-header .nb-nav {
     display: none;
+
     position: absolute;
+
     top: var(--nb-header-height);
     left: 0;
     right: 0;
-    max-height: calc(100vh - var(--nb-header-height));
-    max-height: calc(100dvh - var(--nb-header-height));
+
+    width: 100%;
+
+    max-height: calc(
+      100vh - var(--nb-header-height)
+    );
+
+    max-height: calc(
+      100dvh - var(--nb-header-height)
+    );
+
     overflow-y: auto;
     overscroll-behavior: contain;
-    padding: 15px 20px 24px;
+
+    padding: 16px 22px 26px;
+
     background: #ffffff;
+
     border-bottom: 1px solid var(--nb-nav-border);
-    box-shadow: 0 15px 30px rgba(15, 23, 42, .10);
+
+    box-shadow: 0 15px 35px rgba(16, 38, 56, .12);
+
+    scrollbar-width: thin;
   }
 
   .nb-header .nb-nav.nb-open {
@@ -319,87 +657,203 @@
 
   .nb-header .nb-menu {
     display: flex;
-    align-items: stretch;
+
     flex-direction: column;
-    gap: 5px;
-  }
+    align-items: stretch;
 
-  .nb-menu-item {
+    gap: 6px;
+
     width: 100%;
+
+    max-width: 850px;
+
+    margin: 0 auto;
   }
 
-  .nb-menu-row {
+  .nb-header .nb-menu-item {
+    width: 100%;
+
+    flex-shrink: 0;
+  }
+
+  .nb-header .nb-menu-row {
+    width: 100%;
+
     justify-content: space-between;
+
+    gap: 6px;
   }
 
   .nb-header .nb-link {
     flex: 1;
+
+    min-height: 46px;
+
+    padding: 12px 15px;
+
     font-size: 15px;
-    padding: 12px 14px;
+
+    white-space: normal;
   }
 
-  .nb-dropdown-toggle {
-    width: 42px;
-    height: 40px;
+  .nb-header .nb-dropdown-toggle {
+    width: 44px;
+    height: 44px;
+
     margin: 0;
+
+    border: 1px solid transparent;
+
+    border-radius: 8px;
+  }
+
+  .nb-header
+  .nb-dropdown-toggle[aria-expanded="true"] {
+    border-color: #d6e9da;
+  }
+
+  .nb-header .nb-chevron {
+    width: 8px;
+    height: 8px;
   }
 
   .nb-header .nb-submenu {
     position: static;
-    min-width: 0;
+
     width: 100%;
-    margin: 5px 0 10px;
+
+    min-width: 0;
+    max-width: none;
+    max-height: none;
+
+    margin: 6px 0 10px;
+
     padding: 8px;
-    background: #f8faf9;
-    border-radius: 9px;
+
+    overflow: visible;
+
+    background: #f6f9f7;
+
+    border: 1px solid #e0eae3;
+
+    border-radius: 10px;
+
     box-shadow: none;
   }
 
   .nb-header .nb-submenu a {
+    min-height: 44px;
+
     padding: 11px 15px;
+
     font-size: 14px;
+
+    line-height: 1.5;
+
     white-space: normal;
+  }
+
+  .nb-header .nb-submenu a.nb-active::before {
+    top: 11px;
+    bottom: 11px;
   }
 
 }
 
+
+/* ==========================================================
+   SMALL MOBILE DEVICES
+   ========================================================== */
+
 @media (max-width: 480px) {
 
-  .nb-header-inner {
+  .nb-header .nb-header-inner {
     padding: 0 15px;
+
     gap: 12px;
   }
 
-  .nb-brand img {
+  .nb-header .nb-brand {
+    gap: 9px;
+  }
+
+  .nb-header .nb-brand img {
     width: 40px;
     height: 34px;
   }
 
-  .nb-brand-name {
-    font-size: 20px;
+  .nb-header .nb-brand-name {
+    font-size: 21px;
+
+    letter-spacing: -.5px;
   }
 
   .nb-header .nb-nav {
-    padding-left: 12px;
-    padding-right: 12px;
+    padding: 12px 12px 22px;
+  }
+
+  .nb-header .nb-link {
+    padding: 12px 13px;
+  }
+
+  .nb-header .nb-submenu {
+    padding: 6px;
+  }
+
+  .nb-header .nb-submenu a {
+    padding: 11px 13px;
+
+    font-size: 13px;
   }
 
 }
 
-/* THREAT360 HEADER OFFSET
+
+/* ==========================================================
+   EXTRA SMALL MOBILE DEVICES
+   ========================================================== */
+
+@media (max-width: 360px) {
+
+  .nb-header .nb-header-inner {
+    padding: 0 12px;
+  }
+
+  .nb-header .nb-brand-name {
+    font-size: 19px;
+  }
+
+  .nb-header .nb-brand img {
+    width: 36px;
+    height: 32px;
+  }
+
+  .nb-header .nb-menu-toggle {
+    width: 42px;
+    height: 42px;
+  }
+
+}
+
+
+/* ==========================================================
+   THREAT360 HEADER OFFSET
+
    Its original header was not fixed.
    Other pages already include their own header offsets.
-*/
+   ========================================================== */
 
 body.nb-threat-page {
   padding-top: var(--nb-header-height);
-}
-
-/* THREAT360 BRAND COLOR ALIGNMENT */
-
-body.nb-threat-page {
   background: #f8faf9;
 }
+
+
+/* ==========================================================
+   THREAT360 BRAND COLOR ALIGNMENT
+
+   Preserved for compatibility with the existing product.
+   ========================================================== */
 
 body.nb-threat-page .threat-hero {
   background:
@@ -408,8 +862,14 @@ body.nb-threat-page .threat-hero {
       rgba(47, 169, 58, .10),
       transparent 35%
     ),
-    linear-gradient(135deg, #f2faf4, #ffffff);
+    linear-gradient(
+      135deg,
+      #f2faf4,
+      #ffffff
+    );
+
   color: #25372b;
+
   border-bottom: 1px solid #e6ece7;
 }
 
@@ -423,7 +883,9 @@ body.nb-threat-page .threat-hero h1 span {
 
 body.nb-threat-page .hero-badge {
   background: #eaf7ec;
+
   color: #1f6f2b;
+
   border-color: #d7eddb;
 }
 
@@ -433,7 +895,9 @@ body.nb-threat-page .hero-description {
 
 body.nb-threat-page .hero-tags span {
   background: #ffffff;
+
   color: #526158;
+
   border: 1px solid #e1ebe3;
 }
 
@@ -451,7 +915,10 @@ body.nb-threat-page .threat-footer {
   background: #0d1726;
 }
 
-/* REDUCED MOTION */
+
+/* ==========================================================
+   REDUCED MOTION ACCESSIBILITY
+   ========================================================== */
 
 @media (prefers-reduced-motion: reduce) {
 
@@ -459,6 +926,12 @@ body.nb-threat-page .threat-footer {
   .nb-header *::before,
   .nb-header *::after {
     transition: none !important;
+    animation: none !important;
   }
 
 }
+
+/* ==========================================================
+   END OF NANOBRICKS SHARED HEADER
+   Version: 1.1.0
+   ========================================================== */
