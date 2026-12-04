@@ -1,1262 +1,1083 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="index, follow">
-
-  <title>Nanobricks Media & Press Kit | Company Information</title>
-
-  <meta name="description"
-        content="Official Nanobricks media and press resources including company information, technology services, company profile, technology tools and media contact details.">
-
-  <link rel="canonical"
-        href="https://www.nanobricks.in/media/">
-
-  <meta property="og:title"
-        content="Nanobricks Media & Press Kit">
-
-  <meta property="og:description"
-        content="Official company information, technology services, company resources and media contact details for Nanobricks.">
-
-  <meta property="og:type"
-        content="website">
-
-  <meta property="og:url"
-        content="https://www.nanobricks.in/media/">
-
-  <meta property="og:image"
-        content="https://www.nanobricks.in/assets/img/nano-log.png">
-
-  <link href="/assets/img/nano-log.png" rel="icon">
-  <link href="/assets/img/nano-log.png" rel="apple-touch-icon">
-
-  <link
-    href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,600,600i,700,700i"
-    rel="stylesheet">
-
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-    rel="stylesheet">
-
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
-    rel="stylesheet">
-
-  <link href="/assets/css/style.css"
-        rel="stylesheet">
-
-  <style>
-
-    body {
-      background: #ffffff;
-      color: #25372b;
-    }
-
-    .media-hero {
-      margin-top: 72px;
-      padding: 100px 0 80px;
-      background: linear-gradient(135deg,#f8fbf8,#f3f8ff);
-      border-bottom: 1px solid #e7ece9;
-    }
-
-    .media-label {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      color: #2fa93a;
-      font-size: 14px;
-      font-weight: 700;
-      text-transform: uppercase;
-      margin-bottom: 18px;
-    }
-
-    .media-hero h1 {
-      font-size: 48px;
-      font-weight: 700;
-      color: #25372b;
-      line-height: 1.18;
-      margin-bottom: 18px;
-    }
-
-    .media-hero p {
-      color: #647168;
-      font-size: 19px;
-      line-height: 1.75;
-      max-width: 800px;
-    }
-
-    .hero-logo-box {
-      width: 220px;
-      height: 220px;
-      margin: auto;
-      background: #ffffff;
-      border-radius: 30px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 18px 60px rgba(0,0,0,.08);
-      padding: 28px;
-    }
-
-    .hero-logo-box img {
-      max-width: 100%;
-      height: auto;
-    }
-
-    .media-section {
-      padding: 80px 0;
-    }
-
-    .media-section.alt {
-      background: #f8faf9;
-    }
-
-    .media-content {
-      max-width: 920px;
-      margin: auto;
-    }
-
-    .media-content p {
-      color: #647168;
-      line-height: 1.8;
-      font-size: 17px;
-    }
-
-    .media-card,
-    .fact-card,
-    .resource-card {
-      background: #ffffff;
-      border: 1px solid #e6ece7;
-      border-radius: 14px;
-      padding: 30px;
-      height: 100%;
-      box-shadow: 0 8px 28px rgba(0,0,0,.04);
-      transition: .25s ease;
-    }
-
-    .media-card:hover,
-    .resource-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 16px 35px rgba(0,0,0,.07);
-    }
-
-    .media-icon {
-      width: 52px;
-      height: 52px;
-      border-radius: 12px;
-      background: #eff9f0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 20px;
-    }
-
-    .media-icon i {
-      color: #2fa93a;
-      font-size: 26px;
-    }
-
-    .media-card h3,
-    .resource-card h3 {
-      font-size: 20px;
-      font-weight: 700;
-      color: #25372b;
-      margin-bottom: 12px;
-    }
-
-    .media-card p,
-    .resource-card p,
-    .fact-card p {
-      color: #647168;
-      line-height: 1.7;
-      margin-bottom: 0;
-    }
-
-    .fact-card {
-      padding: 25px;
-    }
-
-    .fact-card h4 {
-      color: #25372b;
-      font-size: 16px;
-      font-weight: 700;
-      margin-bottom: 10px;
-    }
-
-    .quote-box {
-      background: #f8faf9;
-      border: 1px solid #e6ece7;
-      border-left: 4px solid #2fa93a;
-      border-radius: 0 14px 14px 0;
-      padding: 30px;
-      max-width: 900px;
-      margin: auto;
-      color: #25372b;
-      font-size: 20px;
-      font-weight: 600;
-      line-height: 1.7;
-    }
-
-    .contact-box {
-      background: #1f6f2b;
-      color: #ffffff;
-      border-radius: 18px;
-      padding: 40px;
-    }
-
-    .contact-box h2 {
-      color: #ffffff;
-      font-weight: 700;
-    }
-
-    .contact-box p {
-      color: rgba(255,255,255,.9);
-      line-height: 1.75;
-    }
-
-    .media-cta {
-      background: #1f6f2b;
-      color: #ffffff;
-      padding: 80px 0;
-    }
-
-    .media-cta h2 {
-      color: #ffffff;
-      font-weight: 700;
-    }
-
-    .media-cta p {
-      color: rgba(255,255,255,.88);
-      font-size: 18px;
-    }
-
-    /* PREMIUM FOOTER */
-
-    .footer-premium {
-      background: #0d1726;
-      color: #cbd5e1;
-      padding: 46px 0 18px;
-    }
-
-    .footer-brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-      color: #ffffff;
-      text-decoration: none;
-      margin-bottom: 16px;
-    }
-
-    .footer-logo {
-      width: 42px;
-      height: 42px;
-      object-fit: contain;
-      background: #ffffff;
-      border-radius: 10px;
-      padding: 5px;
-    }
-
-    .footer-brand span {
-      font-family: "Raleway", sans-serif;
-      font-size: 23px;
-      font-weight: 700;
-    }
-
-    .footer-description {
-      max-width: 340px;
-      color: #94a3b8;
-      line-height: 1.7;
-      font-size: 14px;
-      margin-bottom: 18px;
-    }
-
-    .footer-social a {
-      width: 36px;
-      height: 36px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      border: 1px solid rgba(255,255,255,.10);
-      background: rgba(255,255,255,.04);
-      color: #e2e8f0;
-      border-radius: 9px;
-      text-decoration: none;
-    }
-
-    .footer-social a:hover {
-      background: #1f6f2b;
-      border-color: #1f6f2b;
-      color: #ffffff;
-    }
-
-    .footer-heading {
-      color: #ffffff;
-      font-size: 15px;
-      font-weight: 700;
-      margin: 4px 0 17px;
-    }
-
-    .footer-links-grid {
-      display: grid;
-      grid-template-columns: repeat(2,minmax(0,1fr));
-      gap: 10px 24px;
-    }
-
-    .footer-links-grid a,
-    .footer-contact-item a {
-      color: #aeb9c8;
-      text-decoration: none;
-      font-size: 14px;
-    }
-
-    .footer-links-grid a:hover,
-    .footer-contact-item a:hover {
-      color: #ffffff;
-    }
-
-    .footer-contact-item {
-      display: flex;
-      gap: 10px;
-      color: #aeb9c8;
-      font-size: 14px;
-      margin-bottom: 12px;
-    }
-
-    .footer-contact-item i {
-      color: #49c354;
-    }
-
-    .footer-whatsapp {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      margin-top: 5px;
-      padding: 8px 13px;
-      border-radius: 9px;
-      border: 1px solid rgba(73,195,84,.35);
-      background: rgba(73,195,84,.08);
-      color: #67d970;
-      text-decoration: none;
-      font-size: 13px;
-      font-weight: 600;
-    }
-
-    .footer-whatsapp:hover {
-      background: #25D366;
-      color: #ffffff;
-    }
-
-    .footer-bottom {
-      margin-top: 34px;
-      padding-top: 17px;
-      border-top: 1px solid rgba(255,255,255,.08);
-      display: flex;
-      justify-content: space-between;
-      gap: 16px;
-      color: #718096;
-      font-size: 12.5px;
-    }
-
-    @media(max-width:768px) {
-
-      .media-hero h1 {
-        font-size: 34px;
-      }
-
-      .media-hero p {
-        font-size: 17px;
-      }
-
-      .hero-logo-box {
-        width: 160px;
-        height: 160px;
-      }
-
-      .footer-links-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-
-      .footer-bottom {
-        flex-direction: column;
-      }
-
-    }
-
-  </style>
-
+  <meta name="theme-color" content="#102638">
+
+  <title>Media & Press Kit | Nanobricks - Software & Technology Solutions</title>
+  <meta name="description" content="Official Nanobricks media centre featuring company information, brand resources, company profile, software products, technology updates, media enquiries and business collaboration opportunities.">
+  <link rel="canonical" href="https://nanobricks.in/media/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Media & Press Kit | Nanobricks">
+  <meta property="og:description" content="Explore official Nanobricks company information, brand assets, technology products and corporate communication resources.">
+  <meta property="og:url" content="https://nanobricks.in/media/">
+  <meta property="og:image" content="https://nanobricks.in/assets/img/nano-log.png">
+
+  <link rel="icon" href="/assets/img/nano-log.png">
+  <link rel="apple-touch-icon" href="/assets/img/nano-log.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <link href="/assets/css/style.css" rel="stylesheet">
+  <link href="/assets/css/services.css?v=1.0.0" rel="stylesheet">
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-MSKW1ESHK7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-MSKW1ESHK7');
+  </script>
 </head>
 
-<body>
-
-
-<header id="header"
-        class="fixed-top d-flex align-items-center">
-
-  <div class="container d-flex align-items-center justify-content-between">
-
-    <div class="logo">
-
-      <a href="/">
-
-        <img src="/assets/img/nano-log.png"
-             alt="Nanobricks"
-             height="40">
-
-      </a>
-
-    </div>
-
-
-    <nav id="navbar"
-         class="navbar">
-
-      <ul>
-
-        <li>
-          <a href="/">Home</a>
-        </li>
-
-
-        <li class="dropdown">
-
-          <a href="/#services">
-
-            <span>Services</span>
-            <i class="bi bi-chevron-down"></i>
-
-          </a>
-
-          <ul>
-
-            <li>
-              <a href="/services/managed-it/">
-                Managed IT & AMC
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/business-it-setup/">
-                Business IT Setup
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/cloud-services/">
-                Cloud Services
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/cloud-security/">
-                Cloud Security
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/devops-automation/">
-                DevOps & Automation
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/cybersecurity/">
-                Cybersecurity
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/web-software/">
-                Web & Software
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/backup-continuity/">
-                Backup & Continuity
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/it-consulting/">
-                IT Consulting
-              </a>
-            </li>
-
-          </ul>
-
-        </li>
-
-
-        <li class="dropdown">
-
-          <a href="/tools/">
-
-            <span>Tools</span>
-            <i class="bi bi-chevron-down"></i>
-
-          </a>
-
-          <ul>
-
-            <li>
-              <a href="/tools/">
-                All Tools
-              </a>
-            </li>
-
-            <li>
-              <a href="/tools/endpoint-assessment/">
-                Endpoint Assessment
-              </a>
-            </li>
-
-            <li>
-              <a href="/tools/pdf/">
-                PDF Tools
-              </a>
-            </li>
-
-          </ul>
-
-        </li>
-
-
-        <li class="dropdown">
-
-          <a href="/case-studies/">
-
-            <span>Case Studies</span>
-            <i class="bi bi-chevron-down"></i>
-
-          </a>
-
-          <ul>
-
-            <li>
-              <a href="/case-studies/">
-                All Case Studies
-              </a>
-            </li>
-
-            <li>
-              <a href="/case-studies/small-business-it-standardization/">
-                Small Business IT Standardization
-              </a>
-            </li>
-
-          </ul>
-
-        </li>
-
-
-        <li>
-          <a href="/#about">
-            About
-          </a>
-        </li>
-
-
-        <li>
-          <a href="/company-story/">
-            Company Story
-          </a>
-        </li>
-
-
-        <li>
-          <a href="/academy/">
-            Academy
-          </a>
-        </li>
-
-
-        <li>
-          <a href="/#contact">
-            Contact
-          </a>
-        </li>
-
-
-        <li>
-
-          <a class="getstarted"
-             href="/#it-assessment">
-
-            Request IT Assessment
-
-          </a>
-
-        </li>
-
-      </ul>
-
-      <i class="bi bi-list mobile-nav-toggle"></i>
-
+<body class="nb-service-page">
+
+<!-- Shared header fallback -->
+<header id="header" class="fixed-top">
+  <div class="container d-flex flex-wrap align-items-center justify-content-between py-2">
+
+    <a href="/" class="d-flex align-items-center gap-2">
+      <img src="/assets/img/nano-log.png" alt="Nanobricks" width="46">
+      <strong>Nanobricks</strong>
+    </a>
+
+    <nav aria-label="Main navigation" class="d-flex flex-wrap gap-3">
+      <a href="/">Home</a>
+      <a href="/#services">Services</a>
+      <a href="/tools/">Tools</a>
+      <a href="/case-studies/">Case Studies</a>
+      <a href="/academy/">Academy</a>
+      <a href="/#contact">Contact</a>
     </nav>
 
   </div>
-
 </header>
 
+<main id="nb-main">
 
-<section class="media-hero">
-
+<!-- HERO -->
+<section class="nb-hero">
   <div class="container">
 
-    <div class="row align-items-center gy-4">
+    <nav class="nb-breadcrumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      <i class="bi bi-chevron-right"></i>
+      <span aria-current="page">Media &amp; Press</span>
+    </nav>
 
-      <div class="col-lg-8">
+    <div class="row gy-4 gx-lg-5 align-items-center">
 
-        <div class="media-label">
+      <div class="col-lg-6 nb-hero-content">
 
-          <i class="bi bi-newspaper"></i>
-          Media & Press
-
+        <div class="nb-label">
+          <i class="bi bi-newspaper"></i> Nanobricks Media Centre
         </div>
 
-        <h1>
-          Nanobricks Media & Press Kit
-        </h1>
+        <h1>Discover our company.<span>Connect with our story.</span></h1>
 
-        <p>
-
-          Official company information, media resources,
-          technology updates and downloadable material for journalists,
-          organizations, collaborators and others interested in Nanobricks.
-
+        <p class="nb-hero-description">
+          Official company information, brand resources, software
+          product information and corporate communication material
+          for media professionals, businesses, institutions
+          and technology collaborators.
         </p>
 
-
-        <div class="d-flex flex-wrap gap-3 mt-4">
+        <div class="nb-hero-buttons">
 
           <a href="/assets/docs/Nanobricks-Company-Profile.pdf"
-             class="btn btn-success btn-lg"
+             class="btn btn-success"
              target="_blank"
-             rel="noopener">
-
-            <i class="bi bi-file-earmark-pdf me-2"></i>
-            Company Profile
-
+             rel="noopener"
+             onclick="gtag('event','media_company_profile_click');">
+            <i class="bi bi-file-earmark-pdf"></i> Company Profile 2027
           </a>
 
-          <a href="/company-story/"
-             class="btn btn-outline-dark btn-lg">
-
-            Read Our Story
-
+          <a href="#media-resources" class="btn btn-outline-dark">
+            Explore Media Resources
           </a>
 
         </div>
 
+        <div class="nb-hero-notes">
+          <span><i class="bi bi-check-circle"></i> Official Company Information</span>
+          <span><i class="bi bi-download"></i> Brand Resources</span>
+          <span><i class="bi bi-envelope"></i> Corporate Enquiries</span>
+        </div>
+
       </div>
 
+      <div class="col-lg-6 nb-hero-visual-column">
 
-      <div class="col-lg-4 text-center">
+        <div class="nb-hero-visual">
 
-        <div class="hero-logo-box">
+          <div class="nb-visual-brand">
+            <img src="/assets/img/nano-log.png" alt="Nanobricks logo">
+            <div>
+              <strong>NANOBRICKS</strong>
+              <span>Software &amp; Technology Solutions</span>
+            </div>
+          </div>
+
+          <div class="nb-visual-grid">
+
+            <div class="nb-visual-tile nb-blue">
+              <i class="bi bi-buildings"></i>
+              <h3>Company Information</h3>
+              <p>Corporate introduction and business capabilities.</p>
+            </div>
+
+            <div class="nb-visual-tile nb-green">
+              <i class="bi bi-file-earmark-pdf"></i>
+              <h3>Media Kit</h3>
+              <p>Company profile and official brand resources.</p>
+            </div>
+
+            <div class="nb-visual-tile nb-teal">
+              <i class="bi bi-lightbulb"></i>
+              <h3>Technology Innovation</h3>
+              <p>Software products, tools and practical technology.</p>
+            </div>
+
+            <div class="nb-visual-tile nb-navy">
+              <i class="bi bi-people"></i>
+              <h3>Corporate Relations</h3>
+              <p>Media, business and collaboration enquiries.</p>
+            </div>
+
+          </div>
+
+          <div class="nb-visual-caption">
+            Official corporate resources from Nanobricks.
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- OFFICIAL COMPANY INTRODUCTION -->
+<section id="company-introduction" class="nb-section alt">
+  <div class="container">
+
+    <div class="nb-section-heading">
+      <h2>About Nanobricks</h2>
+      <p>Official company introduction for corporate references, media and professional communications.</p>
+    </div>
+
+    <div class="row gy-4 align-items-stretch">
+
+      <div class="col-lg-7">
+        <article class="nb-card">
+
+          <div class="nb-label">
+            <i class="bi bi-file-earmark-text"></i> Company Boilerplate
+          </div>
+
+          <h2>Nanobricks — Software &amp; Technology Solutions</h2>
+
+          <p>
+            Nanobricks is a Hyderabad-based software and technology
+            solutions company focused on helping businesses build,
+            manage, secure and improve their technology environments.
+          </p>
+
+          <p>
+            Its service capabilities include software development,
+            managed IT services, business IT setup, cloud services,
+            DevOps and automation, cybersecurity, cloud security,
+            backup and business continuity, and IT consulting.
+          </p>
+
+          <p>
+            Nanobricks also develops practical software products
+            and online utilities designed to support technology
+            assessments, security research and everyday digital activities.
+          </p>
+
+          <p>
+            The company focuses on understanding real business
+            requirements and delivering appropriate technology
+            solutions with attention to detail, practical innovation
+            and responsible implementation.
+          </p>
+
+          <a href="/company-story/" class="nb-card-link mt-3">
+            Read Our Complete Company Story
+            <i class="bi bi-arrow-right"></i>
+          </a>
+
+        </article>
+      </div>
+
+      <div class="col-lg-5">
+        <div class="nb-panel gradient h-100">
+
+          <div class="nb-label">
+            <i class="bi bi-gem"></i> Company Philosophy
+          </div>
 
           <img src="/assets/img/nano-log.png"
-               alt="Nanobricks">
+               alt="Nanobricks"
+               width="110"
+               height="110"
+               class="object-fit-contain mb-4"
+               loading="lazy">
+
+          <h2>Every detail matters.</h2>
+
+          <blockquote class="fs-5 fw-semibold mb-4">
+            &ldquo;We pay attention to every minute detail to solve the problem.&rdquo;
+          </blockquote>
+
+          <p>
+            Our philosophy reflects a practical approach to technology:
+            understand the requirement, identify meaningful details
+            and develop solutions that address the actual problem.
+          </p>
+
+          <a href="/company-story/" class="btn btn-outline-success">
+            Discover Our Values
+          </a>
 
         </div>
-
       </div>
 
     </div>
-
   </div>
-
 </section>
 
-
-<main>
-
-
-<section class="media-section">
-
+<!-- COMPANY FACTS -->
+<section id="company-facts" class="nb-section">
   <div class="container">
 
-    <div class="media-content">
-
-      <div class="section-title">
-
-        <h2>
-          About Nanobricks
-        </h2>
-
-      </div>
-
-      <p>
-
-        Nanobricks is a Hyderabad-based technology services company
-        helping small and growing businesses build, secure, modernize
-        and manage their technology environments.
-
-      </p>
-
-      <p>
-
-        Our services span Managed IT, Business IT Setup,
-        Cloud Services, Cloud Security, Cybersecurity,
-        DevOps & Automation, Backup & Continuity,
-        Web & Software Solutions and IT Consulting.
-
-      </p>
-
-      <p>
-
-        Nanobricks also develops practical technology tools designed
-        to help businesses and users understand, assess and work with
-        technology more effectively.
-
-      </p>
-
+    <div class="nb-section-heading">
+      <h2>Company Facts</h2>
+      <p>Quick reference information for media, business and institutional communications.</p>
     </div>
-
-  </div>
-
-</section>
-
-
-<section class="media-section alt">
-
-  <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        Company Facts
-      </h2>
-
-      <p>
-        Quick reference information about Nanobricks.
-      </p>
-
-    </div>
-
-
-    <div class="row gy-4 justify-content-center">
-
-      <div class="col-lg-3 col-md-6">
-
-        <div class="fact-card">
-
-          <h4>
-            Company
-          </h4>
-
-          <p>
-            Nanobricks
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-3 col-md-6">
-
-        <div class="fact-card">
-
-          <h4>
-            Location
-          </h4>
-
-          <p>
-            Hyderabad, Telangana, India
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-3 col-md-6">
-
-        <div class="fact-card">
-
-          <h4>
-            Industry
-          </h4>
-
-          <p>
-            Technology Services & IT Consulting
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-3 col-md-6">
-
-        <div class="fact-card">
-
-          <h4>
-            Website
-          </h4>
-
-          <p>
-            www.nanobricks.in
-          </p>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<section class="media-section">
-
-  <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        Core Technology Areas
-      </h2>
-
-      <p>
-        Technology areas represented across Nanobricks services and solutions.
-      </p>
-
-    </div>
-
 
     <div class="row gy-4">
 
-      <div class="col-lg-4 col-md-6">
-
-        <div class="media-card">
-
-          <div class="media-icon">
-            <i class="bi bi-tools"></i>
+      <div class="col-lg-3 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue">
+            <i class="bi bi-building"></i>
           </div>
-
-          <h3>
-            Managed IT
-          </h3>
-
-          <p>
-            Endpoint support, IT operations, business systems,
-            patching, maintenance and technology support.
-          </p>
-
-        </div>
-
+          <h3>Company Name</h3>
+          <p class="fw-semibold">Nanobricks</p>
+        </article>
       </div>
 
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="media-card">
-
-          <div class="media-icon">
-            <i class="bi bi-cloud"></i>
+      <div class="col-lg-3 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green">
+            <i class="bi-grid"></i>
           </div>
-
-          <h3>
-            Cloud Services
-          </h3>
-
-          <p>
-            Cloud assessment, migration, architecture and operations
-            across AWS, Microsoft Azure and Google Cloud.
-          </p>
-
-        </div>
-
+          <h3>Business Focus</h3>
+          <p class="fw-semibold">Software &amp; Technology Solutions</p>
+        </article>
       </div>
 
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="media-card">
-
-          <div class="media-icon">
-            <i class="bi bi-cloud-lock"></i>
+      <div class="col-lg-3 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-teal">
+            <i class="bi bi-geo-alt"></i>
           </div>
-
-          <h3>
-            Cloud Security
-          </h3>
-
-          <p>
-            Cloud security posture, IAM, CNAPP/CSPM,
-            configuration review and remediation guidance.
-          </p>
-
-        </div>
-
+          <h3>Location</h3>
+          <p class="fw-semibold">Hyderabad, Telangana, India</p>
+        </article>
       </div>
 
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="media-card">
-
-          <div class="media-icon">
-            <i class="bi bi-shield-check"></i>
+      <div class="col-lg-3 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-navy">
+            <i class="bi bi-globe2"></i>
           </div>
-
-          <h3>
-            Cybersecurity
-          </h3>
-
-          <p>
-            Security assessments, endpoint security,
-            access reviews, hardening and risk reduction.
+          <h3>Official Website</h3>
+          <p class="fw-semibold">
+            <a href="https://nanobricks.in/">nanobricks.in</a>
           </p>
-
-        </div>
-
+        </article>
       </div>
 
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="media-card">
-
-          <div class="media-icon">
-            <i class="bi bi-git"></i>
-          </div>
-
-          <h3>
-            DevOps & Automation
-          </h3>
-
-          <p>
-            CI/CD, Infrastructure as Code, Terraform,
-            containers and technology automation.
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="media-card">
-
-          <div class="media-icon">
+      <div class="col-lg-3 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue">
             <i class="bi bi-code-slash"></i>
           </div>
+          <h3>Industry</h3>
+          <p>Software Development, IT Services &amp; Technology Consulting</p>
+        </article>
+      </div>
 
-          <h3>
-            Web & Software
-          </h3>
+      <div class="col-lg-3 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green">
+            <i class="bi bi-people"></i>
+          </div>
+          <h3>Business Audience</h3>
+          <p>Startups, SMEs, professional organizations and growing businesses.</p>
+        </article>
+      </div>
 
+      <div class="col-lg-3 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-teal">
+            <i class="bi bi-envelope"></i>
+          </div>
+          <h3>Corporate Email</h3>
           <p>
-            Business websites, applications, APIs,
-            portals and workflow automation solutions.
+            <a href="mailto:info@nanobricks.in">info@nanobricks.in</a>
           </p>
+        </article>
+      </div>
 
-        </div>
-
+      <div class="col-lg-3 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-navy">
+            <i class="bi bi-linkedin"></i>
+          </div>
+          <h3>Official LinkedIn</h3>
+          <p>Nanobricks Company Page</p>
+          <a href="https://www.linkedin.com/company/nanobricks"
+             target="_blank"
+             rel="noopener"
+             class="nb-card-link">
+            View LinkedIn <i class="bi bi-arrow-up-right"></i>
+          </a>
+        </article>
       </div>
 
     </div>
-
   </div>
-
 </section>
 
-
-<section class="media-section alt">
-
+<!-- MEDIA KIT -->
+<section id="media-resources" class="nb-section alt">
   <div class="container">
 
-    <div class="section-title">
-
-      <h2>
-        Nanobricks Technology Tools
-      </h2>
-
-      <p>
-        Practical utilities designed around real technology needs.
-      </p>
-
+    <div class="nb-section-heading">
+      <h2>Official Media Kit &amp; Company Resources</h2>
+      <p>Access publicly available corporate documents and brand material directly from Nanobricks.</p>
     </div>
-
-
-    <div class="row gy-4 justify-content-center">
-
-      <div class="col-lg-5">
-
-        <div class="resource-card">
-
-          <div class="media-icon">
-            <i class="bi bi-pc-display-horizontal"></i>
-          </div>
-
-          <h3>
-            Windows Endpoint Assessment
-          </h3>
-
-          <p>
-
-            A lightweight Windows endpoint assessment utility
-            for reviewing selected system, security and readiness areas.
-
-          </p>
-
-          <a href="/tools/endpoint-assessment/"
-             class="btn btn-outline-success mt-4">
-
-            Explore Endpoint Assessment
-
-          </a>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-5">
-
-        <div class="resource-card">
-
-          <div class="media-icon">
-            <i class="bi bi-file-earmark-pdf"></i>
-          </div>
-
-          <h3>
-            PDF Tools
-          </h3>
-
-          <p>
-
-            Browser-based utilities to merge, split, rotate,
-            reorder and convert PDF documents.
-
-          </p>
-
-          <a href="/tools/pdf/"
-             class="btn btn-outline-success mt-4">
-
-            Explore PDF Tools
-
-          </a>
-
-        </div>
-
-      </div>
-
-    </div>
-
-
-    <div class="text-center mt-4">
-
-      <a href="/tools/"
-         class="btn btn-success">
-
-        View All Nanobricks Tools
-
-      </a>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<section class="media-section">
-
-  <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        Company Resources
-      </h2>
-
-      <p>
-        Useful resources for media, organizations and collaborators.
-      </p>
-
-    </div>
-
 
     <div class="row gy-4">
 
-      <div class="col-lg-4">
+      <div class="col-lg-6">
+        <article class="nb-card">
 
-        <div class="resource-card">
+          <div class="nb-product-banner endpoint">
 
-          <div class="media-icon">
+            <div class="nb-product-type">
+              Corporate Publication
+              <i class="bi bi-file-earmark-pdf"></i>
+            </div>
+
+            <div class="nb-product-name">
+              Company Profile
+            </div>
+
+            <div class="nb-product-caption">
+              Nanobricks &bull; 2027 Edition &bull; PDF
+            </div>
+
+          </div>
+
+          <h3>Nanobricks Company Profile 2027</h3>
+
+          <p>
+            Our corporate introduction covering business positioning,
+            service capabilities, technology products, practical
+            engagement approaches and company information.
+          </p>
+
+          <ul class="nb-checklist">
+            <li>Company introduction</li>
+            <li>Vision, mission and business focus</li>
+            <li>Software and technology capabilities</li>
+            <li>Products and practical innovation</li>
+            <li>Corporate contact information</li>
+          </ul>
+
+          <div class="d-flex flex-wrap gap-3 mt-auto">
+
+            <a href="/assets/docs/Nanobricks-Company-Profile.pdf"
+               class="btn btn-success"
+               target="_blank"
+               rel="noopener"
+               onclick="gtag('event','media_profile_view');">
+              <i class="bi bi-file-earmark-pdf"></i> View Profile
+            </a>
+
+            <a href="/assets/docs/Nanobricks-Company-Profile.pdf"
+               class="btn btn-outline-success"
+               download="Nanobricks-Company-Profile-2027.pdf"
+               onclick="gtag('event','media_profile_download');">
+              <i class="bi bi-download"></i> Download PDF
+            </a>
+
+          </div>
+
+        </article>
+      </div>
+
+      <div class="col-lg-6">
+        <article class="nb-card">
+
+          <div class="nb-panel soft text-center mb-4">
+
+            <img src="/assets/img/nano-log.png"
+                 alt="Official Nanobricks brand logo"
+                 width="180"
+                 height="180"
+                 class="object-fit-contain mx-auto"
+                 loading="lazy">
+
+            <div class="fw-semibold mt-3">NANOBRICKS</div>
+
+            <p class="mb-0">Software &amp; Technology Solutions</p>
+
+          </div>
+
+          <h3>Official Nanobricks Logo</h3>
+
+          <p>
+            Download the Nanobricks logo used on our official website
+            for appropriate editorial, company reference and approved
+            collaboration purposes.
+          </p>
+
+          <ul class="nb-checklist">
+            <li>Official website logo</li>
+            <li>PNG image format</li>
+            <li>Original brand artwork</li>
+            <li>Suitable for accurate company references</li>
+          </ul>
+
+          <div class="d-flex flex-wrap gap-3 mt-auto">
+
+            <a href="/assets/img/nano-log.png"
+               download="Nanobricks-Logo.png"
+               class="btn btn-success"
+               onclick="gtag('event','media_logo_download');">
+              <i class="bi bi-download"></i> Download Logo
+            </a>
+
+            <a href="/assets/img/nano-log.png"
+               target="_blank"
+               rel="noopener"
+               class="btn btn-outline-success">
+              View Logo
+            </a>
+
+          </div>
+
+        </article>
+      </div>
+
+    </div>
+
+    <div class="nb-panel soft mt-4">
+
+      <div class="row gy-4 align-items-center">
+
+        <div class="col-lg-8">
+          <h3>Need Additional Corporate Material?</h3>
+          <p class="mb-0">
+            For specific image formats, company information,
+            approved product screenshots or other corporate
+            resources, contact Nanobricks directly.
+          </p>
+        </div>
+
+        <div class="col-lg-4 text-lg-end">
+          <a href="mailto:info@nanobricks.in?subject=Nanobricks%20Media%20Resource%20Request"
+             class="btn btn-outline-success">
+            <i class="bi bi-envelope"></i> Request Media Material
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- BRAND IDENTITY -->
+<section id="brand-identity" class="nb-section">
+  <div class="container">
+
+    <div class="nb-section-heading">
+      <h2>Our Brand Identity</h2>
+      <p>Guidance for presenting Nanobricks accurately in corporate and editorial communications.</p>
+    </div>
+
+    <div class="row gy-4">
+
+      <div class="col-lg-6">
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-blue">
+            <i class="bi bi-type"></i>
+          </div>
+
+          <h3>Company Naming &amp; Description</h3>
+
+          <div class="nb-panel-item">
+            <i class="bi bi-building"></i>
+            <div>
+              <strong>Brand Name</strong>
+              <p>Nanobricks</p>
+            </div>
+          </div>
+
+          <div class="nb-panel-item">
+            <i class="bi bi-grid"></i>
+            <div>
+              <strong>Business Descriptor</strong>
+              <p>Software &amp; Technology Solutions</p>
+            </div>
+          </div>
+
+          <div class="nb-panel-item">
+            <i class="bi bi-chat-quote"></i>
+            <div>
+              <strong>Official Tagline</strong>
+              <p>We pay attention to every minute detail to solve the problem.</p>
+            </div>
+          </div>
+
+          <div class="nb-panel-item">
+            <i class="bi bi-globe2"></i>
+            <div>
+              <strong>Website</strong>
+              <p>https://nanobricks.in</p>
+            </div>
+          </div>
+
+        </article>
+      </div>
+
+      <div class="col-lg-6">
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-green">
+            <i class="bi bi-palette"></i>
+          </div>
+
+          <h3>Brand Presentation</h3>
+
+          <p>
+            Our website uses a consistent blue-green visual identity
+            supported by deep navy text and clean, light backgrounds.
+          </p>
+
+          <div class="nb-two-grid mt-3">
+
+            <div class="nb-visual-tile nb-blue">
+              <i class="bi bi-droplet-fill"></i>
+              <h3>Blue</h3>
+              <p>Technology and professional clarity.</p>
+            </div>
+
+            <div class="nb-visual-tile nb-green">
+              <i class="bi bi-droplet-fill"></i>
+              <h3>Green</h3>
+              <p>Growth and practical improvement.</p>
+            </div>
+
+            <div class="nb-visual-tile nb-teal">
+              <i class="bi bi-droplet-fill"></i>
+              <h3>Teal</h3>
+              <p>Connected technology capabilities.</p>
+            </div>
+
+            <div class="nb-visual-tile nb-navy">
+              <i class="bi bi-droplet-fill"></i>
+              <h3>Navy</h3>
+              <p>Professional corporate presentation.</p>
+            </div>
+
+          </div>
+
+        </article>
+      </div>
+
+    </div>
+
+    <div class="nb-panel soft mt-4">
+
+      <h3>Brand Usage Guidance</h3>
+
+      <div class="row gy-3 mt-2">
+
+        <div class="col-lg-6">
+          <div class="nb-feature-item">
+            <i class="bi bi-check-circle"></i>
+            Preserve the original logo proportions.
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="nb-feature-item">
+            <i class="bi bi-check-circle"></i>
+            Use accurate company descriptions.
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="nb-feature-item">
+            <i class="bi bi-check-circle"></i>
+            Avoid altering the original brand artwork.
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="nb-feature-item">
+            <i class="bi bi-check-circle"></i>
+            Obtain approval for promotional collaborations.
+          </div>
+        </div>
+
+      </div>
+
+      <p class="nb-scope-note">
+        Availability of brand material does not imply permission to
+        represent Nanobricks as endorsing, sponsoring or partnering
+        with another organization. Commercial use and co-branding
+        arrangements require appropriate approval.
+      </p>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- TECHNOLOGY CAPABILITIES -->
+<section id="technology-capabilities" class="nb-section alt">
+  <div class="container">
+
+    <div class="nb-section-heading">
+      <h2>Our Technology &amp; Business Capabilities</h2>
+      <p>A concise overview of Nanobricks' nine core service areas.</p>
+    </div>
+
+    <div class="row gy-4">
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue">
+            <i class="bi bi-code-slash"></i>
+          </div>
+          <h3>Software Development</h3>
+          <p>Custom applications, websites, portals, dashboards and digital business solutions.</p>
+          <a href="/services/web-software/" class="nb-card-link">
+            Learn More <i class="bi bi-arrow-right"></i>
+          </a>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green">
+            <i class="bi bi-headset"></i>
+          </div>
+          <h3>Managed IT Services</h3>
+          <p>Business technology maintenance, device administration and ongoing IT support.</p>
+          <a href="/services/managed-it/" class="nb-card-link">
+            Learn More <i class="bi bi-arrow-right"></i>
+          </a>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-teal">
+            <i class="bi bi-building-gear"></i>
+          </div>
+          <h3>Business IT Setup</h3>
+          <p>Computers, licensing, professional email, networking and workplace technology.</p>
+          <a href="/services/business-it-setup/" class="nb-card-link">
+            Learn More <i class="bi bi-arrow-right"></i>
+          </a>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-navy">
+            <i class="bi bi-cloud"></i>
+          </div>
+          <h3>Cloud Services</h3>
+          <p>Cloud architecture, migration, infrastructure deployment and ongoing support.</p>
+          <a href="/services/cloud-services/" class="nb-card-link">
+            Learn More <i class="bi bi-arrow-right"></i>
+          </a>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue">
+            <i class="bi bi-arrow-repeat"></i>
+          </div>
+          <h3>DevOps &amp; Automation</h3>
+          <p>Software delivery automation, infrastructure automation and business workflow improvements.</p>
+          <a href="/services/devops-automation/" class="nb-card-link">
+            Learn More <i class="bi bi-arrow-right"></i>
+          </a>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green">
+            <i class="bi bi-shield-check"></i>
+          </div>
+          <h3>Cybersecurity</h3>
+          <p>Security assessments, business protection, vulnerability reviews and remediation support.</p>
+          <a href="/services/cybersecurity/" class="nb-card-link">
+            Learn More <i class="bi bi-arrow-right"></i>
+          </a>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-teal">
+            <i class="bi bi-cloud-lock"></i>
+          </div>
+          <h3>Cloud Security</h3>
+          <p>Multi-cloud posture, CNAPP, cloud identity and workload security services.</p>
+          <a href="/services/cloud-security/" class="nb-card-link">
+            Learn More <i class="bi bi-arrow-right"></i>
+          </a>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-navy">
+            <i class="bi bi-database-check"></i>
+          </div>
+          <h3>Backup &amp; Business Continuity</h3>
+          <p>Business information protection, backup solutions and technology recovery planning.</p>
+          <a href="/services/backup-continuity/" class="nb-card-link">
+            Learn More <i class="bi bi-arrow-right"></i>
+          </a>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green">
+            <i class="bi bi-lightbulb"></i>
+          </div>
+          <h3>IT Consulting</h3>
+          <p>Technology assessments, infrastructure planning, procurement advisory and modernization.</p>
+          <a href="/services/it-consulting/" class="nb-card-link">
+            Learn More <i class="bi bi-arrow-right"></i>
+          </a>
+        </article>
+      </div>
+
+    </div>
+
+    <div class="text-center mt-4">
+      <a href="/#services" class="btn btn-outline-success">
+        Explore All Services <i class="bi bi-arrow-right"></i>
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- SOFTWARE PRODUCTS -->
+<section id="product-information" class="nb-section">
+  <div class="container">
+
+    <div class="nb-section-heading">
+      <h2>Software Products &amp; Technology Innovation</h2>
+      <p>Official product information for Nanobricks-developed software and publicly available technology utilities.</p>
+    </div>
+
+    <div class="row gy-4">
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+
+          <div class="nb-product-banner endpoint">
+
+            <div class="nb-product-type">
+              Windows Assessment Software
+              <i class="bi bi-windows"></i>
+            </div>
+
+            <div class="nb-product-name">
+              <i class="bi bi-pc-display"></i>Endpoint360
+            </div>
+
+            <div class="nb-product-caption">
+              Device Health &bull; Security &bull; Compliance
+            </div>
+
+          </div>
+
+          <h3>Nanobricks Endpoint360</h3>
+
+          <p>
+            A read-only Windows endpoint assessment application
+            designed to provide structured visibility into device
+            inventory, system health and security configurations.
+          </p>
+
+          <ul class="nb-checklist">
+            <li>Windows hardware and system inventory</li>
+            <li>Installed software information</li>
+            <li>Security configuration assessment</li>
+            <li>Compliance-related findings</li>
+            <li>Local interactive dashboard and reports</li>
+          </ul>
+
+          <a href="/tools/endpoint360/"
+             class="nb-card-link mt-3"
+             onclick="gtag('event','media_endpoint360_click');">
+            View Official Product Page
+            <i class="bi bi-arrow-right"></i>
+          </a>
+
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+
+          <div class="nb-product-banner threat">
+
+            <div class="nb-product-type">
+              Security Research Utility
+              <i class="bi bi-shield-check"></i>
+            </div>
+
+            <div class="nb-product-name">
+              <i class="bi bi-shield-lock"></i>Threat360
+            </div>
+
+            <div class="nb-product-caption">
+              Vulnerability Information &bull; CVE Research
+            </div>
+
+          </div>
+
+          <h3>Nanobricks Threat360</h3>
+
+          <p>
+            An online security utility supporting the exploration
+            of publicly available vulnerability information
+            and CVE records.
+          </p>
+
+          <ul class="nb-checklist">
+            <li>Public vulnerability information</li>
+            <li>CVE lookup and research</li>
+            <li>Security research assistance</li>
+            <li>Vulnerability awareness</li>
+          </ul>
+
+          <a href="/tools/threat360/"
+             class="nb-card-link mt-3"
+             onclick="gtag('event','media_threat360_click');">
+            View Official Product Page
+            <i class="bi bi-arrow-right"></i>
+          </a>
+
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+
+          <div class="nb-product-banner utilities">
+
+            <div class="nb-product-type">
+              Browser-Based Utilities
+              <i class="bi bi-globe2"></i>
+            </div>
+
+            <div class="nb-product-name">
+              <i class="bi bi-tools"></i>Nanobricks Tools
+            </div>
+
+            <div class="nb-product-caption">
+              Practical Utilities for Everyday Work
+            </div>
+
+          </div>
+
+          <h3>Online Technology Tools</h3>
+
+          <p>
+            Practical online utilities designed to assist with
+            document management, image processing, technology
+            administration and selected security activities.
+          </p>
+
+          <ul class="nb-checklist">
+            <li>PDF tools</li>
+            <li>Image utilities</li>
+            <li>IT and developer tools</li>
+            <li>Cloud security utilities</li>
+            <li>Endpoint assessment resources</li>
+          </ul>
+
+          <a href="/tools/"
+             class="nb-card-link mt-3"
+             onclick="gtag('event','media_tools_click');">
+            Explore the Tools Collection
+            <i class="bi bi-arrow-right"></i>
+          </a>
+
+        </article>
+      </div>
+
+    </div>
+
+    <p class="nb-center-note">
+      Product capabilities, available versions, licensing arrangements
+      and technical limitations are communicated through the
+      individual product pages.
+    </p>
+
+  </div>
+</section>
+
+<!-- COMPANY PUBLICATIONS -->
+<section id="company-updates" class="nb-section alt">
+  <div class="container">
+
+    <div class="nb-section-heading">
+      <h2>Company Publications &amp; Product Resources</h2>
+      <p>Explore available Nanobricks publications, product information and official company resources.</p>
+    </div>
+
+    <div class="row gy-4">
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+
+          <div class="nb-plan-type">Corporate Publication</div>
+
+          <div class="nb-card-icon nb-blue">
             <i class="bi bi-file-earmark-pdf"></i>
           </div>
 
-          <h3>
-            Company Profile
-          </h3>
+          <h3>Company Profile — 2027 Edition</h3>
 
           <p>
-            Download an overview of Nanobricks, our technology services and business focus.
+            A corporate overview reflecting Nanobricks'
+            software and technology positioning, service
+            capabilities and business direction.
           </p>
 
           <a href="/assets/docs/Nanobricks-Company-Profile.pdf"
              target="_blank"
              rel="noopener"
-             class="btn btn-outline-success mt-4">
-
-            Download Profile
-
+             class="nb-card-link">
+            View Publication <i class="bi bi-arrow-up-right"></i>
           </a>
 
-        </div>
-
+        </article>
       </div>
 
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
 
-      <div class="col-lg-4">
+          <div class="nb-plan-type">Software Product</div>
 
-        <div class="resource-card">
-
-          <div class="media-icon">
-            <i class="bi bi-buildings"></i>
+          <div class="nb-card-icon nb-green">
+            <i class="bi bi-pc-display"></i>
           </div>
 
-          <h3>
-            Company Story
-          </h3>
+          <h3>Endpoint360 Product Information</h3>
 
           <p>
-            Learn why Nanobricks exists, what we do and how we approach practical technology problems.
+            Explore Nanobricks' Windows assessment software,
+            supported assessment capabilities and available
+            product resources.
           </p>
 
-          <a href="/company-story/"
-             class="btn btn-outline-success mt-4">
-
-            Read Company Story
-
+          <a href="/tools/endpoint360/" class="nb-card-link">
+            Explore Product <i class="bi bi-arrow-right"></i>
           </a>
 
-        </div>
-
+        </article>
       </div>
 
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
 
-      <div class="col-lg-4">
+          <div class="nb-plan-type">Technology Resource</div>
 
-        <div class="resource-card">
-
-          <div class="media-icon">
-            <i class="bi bi-journal-check"></i>
+          <div class="nb-card-icon nb-teal">
+            <i class="bi bi-grid"></i>
           </div>
 
-          <h3>
-            Case Studies
-          </h3>
+          <h3>Nanobricks Online Tools</h3>
 
           <p>
-            Explore practical examples of technology work delivered by Nanobricks.
+            Discover publicly available utilities for PDF documents,
+            images, developer tasks, IT operations and cloud security.
           </p>
 
-          <a href="/case-studies/"
-             class="btn btn-outline-success mt-4">
-
-            View Case Studies
-
+          <a href="/tools/" class="nb-card-link">
+            Explore Available Tools <i class="bi bi-arrow-right"></i>
           </a>
 
-        </div>
-
+        </article>
       </div>
 
     </div>
 
-  </div>
+    <div class="nb-panel soft mt-4">
 
-</section>
-
-
-<section class="media-section alt">
-
-  <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        How Nanobricks Describes Its Work
-      </h2>
-
-    </div>
-
-    <div class="quote-box">
-
-      “We pay attention to every minute detail to solve the problem.”
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<section class="media-section">
-
-  <div class="container">
-
-    <div class="contact-box">
-
-      <div class="row align-items-center gy-4">
+      <div class="row gy-4 align-items-center">
 
         <div class="col-lg-8">
 
-          <h2>
-            Media, Partnerships & Collaborations
-          </h2>
+          <div class="nb-label">
+            <i class="bi bi-megaphone"></i> Official Communications
+          </div>
 
-          <p>
-
-            For media enquiries, technology collaborations,
-            business partnerships or company information,
-            contact Nanobricks.
-
-          </p>
-
-          <p class="mb-1">
-
-            <strong>Email:</strong>
-            info@nanobricks.in
-
-          </p>
-
-          <p class="mb-1">
-
-            <strong>Location:</strong>
-            Hyderabad, Telangana, India
-
-          </p>
+          <h3>Follow Nanobricks for Company Updates</h3>
 
           <p class="mb-0">
-
-            <strong>Website:</strong>
-            www.nanobricks.in
-
+            Our website and official LinkedIn company page provide
+            information about Nanobricks services, products,
+            publications and relevant company activities.
           </p>
 
         </div>
 
-
         <div class="col-lg-4 text-lg-end">
 
-          <a href="mailto:info@nanobricks.in"
-             class="btn btn-light btn-lg">
-
-            Contact Nanobricks
-
+          <a href="https://www.linkedin.com/company/nanobricks"
+             class="btn btn-success"
+             target="_blank"
+             rel="noopener"
+             onclick="gtag('event','media_company_linkedin_click');">
+            <i class="bi bi-linkedin"></i> Follow on LinkedIn
           </a>
 
         </div>
@@ -1265,213 +1086,758 @@
 
     </div>
 
-  </div>
+    <p class="nb-center-note">
+      The resources above are Nanobricks publications and product
+      references, not independent third-party press coverage.
+    </p>
 
+  </div>
 </section>
 
+<!-- PROJECT EXPERIENCE -->
+<section id="project-resources" class="nb-section">
+  <div class="container">
 
-<section class="media-cta">
+    <div class="nb-section-heading">
+      <h2>Project Experience &amp; Technology Solution References</h2>
+      <p>Explore practical business technology work and clearly identified illustrative solution approaches.</p>
+    </div>
 
+    <div class="row gy-4">
+
+      <div class="col-lg-6">
+        <article class="nb-card">
+
+          <div class="nb-case-label">Business IT Project</div>
+
+          <div class="nb-card-icon nb-blue">
+            <i class="bi bi-building-check"></i>
+          </div>
+
+          <h3>Small Business IT Standardization</h3>
+
+          <p>
+            A practical office IT improvement engagement covering
+            computer standardization, hardware planning, Windows
+            configurations, business file sharing, peripheral setup
+            and website implementation.
+          </p>
+
+          <ul class="nb-checklist">
+            <li>Office technology assessment</li>
+            <li>Computer standardization</li>
+            <li>Shared business information access</li>
+            <li>Printer and scanner configuration</li>
+            <li>Business website implementation</li>
+          </ul>
+
+          <a href="/case-studies/small-business-it-standardization/"
+             class="nb-card-link mt-3">
+            Read Published Case Study <i class="bi bi-arrow-right"></i>
+          </a>
+
+        </article>
+      </div>
+
+      <div class="col-lg-6">
+        <article class="nb-card">
+
+          <div class="nb-case-label blueprint">
+            Illustrative Solution Blueprint
+          </div>
+
+          <div class="nb-card-icon nb-green">
+            <i class="bi bi-signpost-split"></i>
+          </div>
+
+          <h3>Growing Business IT Modernization</h3>
+
+          <p>
+            An illustrative technology planning approach for
+            businesses preparing to modernize infrastructure,
+            introduce professional collaboration systems and
+            improve ongoing IT operations.
+          </p>
+
+          <ul class="nb-checklist">
+            <li>Technology improvement planning</li>
+            <li>Infrastructure modernization</li>
+            <li>Cloud and collaboration adoption</li>
+            <li>Security and backup readiness</li>
+            <li>Ongoing support planning</li>
+          </ul>
+
+          <a href="/case-studies/mid-size-business-it-standardization/"
+             class="nb-card-link mt-3">
+            Explore Solution Blueprint <i class="bi bi-arrow-right"></i>
+          </a>
+
+        </article>
+      </div>
+
+    </div>
+
+    <p class="nb-center-note">
+      Illustrative blueprints demonstrate possible engagement
+      approaches and are not represented as completed customer projects.
+      Additional customer information may require appropriate authorization.
+    </p>
+
+  </div>
+</section>
+
+<!-- PARTNERSHIPS AND COLLABORATIONS -->
+<section id="collaborations" class="nb-section alt">
+  <div class="container">
+
+    <div class="nb-section-heading">
+      <h2>Business Partnerships &amp; Collaborations</h2>
+      <p>Connect with Nanobricks to explore relevant technology, business and institutional opportunities.</p>
+    </div>
+
+    <div class="row gy-4">
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-blue">
+            <i class="bi bi-diagram-3"></i>
+          </div>
+
+          <h3>Technology Collaborations</h3>
+
+          <p>
+            Explore opportunities involving software development,
+            cloud solutions, technology integrations and complementary
+            technical service capabilities.
+          </p>
+
+          <a href="mailto:info@nanobricks.in?subject=Technology%20Collaboration%20Enquiry"
+             class="nb-card-link">
+            Discuss Collaboration <i class="bi bi-arrow-right"></i>
+          </a>
+
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-green">
+            <i class="bi bi-briefcase"></i>
+          </div>
+
+          <h3>Business Partnerships</h3>
+
+          <p>
+            Discuss suitable business opportunities, professional
+            relationships, customer referrals and complementary
+            service delivery arrangements.
+          </p>
+
+          <a href="mailto:info@nanobricks.in?subject=Business%20Partnership%20Enquiry"
+             class="nb-card-link">
+            Discuss Business Opportunities
+            <i class="bi bi-arrow-right"></i>
+          </a>
+
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-teal">
+            <i class="bi bi-cart-check"></i>
+          </div>
+
+          <h3>Technology Suppliers</h3>
+
+          <p>
+            Discuss relevant hardware, software, licensing,
+            infrastructure and technology procurement opportunities.
+          </p>
+
+          <a href="mailto:info@nanobricks.in?subject=Technology%20Supplier%20Enquiry"
+             class="nb-card-link">
+            Connect With Nanobricks
+            <i class="bi bi-arrow-right"></i>
+          </a>
+
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-navy">
+            <i class="bi bi-mortarboard"></i>
+          </div>
+
+          <h3>Academic Collaborations</h3>
+
+          <p>
+            Explore practical learning activities, technical workshops
+            and institutional technology education opportunities
+            through Nanobricks Academy.
+          </p>
+
+          <a href="/academy/" class="nb-card-link">
+            Explore Academy <i class="bi bi-arrow-right"></i>
+          </a>
+
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-blue">
+            <i class="bi bi-mic"></i>
+          </div>
+
+          <h3>Professional &amp; Industry Engagements</h3>
+
+          <p>
+            Discuss technology knowledge-sharing activities,
+            professional events, technical sessions and
+            industry-oriented collaborations.
+          </p>
+
+          <a href="mailto:info@nanobricks.in?subject=Professional%20Engagement%20Enquiry"
+             class="nb-card-link">
+            Submit an Enquiry <i class="bi bi-arrow-right"></i>
+          </a>
+
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-green">
+            <i class="bi bi-newspaper"></i>
+          </div>
+
+          <h3>Media &amp; Editorial Enquiries</h3>
+
+          <p>
+            Contact Nanobricks for accurate company information,
+            product references, corporate communications
+            and relevant editorial enquiries.
+          </p>
+
+          <a href="mailto:info@nanobricks.in?subject=Media%20and%20Press%20Enquiry"
+             class="nb-card-link">
+            Contact Media Relations
+            <i class="bi bi-arrow-right"></i>
+          </a>
+
+        </article>
+      </div>
+
+    </div>
+
+    <p class="nb-center-note">
+      Collaboration categories identify potential opportunities.
+      They do not represent confirmed partnerships, affiliations,
+      sponsorships or formal commercial relationships.
+    </p>
+
+  </div>
+</section>
+
+<!-- ACADEMY -->
+<section class="nb-section">
+  <div class="container">
+
+    <div class="nb-panel gradient">
+
+      <div class="row gy-4 gx-lg-5 align-items-center">
+
+        <div class="col-lg-6">
+
+          <div class="nb-label">
+            <i class="bi bi-mortarboard"></i> Nanobricks Academy
+          </div>
+
+          <h2>Connecting Technology With Practical Learning.</h2>
+
+          <p>
+            Nanobricks Academy is our learning and skill development
+            initiative focused on practical technology education.
+          </p>
+
+          <p>
+            Colleges, educational institutions and organizations
+            can discuss relevant training activities, workshops,
+            practical learning sessions and academic collaboration
+            requirements.
+          </p>
+
+          <div class="d-flex flex-wrap gap-3 mt-4">
+
+            <a href="/academy/"
+               class="btn btn-success"
+               onclick="gtag('event','media_academy_click');">
+              Explore Nanobricks Academy
+              <i class="bi bi-arrow-right"></i>
+            </a>
+
+            <a href="mailto:info@nanobricks.in?subject=Academic%20Collaboration%20Enquiry"
+               class="btn btn-outline-success">
+              Academic Enquiry
+            </a>
+
+          </div>
+
+        </div>
+
+        <div class="col-lg-6">
+
+          <div class="nb-two-grid nb-feature-grid">
+
+            <div class="nb-feature-item">
+              <i class="bi bi-cloud"></i>Cloud Computing
+            </div>
+
+            <div class="nb-feature-item">
+              <i class="bi bi-shield-check"></i>Cybersecurity
+            </div>
+
+            <div class="nb-feature-item">
+              <i class="bi bi-code-slash"></i>Software Development
+            </div>
+
+            <div class="nb-feature-item">
+              <i class="bi bi-git"></i>DevOps
+            </div>
+
+            <div class="nb-feature-item">
+              <i class="bi bi-terminal"></i>Python &amp; Automation
+            </div>
+
+            <div class="nb-feature-item">
+              <i class="bi bi-laptop"></i>Practical Technology Labs
+            </div>
+
+            <div class="nb-feature-item">
+              <i class="bi bi-people"></i>Technical Workshops
+            </div>
+
+            <div class="nb-feature-item">
+              <i class="bi bi-briefcase"></i>Project-Based Learning
+            </div>
+
+          </div>
+
+          <p class="nb-scope-note">
+            Program availability, schedules, learning objectives,
+            eligibility and institutional arrangements are confirmed
+            separately through Nanobricks Academy.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- OFFICIAL CHANNELS -->
+<section id="official-channels" class="nb-section alt">
+  <div class="container">
+
+    <div class="nb-section-heading">
+      <h2>Official Communication Channels</h2>
+      <p>Use the following company channels for accurate Nanobricks information and professional communication.</p>
+    </div>
+
+    <div class="row gy-4">
+
+      <div class="col-lg-3 col-md-6">
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-blue">
+            <i class="bi bi-globe2"></i>
+          </div>
+
+          <h3>Official Website</h3>
+
+          <p>
+            Company information, services, software products,
+            technology tools and business enquiries.
+          </p>
+
+          <a href="https://nanobricks.in/" class="nb-card-link">
+            nanobricks.in <i class="bi bi-arrow-up-right"></i>
+          </a>
+
+        </article>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-teal">
+            <i class="bi bi-linkedin"></i>
+          </div>
+
+          <h3>LinkedIn</h3>
+
+          <p>
+            Company updates, technology information,
+            professional communications and relevant activities.
+          </p>
+
+          <a href="https://www.linkedin.com/company/nanobricks"
+             target="_blank"
+             rel="noopener"
+             class="nb-card-link">
+            Follow Nanobricks <i class="bi bi-arrow-up-right"></i>
+          </a>
+
+        </article>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-green">
+            <i class="bi bi-envelope"></i>
+          </div>
+
+          <h3>Corporate Email</h3>
+
+          <p>
+            Media requests, business opportunities,
+            technology collaborations and corporate enquiries.
+          </p>
+
+          <a href="mailto:info@nanobricks.in" class="nb-card-link">
+            info@nanobricks.in
+            <i class="bi bi-arrow-right"></i>
+          </a>
+
+        </article>
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-navy">
+            <i class="bi bi-whatsapp"></i>
+          </div>
+
+          <h3>Business Contact</h3>
+
+          <p>
+            Initial business discussions and service-related
+            communication through our official contact number.
+          </p>
+
+          <a href="https://wa.me/917995720507?text=Hi%20Nanobricks%2C%20I%20would%20like%20to%20discuss%20a%20business%20requirement."
+             target="_blank"
+             rel="noopener"
+             class="nb-card-link">
+            +91 79957 20507
+            <i class="bi bi-arrow-right"></i>
+          </a>
+
+        </article>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- MEDIA CONTACT -->
+<section id="media-contact" class="nb-section">
+  <div class="container">
+
+    <div class="nb-section-heading">
+      <h2>Contact Nanobricks Media &amp; Corporate Relations</h2>
+      <p>For company information, brand material, editorial requests or collaboration opportunities.</p>
+    </div>
+
+    <div class="row gy-4">
+
+      <div class="col-lg-7">
+        <div class="nb-panel gradient h-100">
+
+          <div class="nb-label">
+            <i class="bi bi-envelope"></i> Corporate Enquiries
+          </div>
+
+          <h2>Connect With Nanobricks.</h2>
+
+          <p>
+            Please include relevant information about your
+            organization, enquiry purpose and requested material
+            when contacting us.
+          </p>
+
+          <div class="nb-panel-item">
+            <i class="bi bi-envelope"></i>
+            <div>
+              <strong>Corporate Email</strong>
+              <p>
+                <a href="mailto:info@nanobricks.in">
+                  info@nanobricks.in
+                </a>
+              </p>
+            </div>
+          </div>
+
+          <div class="nb-panel-item">
+            <i class="bi bi-telephone"></i>
+            <div>
+              <strong>Business Contact</strong>
+              <p>
+                <a href="tel:+917995720507">
+                  +91 79957 20507
+                </a>
+              </p>
+            </div>
+          </div>
+
+          <div class="nb-panel-item">
+            <i class="bi bi-geo-alt"></i>
+            <div>
+              <strong>Location</strong>
+              <p>Hyderabad, Telangana, India</p>
+            </div>
+          </div>
+
+          <div class="d-flex flex-wrap gap-3 mt-4">
+
+            <a href="mailto:info@nanobricks.in?subject=Nanobricks%20Media%20and%20Corporate%20Enquiry"
+               class="btn btn-success"
+               onclick="gtag('event','media_email_enquiry');">
+              <i class="bi bi-envelope"></i> Send Media Enquiry
+            </a>
+
+            <a href="/#enquiry" class="btn btn-outline-success">
+              Business Enquiry
+            </a>
+
+          </div>
+
+        </div>
+      </div>
+
+      <div class="col-lg-5">
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-teal">
+            <i class="bi bi-clipboard-check"></i>
+          </div>
+
+          <h3>What to Include in Your Enquiry</h3>
+
+          <p>
+            Providing the following information helps us
+            understand your request more effectively.
+          </p>
+
+          <ul class="nb-checklist">
+            <li>Your name and organization</li>
+            <li>Professional contact information</li>
+            <li>Purpose of the enquiry</li>
+            <li>Requested company or product information</li>
+            <li>Publication, event or collaboration details</li>
+            <li>Relevant timelines and requirements</li>
+          </ul>
+
+          <p class="nb-scope-note">
+            Requests are reviewed individually. Availability of
+            additional information, interviews, participation
+            and collaboration arrangements is subject to confirmation.
+          </p>
+
+        </article>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- MEDIA FAQ -->
+<section id="faq" class="nb-section alt">
+  <div class="container">
+
+    <div class="nb-section-heading">
+      <h2>Media &amp; Corporate Information FAQs</h2>
+      <p>Common questions about Nanobricks company resources and corporate communications.</p>
+    </div>
+
+    <div class="nb-faq">
+
+      <details>
+        <summary>Where can I download the official Nanobricks company profile?</summary>
+        <div class="nb-faq-answer">
+          <p>The Company Profile 2027 is available in the Media Kit section of this page. You can view the document online or download the PDF for reference.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Can I download the Nanobricks logo?</summary>
+        <div class="nb-faq-answer">
+          <p>Yes. The official website logo is available as a PNG image in the Media Kit section. Commercial use, co-branding and promotional collaborations require appropriate approval.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Where can I find official Nanobricks company information?</summary>
+        <div class="nb-faq-answer">
+          <p>Official company information is available on our website, Company Story page, Company Profile and LinkedIn company page.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Where can I find information about Nanobricks software products?</summary>
+        <div class="nb-faq-answer">
+          <p>Visit the individual product pages for Endpoint360 and Threat360, or explore our complete online tools collection at nanobricks.in/tools/.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Does Nanobricks collaborate with other technology businesses?</summary>
+        <div class="nb-faq-answer">
+          <p>Nanobricks welcomes relevant technology and business collaboration enquiries. Opportunities and commercial arrangements are evaluated individually.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Can colleges and institutions contact Nanobricks for technical workshops?</summary>
+        <div class="nb-faq-answer">
+          <p>Yes. Institutions can discuss training, practical learning and technical workshop requirements through Nanobricks Academy or our official corporate email.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Can I request additional corporate material or product screenshots?</summary>
+        <div class="nb-faq-answer">
+          <p>Yes. Contact info@nanobricks.in with details of the requested material and its intended use. Availability and applicable permissions will be confirmed individually.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>How do I contact Nanobricks for media or editorial enquiries?</summary>
+        <div class="nb-faq-answer">
+          <p>Send your request to info@nanobricks.in with information about your organization, publication, enquiry purpose and expected timeline.</p>
+        </div>
+      </details>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="nb-final-cta">
   <div class="container text-center">
 
-    <h2>
-      Learn More About Nanobricks
-    </h2>
+    <h2>Discover Nanobricks. Explore New Opportunities.</h2>
 
     <p>
-      Explore our company story, technology services and practical work.
+      Learn more about our software products, technology services
+      and company direction, or connect with us to discuss a
+      relevant business, media or collaboration opportunity.
     </p>
 
     <div class="d-flex justify-content-center flex-wrap gap-3 mt-4">
 
       <a href="/company-story/"
-         class="btn btn-light btn-lg">
-
-        Company Story
-
+         class="btn btn-light"
+         onclick="gtag('event','media_final_company_story');">
+        Read Our Company Story <i class="bi bi-arrow-right"></i>
       </a>
 
-      <a href="/#services"
-         class="btn btn-outline-light btn-lg">
+      <a href="/assets/docs/Nanobricks-Company-Profile.pdf"
+         class="btn btn-outline-light"
+         target="_blank"
+         rel="noopener"
+         onclick="gtag('event','media_final_profile_click');">
+        <i class="bi bi-file-earmark-pdf"></i> Company Profile
+      </a>
 
-        Explore Services
-
+      <a href="mailto:info@nanobricks.in?subject=Nanobricks%20Corporate%20Enquiry"
+         class="btn btn-outline-light">
+        <i class="bi bi-envelope"></i> Contact Nanobricks
       </a>
 
     </div>
 
   </div>
-
 </section>
-
 
 </main>
 
-
-<footer id="footer"
-        class="footer-premium">
-
+<!-- Shared footer fallback -->
+<footer id="footer" class="bg-dark text-white py-4">
   <div class="container">
 
-    <div class="row gy-4 align-items-start">
+    <div class="row gy-3">
 
-      <div class="col-lg-4 col-md-6">
-
-        <a href="/"
-           class="footer-brand">
-
-          <img src="/assets/img/nano-log.png"
-               alt="Nanobricks"
-               class="footer-logo">
-
-          <span>
-            Nanobricks
-          </span>
-
-        </a>
-
-        <p class="footer-description">
-
-          Practical technology services for growing businesses across
-          Managed IT, Cloud, Cybersecurity, DevOps and Software Solutions.
-
-        </p>
-
-        <div class="footer-social">
-
-          <a href="https://www.linkedin.com/company/nanobricks"
-             target="_blank"
-             rel="noopener"
-             aria-label="Nanobricks LinkedIn">
-
-            <i class="bi bi-linkedin"></i>
-
-          </a>
-
-        </div>
-
+      <div class="col-md-6">
+        <strong>Nanobricks</strong>
+        <div>Software &amp; Technology Solutions</div>
+        <div>Hyderabad, Telangana, India</div>
+        <div>We pay attention to every minute detail to solve the problem.</div>
       </div>
 
+      <div class="col-md-6">
+        <a class="text-white" href="mailto:info@nanobricks.in">
+          info@nanobricks.in
+        </a><br>
 
-      <div class="col-lg-5 col-md-6">
+        <a class="text-white" href="tel:+917995720507">
+          +91 79957 20507
+        </a><br>
 
-        <h4 class="footer-heading">
-          Explore
-        </h4>
-
-        <div class="footer-links-grid">
-
-          <a href="/#services">Services</a>
-          <a href="/case-studies/">Case Studies</a>
-
-          <a href="/tools/">Tools</a>
-          <a href="/academy/">Academy</a>
-
-          <a href="/company-story/">Company Story</a>
-          <a href="/media/">Media & Press</a>
-
-          <a href="/#it-assessment">IT Assessment</a>
-          <a href="/#contact">Contact</a>
-
-          <a href="/privacy-policy/">Privacy Policy</a>
-          <a href="/terms/">Terms of Use</a>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-3 col-md-12">
-
-        <h4 class="footer-heading">
-          Contact
-        </h4>
-
-        <div class="footer-contact-item">
-
-          <i class="bi bi-geo-alt"></i>
-
-          <span>
-            Hyderabad, Telangana, India
-          </span>
-
-        </div>
-
-        <div class="footer-contact-item">
-
-          <i class="bi bi-telephone"></i>
-
-          <a href="tel:+917995720507">
-            +91 79957 20507
-          </a>
-
-        </div>
-
-        <div class="footer-contact-item">
-
-          <i class="bi bi-envelope"></i>
-
-          <a href="mailto:info@nanobricks.in">
-            info@nanobricks.in
-          </a>
-
-        </div>
-
-        <a href="https://wa.me/917995720507?text=Hi%20I%20would%20like%20to%20know%20more%20about%20Nanobricks"
-           class="footer-whatsapp"
-           target="_blank"
-           rel="noopener">
-
-          <i class="bi bi-whatsapp"></i>
-          WhatsApp
-
-        </a>
-
+        <a class="text-white" href="/privacy-policy/">Privacy Policy</a> |
+        <a class="text-white" href="/terms/">Terms of Use</a>
       </div>
 
     </div>
 
+    <hr>
 
-    <div class="footer-bottom">
-
-      <span>
-        © 2026 Nanobricks. All Rights Reserved.
-      </span>
-
-      <span>
-        Media & Press • Hyderabad, India
-      </span>
-
-    </div>
+    <small>&copy; Nanobricks. All Rights Reserved.</small>
 
   </div>
-
 </footer>
 
+<!-- Floating contact controls -->
+<div class="nb-floating-contact">
 
-<a href="https://wa.me/917995720507?text=Hi%20I%20would%20like%20to%20know%20more%20about%20Nanobricks"
-   class="whatsapp-float"
-   target="_blank"
-   rel="noopener">
+  <a href="tel:+917995720507" class="nb-call">
+    <i class="bi bi-telephone"></i>Call
+  </a>
 
-  <i class="bi bi-whatsapp"></i>
+  <a href="https://wa.me/917995720507?text=Hi%20Nanobricks%2C%20I%20would%20like%20to%20know%20more%20about%20your%20company."
+     class="nb-whatsapp"
+     target="_blank"
+     rel="noopener"
+     onclick="gtag('event','whatsapp_click',{service:'media_press'});">
+    <i class="bi bi-whatsapp"></i>WhatsApp
+  </a>
 
-</a>
-
+</div>
 
 <a href="#"
-   class="back-to-top d-flex align-items-center justify-content-center">
-
+   class="back-to-top d-flex align-items-center justify-content-center"
+   aria-label="Back to top">
   <i class="bi bi-arrow-up-short"></i>
-
 </a>
 
-
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-
 <script src="/assets/js/main.js"></script>
 
-
 </body>
-
 </html>
