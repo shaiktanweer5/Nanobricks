@@ -3,7 +3,7 @@
 
   /* ========================================================
      NANOBRICKS SHARED WEBSITE ENGINE
-     Version: 2.1.0
+     Version: 2.1.1
 
      - Centralized website navigation
      - Software-first service positioning
@@ -1078,7 +1078,7 @@
     "nanobricks-shared-footer-script";
 
   script.src =
-    "/assets/js/footer.js?v=1.1.0";
+    "/assets/js/footer.js?v=1.1.1";
 
   script.async = true;
 

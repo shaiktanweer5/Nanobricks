@@ -3,7 +3,7 @@
 
   /* ========================================================
      NANOBRICKS SHARED CORPORATE FOOTER
-     Version: 1.1.0
+     Version: 1.1.1
 
      - Centralized corporate footer
      - Software-first business positioning
@@ -37,7 +37,7 @@
 
     logo: "/assets/img/nano-log.png",
 
-    website: "https://nanobricks.in/",
+    website: "https://www.nanobricks.in/",
 
     email: "info@nanobricks.in",
 
@@ -827,5 +827,5 @@
 
 /* ==========================================================
    END OF NANOBRICKS SHARED CORPORATE FOOTER
-   Version: 1.1.0
+   Version: 1.1.1
    ========================================================== */
