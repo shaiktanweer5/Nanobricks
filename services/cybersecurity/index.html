@@ -1,1627 +1,988 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#102638">
 
-  <title>Cybersecurity Services | Nanobricks</title>
+  <title>Cybersecurity Services & Security Assessments in Hyderabad | Nanobricks</title>
+  <meta name="description" content="Nanobricks provides cybersecurity consulting, security assessments, vulnerability management, endpoint protection, firewall security, data protection, security hardening and ongoing security support.">
+  <link rel="canonical" href="https://nanobricks.in/services/cybersecurity/">
 
-  <meta name="description"
-        content="Nanobricks provides cybersecurity services including security assessments, IAM review, vulnerability review, endpoint security, network security, security hardening, backup readiness and remediation support.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Cybersecurity Services | Nanobricks">
+  <meta property="og:description" content="Identify business security risks, strengthen technology controls and implement practical cybersecurity improvements with Nanobricks.">
+  <meta property="og:url" content="https://nanobricks.in/services/cybersecurity/">
+  <meta property="og:image" content="https://nanobricks.in/assets/img/nano-log.png">
 
-  <link rel="canonical"
-        href="https://www.nanobricks.in/services/cybersecurity/">
+  <link rel="icon" href="/assets/img/nano-log.png">
+  <link rel="apple-touch-icon" href="/assets/img/nano-log.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <meta property="og:title"
-        content="Cybersecurity Services | Nanobricks">
-
-  <meta property="og:description"
-        content="Practical cybersecurity assessments, vulnerability review, endpoint security, IAM, hardening and remediation support for growing businesses.">
-
-  <meta property="og:type"
-        content="website">
-
-  <meta property="og:url"
-        content="https://www.nanobricks.in/services/cybersecurity/">
-
-  <link href="/assets/img/nano-log.png" rel="icon">
-  <link href="/assets/img/nano-log.png" rel="apple-touch-icon">
-
-  <link
-    href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,600,600i,700,700i"
-    rel="stylesheet">
-
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-    rel="stylesheet">
-
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
-    rel="stylesheet">
-
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
   <link href="/assets/css/style.css" rel="stylesheet">
+  <link href="/assets/css/services.css?v=1.0.0" rel="stylesheet">
 
-  <style>
-    .service-hero {
-      margin-top: 72px;
-      padding: 100px 0 80px;
-      background: linear-gradient(135deg,#f8fbf8,#f3f8ff);
-      border-bottom: 1px solid #e7ece9;
-    }
-
-    .service-hero h1 {
-      font-size: 48px;
-      font-weight: 700;
-      color: #25372b;
-      margin-bottom: 18px;
-    }
-
-    .service-hero p {
-      font-size: 20px;
-      color: #647168;
-      line-height: 1.7;
-      max-width: 820px;
-    }
-
-    .service-label {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      color: #2fa93a;
-      font-weight: 700;
-      text-transform: uppercase;
-      font-size: 14px;
-      margin-bottom: 18px;
-    }
-
-    .hero-icon {
-      width: 180px;
-      height: 180px;
-      margin: auto;
-      background: #ffffff;
-      border-radius: 30px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 18px 60px rgba(0,0,0,.08);
-    }
-
-    .hero-icon i {
-      font-size: 75px;
-      color: #33bc3b;
-    }
-
-    .service-section {
-      padding: 80px 0;
-    }
-
-    .service-section.alt {
-      background: #f8faf9;
-    }
-
-    .service-card,
-    .related-card {
-      background: #ffffff;
-      border: 1px solid #e6ece7;
-      border-radius: 14px;
-      padding: 30px;
-      height: 100%;
-      box-shadow: 0 8px 28px rgba(0,0,0,.04);
-      transition: .25s ease;
-    }
-
-    .service-card:hover,
-    .related-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 16px 35px rgba(0,0,0,.07);
-    }
-
-    .service-icon {
-      width: 52px;
-      height: 52px;
-      border-radius: 12px;
-      background: #eff9f0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 20px;
-    }
-
-    .service-icon i {
-      color: #2fa93a;
-      font-size: 26px;
-    }
-
-    .service-card h3,
-    .related-card h3 {
-      color: #25372b;
-      font-size: 20px;
-      font-weight: 700;
-      margin-bottom: 12px;
-    }
-
-    .service-card p,
-    .related-card p {
-      color: #647168;
-      line-height: 1.7;
-      margin-bottom: 0;
-    }
-
-    .check-list {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-    }
-
-    .check-list li {
-      position: relative;
-      padding-left: 30px;
-      margin-bottom: 14px;
-      color: #647168;
-      line-height: 1.6;
-    }
-
-    .check-list li::before {
-      content: "✓";
-      position: absolute;
-      left: 0;
-      color: #2fa93a;
-      font-weight: 700;
-    }
-
-    .process-card {
-      background: #ffffff;
-      border: 1px solid #e6ece7;
-      border-radius: 14px;
-      padding: 28px;
-      height: 100%;
-      text-align: center;
-    }
-
-    .process-card span {
-      color: #33bc3b;
-      font-weight: 700;
-    }
-
-    .process-card h3 {
-      margin-top: 10px;
-      font-size: 20px;
-      font-weight: 700;
-      color: #25372b;
-    }
-
-    .process-card p {
-      color: #647168;
-      line-height: 1.7;
-      margin-bottom: 0;
-    }
-
-    .security-focus-box {
-      background: #ffffff;
-      border: 1px solid #e6ece7;
-      border-radius: 18px;
-      padding: 38px;
-      box-shadow: 0 12px 36px rgba(0,0,0,.05);
-    }
-
-    .security-focus-box h2 {
-      color: #25372b;
-      font-weight: 700;
-    }
-
-    .security-focus-box p {
-      color: #647168;
-      line-height: 1.75;
-    }
-
-    .security-highlight {
-      background: #f8faf9;
-      border: 1px solid #e6ece7;
-      border-radius: 14px;
-      padding: 26px;
-    }
-
-    .security-highlight h4 {
-      color: #25372b;
-      font-weight: 700;
-      font-size: 18px;
-      margin-bottom: 18px;
-    }
-
-    .security-highlight p {
-      color: #5e6d63;
-      margin-bottom: 11px;
-    }
-
-    .security-highlight i {
-      color: #33bc3b;
-      margin-right: 8px;
-    }
-
-    .faq-section .service-card {
-      height: auto;
-      margin-bottom: 16px;
-    }
-
-    .faq-section .service-card:hover {
-      transform: none;
-    }
-
-    .service-cta {
-      background: #1f6f2b;
-      color: #ffffff;
-      padding: 80px 0;
-    }
-
-    .service-cta h2 {
-      color: #ffffff;
-      font-weight: 700;
-    }
-
-    .service-cta p {
-      color: rgba(255,255,255,.88);
-      font-size: 18px;
-    }
-
-    /* PREMIUM FOOTER */
-
-    .footer-premium {
-      background: #0d1726;
-      color: #cbd5e1;
-      padding: 46px 0 18px;
-    }
-
-    .footer-brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-      color: #ffffff;
-      text-decoration: none;
-      margin-bottom: 16px;
-    }
-
-    .footer-logo {
-      width: 42px;
-      height: 42px;
-      object-fit: contain;
-      background: #ffffff;
-      border-radius: 10px;
-      padding: 5px;
-    }
-
-    .footer-brand span {
-      font-family: "Raleway", sans-serif;
-      font-size: 23px;
-      font-weight: 700;
-    }
-
-    .footer-description {
-      max-width: 340px;
-      color: #94a3b8;
-      line-height: 1.7;
-      font-size: 14px;
-      margin-bottom: 18px;
-    }
-
-    .footer-social a {
-      width: 36px;
-      height: 36px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      border: 1px solid rgba(255,255,255,.10);
-      background: rgba(255,255,255,.04);
-      color: #e2e8f0;
-      border-radius: 9px;
-      text-decoration: none;
-    }
-
-    .footer-social a:hover {
-      background: #1f6f2b;
-      border-color: #1f6f2b;
-      color: #ffffff;
-    }
-
-    .footer-heading {
-      color: #ffffff;
-      font-size: 15px;
-      font-weight: 700;
-      margin: 4px 0 17px;
-    }
-
-    .footer-links-grid {
-      display: grid;
-      grid-template-columns: repeat(2,minmax(0,1fr));
-      gap: 10px 24px;
-    }
-
-    .footer-links-grid a,
-    .footer-contact-item a {
-      color: #aeb9c8;
-      text-decoration: none;
-      font-size: 14px;
-    }
-
-    .footer-links-grid a:hover,
-    .footer-contact-item a:hover {
-      color: #ffffff;
-    }
-
-    .footer-contact-item {
-      display: flex;
-      gap: 10px;
-      color: #aeb9c8;
-      font-size: 14px;
-      margin-bottom: 12px;
-    }
-
-    .footer-contact-item i {
-      color: #49c354;
-    }
-
-    .footer-whatsapp {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      margin-top: 5px;
-      padding: 8px 13px;
-      border-radius: 9px;
-      border: 1px solid rgba(73,195,84,.35);
-      background: rgba(73,195,84,.08);
-      color: #67d970;
-      text-decoration: none;
-      font-size: 13px;
-      font-weight: 600;
-    }
-
-    .footer-whatsapp:hover {
-      background: #25D366;
-      color: #ffffff;
-    }
-
-    .footer-bottom {
-      margin-top: 34px;
-      padding-top: 17px;
-      border-top: 1px solid rgba(255,255,255,.08);
-      display: flex;
-      justify-content: space-between;
-      gap: 16px;
-      color: #718096;
-      font-size: 12.5px;
-    }
-
-    @media(max-width:768px) {
-      .service-hero h1 {
-        font-size: 34px;
-      }
-
-      .service-hero p {
-        font-size: 17px;
-      }
-
-      .hero-icon {
-        width: 140px;
-        height: 140px;
-      }
-
-      .footer-links-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-
-      .footer-bottom {
-        flex-direction: column;
-      }
-    }
-  </style>
-
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-MSKW1ESHK7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-MSKW1ESHK7');
+  </script>
 </head>
 
-<body>
+<body class="nb-service-page">
 
-<header id="header"
-        class="fixed-top d-flex align-items-center">
-
-  <div class="container d-flex align-items-center justify-content-between">
-
-    <div class="logo">
-      <a href="/">
-        <img src="/assets/img/nano-log.png"
-             alt="Nanobricks"
-             height="40">
-      </a>
-    </div>
-
-    <nav id="navbar" class="navbar">
-
-      <ul>
-
-        <li>
-          <a href="/">Home</a>
-        </li>
-
-        <li class="dropdown">
-
-          <a class="active" href="/#services">
-            <span>Services</span>
-            <i class="bi bi-chevron-down"></i>
-          </a>
-
-          <ul>
-
-            <li>
-              <a href="/services/managed-it/">
-                Managed IT & AMC
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/business-it-setup/">
-                Business IT Setup
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/cloud-services/">
-                Cloud Services
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/cloud-security/">
-                Cloud Security
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/devops-automation/">
-                DevOps & Automation
-              </a>
-            </li>
-
-            <li>
-              <a class="active"
-                 href="/services/cybersecurity/">
-                Cybersecurity
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/web-software/">
-                Web & Software
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/backup-continuity/">
-                Backup & Continuity
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/it-consulting/">
-                IT Consulting
-              </a>
-            </li>
-
-          </ul>
-
-        </li>
-
-        <li class="dropdown">
-
-          <a href="/tools/">
-            <span>Tools</span>
-            <i class="bi bi-chevron-down"></i>
-          </a>
-
-          <ul>
-
-            <li>
-              <a href="/tools/">All Tools</a>
-            </li>
-
-            <li>
-              <a href="/tools/endpoint-assessment/">
-                Endpoint Assessment
-              </a>
-            </li>
-
-            <li>
-              <a href="/tools/pdf/">
-                PDF Tools
-              </a>
-            </li>
-
-          </ul>
-
-        </li>
-
-        <li class="dropdown">
-
-          <a href="/case-studies/">
-            <span>Case Studies</span>
-            <i class="bi bi-chevron-down"></i>
-          </a>
-
-          <ul>
-
-            <li>
-              <a href="/case-studies/">
-                All Case Studies
-              </a>
-            </li>
-
-            <li>
-              <a href="/case-studies/small-business-it-standardization/">
-                Small Business IT Standardization
-              </a>
-            </li>
-
-            <li>
-              <a href="/case-studies/mid-size-business-it-standardization/">
-                Growing Business IT Modernization
-              </a>
-            </li>
-
-          </ul>
-
-        </li>
-
-        <li>
-          <a href="/#about">About</a>
-        </li>
-
-        <li>
-          <a href="/company-story/">Company Story</a>
-        </li>
-
-        <li>
-          <a href="/academy/">Academy</a>
-        </li>
-
-        <li>
-          <a href="/#contact">Contact</a>
-        </li>
-
-        <li>
-          <a class="getstarted"
-             href="/#it-assessment">
-            Request IT Assessment
-          </a>
-        </li>
-
-      </ul>
-
-      <i class="bi bi-list mobile-nav-toggle"></i>
-
+<!-- Shared header fallback -->
+<header id="header" class="fixed-top">
+  <div class="container d-flex flex-wrap align-items-center justify-content-between py-2">
+    <a href="/" class="d-flex align-items-center gap-2">
+      <img src="/assets/img/nano-log.png" alt="Nanobricks" width="46">
+      <strong>Nanobricks</strong>
+    </a>
+    <nav aria-label="Main navigation" class="d-flex flex-wrap gap-3">
+      <a href="/">Home</a>
+      <a href="/#services">Services</a>
+      <a href="/tools/">Tools</a>
+      <a href="/case-studies/">Case Studies</a>
+      <a href="/academy/">Academy</a>
+      <a href="/#contact">Contact</a>
     </nav>
-
   </div>
-
 </header>
 
+<main id="nb-main">
 
-<section class="service-hero">
-
+<!-- HERO -->
+<section class="nb-hero">
   <div class="container">
+    <nav class="nb-breadcrumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      <i class="bi bi-chevron-right"></i>
+      <a href="/#services">Services</a>
+      <i class="bi bi-chevron-right"></i>
+      <span aria-current="page">Cybersecurity</span>
+    </nav>
 
-    <div class="row align-items-center gy-4">
-
-      <div class="col-lg-8">
-
-        <div class="service-label">
-          <i class="bi bi-shield-lock"></i>
-          Nanobricks Technology Services
+    <div class="row gy-4 gx-lg-5 align-items-center">
+      <div class="col-lg-6 nb-hero-content">
+        <div class="nb-label">
+          <i class="bi bi-shield-check"></i> Nanobricks Cybersecurity
         </div>
-
-        <h1>
-          Cybersecurity Services
-        </h1>
-
-        <p>
-          Identify security risks, strengthen access controls,
-          improve endpoint and infrastructure security,
-          prioritize vulnerabilities and implement practical remediation.
+        <h1>Protect your business.<span>Strengthen your security.</span></h1>
+        <p class="nb-hero-description">
+          Protect your people, devices, applications and business information
+          through practical cybersecurity solutions. Nanobricks helps identify
+          security risks, strengthen technology controls and implement
+          meaningful security improvements.
         </p>
 
-        <div class="d-flex flex-wrap gap-3 mt-4">
-
-          <a href="/#it-assessment"
-             class="btn btn-success btn-lg">
-            Request Security Assessment
+        <div class="nb-hero-buttons">
+          <a href="/it-assessment/" class="btn btn-success" onclick="gtag('event','cybersecurity_assessment_click');">
+            Request Security Assessment <i class="bi bi-arrow-right"></i>
           </a>
-
-          <a href="#cybersecurity-services"
-             class="btn btn-outline-dark btn-lg">
-            Explore Cybersecurity Services
-          </a>
-
+          <a href="#cybersecurity-services" class="btn btn-outline-dark">Explore Our Services</a>
         </div>
 
-      </div>
-
-      <div class="col-lg-4 text-center">
-
-        <div class="hero-icon">
-          <i class="bi bi-shield-lock"></i>
+        <div class="nb-hero-notes">
+          <span><i class="bi bi-check-circle"></i> Risk-Based Security</span>
+          <span><i class="bi bi-check-circle"></i> Practical Remediation</span>
+          <span><i class="bi bi-check-circle"></i> Ongoing Improvement</span>
         </div>
-
       </div>
 
+      <div class="col-lg-6 nb-hero-visual-column">
+        <div class="nb-hero-visual">
+          <div class="nb-visual-brand">
+            <img src="/assets/img/nano-log.png" alt="Nanobricks logo">
+            <div>
+              <strong>NANOBRICKS</strong>
+              <span>Cybersecurity Services</span>
+            </div>
+          </div>
+
+          <div class="nb-visual-grid">
+            <div class="nb-visual-tile nb-blue">
+              <i class="bi bi-search"></i>
+              <h3>Security Assessment</h3>
+              <p>Identify risks, weaknesses and configuration gaps.</p>
+            </div>
+            <div class="nb-visual-tile nb-green">
+              <i class="bi bi-shield-check"></i>
+              <h3>Business Protection</h3>
+              <p>Endpoint, network and information security controls.</p>
+            </div>
+            <div class="nb-visual-tile nb-teal">
+              <i class="bi bi-person-lock"></i>
+              <h3>Identity &amp; Access</h3>
+              <p>Stronger authentication and appropriate permissions.</p>
+            </div>
+            <div class="nb-visual-tile nb-navy">
+              <i class="bi bi-arrow-repeat"></i>
+              <h3>Security Improvement</h3>
+              <p>Prioritized remediation and periodic security reviews.</p>
+            </div>
+          </div>
+
+          <div class="nb-visual-caption">Identify. Assess. Protect. Improve. Review.</div>
+        </div>
+      </div>
     </div>
-
   </div>
-
 </section>
 
-
-<main>
-
-
-<section class="service-section">
-
+<!-- CYBERSECURITY SERVICES -->
+<section id="cybersecurity-services" class="nb-section alt">
   <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        Cybersecurity Built Around Real Business Risks
-      </h2>
-
-      <p>
-        Practical security improvements for users, systems, infrastructure and cloud environments.
-      </p>
-
+    <div class="nb-section-heading">
+      <h2>Cybersecurity Solutions for Your Business</h2>
+      <p>Protect your business technology through practical assessments, appropriate security solutions and ongoing improvements.</p>
     </div>
 
     <div class="row gy-4">
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-clipboard-check"></i></div>
+          <h3>Cybersecurity Assessment &amp; Consulting</h3>
+          <p>Understand your current security environment and identify practical improvement priorities.</p>
+          <ul class="nb-checklist">
+            <li>Business security risk assessment</li>
+            <li>Security control and configuration reviews</li>
+            <li>Technology exposure assessment</li>
+            <li>Prioritized security recommendations</li>
+          </ul>
+        </article>
+      </div>
 
-      <div class="col-lg-4">
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-bug"></i></div>
+          <h3>Vulnerability Management</h3>
+          <p>Identify and prioritize vulnerabilities affecting supported systems, applications and infrastructure.</p>
+          <ul class="nb-checklist">
+            <li>Authorized vulnerability assessments</li>
+            <li>CVE and exposure analysis</li>
+            <li>Risk-based remediation prioritization</li>
+            <li>Remediation tracking and verification</li>
+          </ul>
+        </article>
+      </div>
 
-        <div class="service-card">
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-teal"><i class="bi bi-shield-lock"></i></div>
+          <h3>VAPT Services</h3>
+          <p>Evaluate security weaknesses through separately scoped vulnerability assessment and penetration testing engagements.</p>
+          <ul class="nb-checklist">
+            <li>Web application security assessment</li>
+            <li>Authorized infrastructure testing</li>
+            <li>Security findings and technical reports</li>
+            <li>Remediation guidance and agreed retesting</li>
+          </ul>
+          <p class="nb-scope-note">Testing requires written authorization, agreed scope and confirmed delivery capability.</p>
+        </article>
+      </div>
 
-          <div class="service-icon">
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-navy"><i class="bi bi-pc-display"></i></div>
+          <h3>Endpoint Security &amp; Antivirus</h3>
+          <p>Improve protection for business laptops, desktops and supported endpoint environments.</p>
+          <ul class="nb-checklist">
+            <li>Antivirus solution selection</li>
+            <li>Endpoint protection configuration</li>
+            <li>EDR implementation assistance</li>
+            <li>Device security and update reviews</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-hdd-network"></i></div>
+          <h3>Firewall &amp; Network Security</h3>
+          <p>Strengthen business network security through appropriate connectivity and access controls.</p>
+          <ul class="nb-checklist">
+            <li>Firewall solution planning</li>
+            <li>Firewall configuration and rule reviews</li>
+            <li>Network segmentation guidance</li>
+            <li>Network exposure assessment</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-person-lock"></i></div>
+          <h3>Identity &amp; Access Management</h3>
+          <p>Improve authentication and reduce unnecessary access to business systems and information.</p>
+          <ul class="nb-checklist">
+            <li>User and administrator access reviews</li>
+            <li>Multi-factor authentication</li>
+            <li>Role-based access controls</li>
+            <li>Least-privilege configuration</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-teal"><i class="bi bi-file-earmark-lock"></i></div>
+          <h3>Data Protection &amp; DLP</h3>
+          <p>Identify appropriate controls to help protect sensitive business information against unauthorized access and disclosure.</p>
+          <ul class="nb-checklist">
+            <li>Data protection requirement assessment</li>
+            <li>Data Loss Prevention solution planning</li>
+            <li>File access and sharing controls</li>
+            <li>Encryption and data protection guidance</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-navy"><i class="bi bi-envelope-check"></i></div>
+          <h3>Email &amp; Phishing Protection</h3>
+          <p>Strengthen business email security and reduce exposure to common email-based threats.</p>
+          <ul class="nb-checklist">
+            <li>Business email security reviews</li>
+            <li>SPF, DKIM and DMARC configuration</li>
+            <li>Anti-spam and phishing protection</li>
+            <li>Mailbox access and MFA reviews</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-lock"></i></div>
+          <h3>Security Hardening</h3>
+          <p>Improve supported operating systems, applications and infrastructure configurations.</p>
+          <ul class="nb-checklist">
+            <li>Operating system security baselines</li>
+            <li>Unnecessary service and access reviews</li>
+            <li>Patch and update configuration</li>
+            <li>Approved security configuration changes</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-journal-check"></i></div>
+          <h3>Compliance Readiness</h3>
+          <p>Review available security controls and evidence against selected security requirements.</p>
+          <ul class="nb-checklist">
+            <li>Security control gap assessments</li>
+            <li>CIS and NIST-aligned reviews</li>
+            <li>ISO 27001 readiness assistance</li>
+            <li>Evidence and remediation planning</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-teal"><i class="bi bi-database-check"></i></div>
+          <h3>Backup &amp; Recovery Security</h3>
+          <p>Evaluate whether important business information has suitable protection and recovery arrangements.</p>
+          <ul class="nb-checklist">
+            <li>Backup coverage assessment</li>
+            <li>Backup access security reviews</li>
+            <li>Recovery-readiness checks</li>
+            <li>Ransomware resilience recommendations</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-people"></i></div>
+          <h3>Security Awareness &amp; Training</h3>
+          <p>Help employees understand common cybersecurity risks and safer everyday technology practices.</p>
+          <ul class="nb-checklist">
+            <li>Phishing and social engineering awareness</li>
+            <li>Password and MFA guidance</li>
+            <li>Safe information-handling practices</li>
+            <li>Employee cybersecurity sessions</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECURITY MODEL -->
+<section class="nb-section">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Cybersecurity Built Around Real Business Risks</h2>
+      <p>Effective security is more than installing antivirus or running a vulnerability scanner. People, devices, applications and infrastructure need to work together.</p>
+    </div>
+
+    <div class="row gy-4 align-items-center">
+      <div class="col-lg-6">
+        <div class="nb-panel gradient">
+          <h2>Focus on the security gaps that matter.</h2>
+          <p>Understand your existing controls, identify meaningful weaknesses and prioritize improvements according to business impact.</p>
+
+          <div class="nb-panel-item">
             <i class="bi bi-search"></i>
+            <div><strong>Identify Security Risks</strong><p>Review technology configurations, access permissions, vulnerabilities and business exposure.</p></div>
           </div>
 
-          <h3>
-            Identify Risks
-          </h3>
-
-          <p>
-            Review access, controls, exposure and configuration weaknesses that may increase business risk.
-          </p>
-
-        </div>
-
-      </div>
-
-      <div class="col-lg-4">
-
-        <div class="service-card">
-
-          <div class="service-icon">
+          <div class="nb-panel-item">
             <i class="bi bi-shield-check"></i>
+            <div><strong>Strengthen Protection</strong><p>Introduce suitable endpoint, network, authentication and information security controls.</p></div>
           </div>
 
-          <h3>
-            Improve Security
-          </h3>
+          <div class="nb-panel-item">
+            <i class="bi bi-tools"></i>
+            <div><strong>Prioritize Remediation</strong><p>Focus on approved improvements that address meaningful risks and configuration weaknesses.</p></div>
+          </div>
 
-          <p>
-            Strengthen identity, endpoints, infrastructure and security configurations through practical improvements.
-          </p>
-
-        </div>
-
-      </div>
-
-      <div class="col-lg-4">
-
-        <div class="service-card">
-
-          <div class="service-icon">
+          <div class="nb-panel-item">
             <i class="bi bi-arrow-repeat"></i>
+            <div><strong>Review Security Regularly</strong><p>Evaluate changing environments and identify new security improvement requirements.</p></div>
           </div>
-
-          <h3>
-            Review Regularly
-          </h3>
-
-          <p>
-            Security environments continuously change. Periodic reviews help identify new risks and gaps.
-          </p>
-
         </div>
-
       </div>
 
+      <div class="col-lg-6">
+        <div class="nb-showcase">
+          <div class="nb-showcase-header">
+            <div class="nb-showcase-brand">
+              <img src="/assets/img/nano-log.png" alt=""> Nanobricks
+            </div>
+            <span>Business Security Model</span>
+          </div>
+
+          <div class="nb-showcase-body">
+            <div class="nb-showcase-title">Your Business Security Environment</div>
+            <div class="nb-two-grid">
+              <div class="nb-module"><i class="bi bi-people"></i><strong>People &amp; Identity</strong><span>Accounts, permissions and security awareness</span></div>
+              <div class="nb-module"><i class="bi bi-pc-display"></i><strong>Endpoints</strong><span>Device protection, updates and security settings</span></div>
+              <div class="nb-module"><i class="bi bi-router"></i><strong>Networks</strong><span>Firewalls, segmentation and connectivity controls</span></div>
+              <div class="nb-module"><i class="bi bi-window-stack"></i><strong>Applications</strong><span>Security configuration and vulnerability reviews</span></div>
+              <div class="nb-module"><i class="bi bi-file-earmark-lock"></i><strong>Business Data</strong><span>Access controls, backups and data protection</span></div>
+              <div class="nb-module"><i class="bi bi-activity"></i><strong>Security Visibility</strong><span>Logging, findings and improvement tracking</span></div>
+            </div>
+
+            <div class="nb-workflow">
+              <span>Identify</span><i class="bi bi-arrow-right"></i>
+              <span>Protect</span><i class="bi bi-arrow-right"></i>
+              <span>Verify</span><i class="bi bi-arrow-right"></i>
+              <span>Improve</span>
+            </div>
+          </div>
+
+          <div class="nb-showcase-caption">Illustrative business security model. Actual controls and assessment coverage depend on the agreed environment and scope.</div>
+        </div>
+      </div>
     </div>
 
+    <div class="text-center mt-4">
+      <a href="/it-assessment/" class="btn btn-success" onclick="gtag('event','business_security_assessment');">
+        Understand Your Security Environment <i class="bi bi-arrow-right"></i>
+      </a>
+    </div>
   </div>
-
 </section>
 
-
-<section id="cybersecurity-services"
-         class="service-section alt">
-
+<!-- SECURITY PRODUCTS AND PROCUREMENT -->
+<section class="nb-section alt">
   <div class="container">
+    <div class="nb-panel soft">
+      <div class="row gy-4 gx-lg-5 align-items-center">
+        <div class="col-lg-6">
+          <div class="nb-label"><i class="bi bi-shield-lock"></i> Business Security Solutions</div>
+          <h2>Choose the right security products for your business.</h2>
+          <p>Different businesses require different levels of protection. Security products should be selected according to your devices, applications, infrastructure, information sensitivity and budget.</p>
+          <p>Nanobricks can assist with product evaluation, procurement coordination, deployment and supported configuration requirements.</p>
+          <a href="/#enquiry" class="btn btn-success" onclick="gtag('event','security_product_quotation');">
+            Request a Security Solution Quotation <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
 
-    <div class="section-title">
+        <div class="col-lg-6">
+          <div class="nb-two-grid nb-feature-grid">
+            <div class="nb-feature-item"><i class="bi bi-shield-check"></i>Business Antivirus</div>
+            <div class="nb-feature-item"><i class="bi bi-pc-display"></i>Endpoint Protection</div>
+            <div class="nb-feature-item"><i class="bi bi-activity"></i>EDR Solutions</div>
+            <div class="nb-feature-item"><i class="bi bi-hdd-network"></i>Network Firewalls</div>
+            <div class="nb-feature-item"><i class="bi bi-file-earmark-lock"></i>DLP Solutions</div>
+            <div class="nb-feature-item"><i class="bi bi-envelope-check"></i>Email Security</div>
+            <div class="nb-feature-item"><i class="bi bi-key"></i>Identity Protection</div>
+            <div class="nb-feature-item"><i class="bi bi-database-check"></i>Backup Solutions</div>
+          </div>
+          <p class="nb-scope-note">Product selection, licensing, compatibility, availability and supplier arrangements are confirmed before procurement. No specific vendor partnership or reseller authorization is implied.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-      <h2>
-        Cybersecurity Services
-      </h2>
-
-      <p>
-        Security assessments and improvement services based on your environment and requirements.
-      </p>
-
+<!-- VAPT AND VULNERABILITY MANAGEMENT -->
+<section id="vulnerability-management" class="nb-section">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Understand Vulnerabilities. Prioritize Remediation.</h2>
+      <p>Translate technical security findings into meaningful business improvement activities.</p>
     </div>
 
     <div class="row gy-4">
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-clipboard-check"></i>
-          </div>
-
-          <h3>Security Assessment</h3>
-
-          <p>
-            Review security controls, infrastructure, access, configurations and important business risks.
-          </p>
-
-        </div>
-
+      <div class="col-lg-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-search"></i></div>
+          <h3>Vulnerability Assessment &amp; Penetration Testing</h3>
+          <p>VAPT engagements help evaluate security weaknesses within a clearly defined and authorized technical scope.</p>
+          <ul class="nb-checklist">
+            <li>Defined assessment objectives and asset scope</li>
+            <li>Authorized application and infrastructure assessment</li>
+            <li>Agreed testing methods and restrictions</li>
+            <li>Technical findings and risk classification</li>
+            <li>Remediation recommendations</li>
+            <li>Retesting where included in the agreement</li>
+          </ul>
+          <a href="/#enquiry" class="nb-card-link mt-4" onclick="gtag('event','vapt_enquiry');">Discuss VAPT Requirements <i class="bi bi-arrow-right"></i></a>
+        </article>
       </div>
 
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-person-lock"></i>
-          </div>
-
-          <h3>Identity & Access Review</h3>
-
-          <p>
-            Review user access, administrator accounts, MFA, roles and excessive permissions.
-          </p>
-
-        </div>
-
+      <div class="col-lg-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-list-check"></i></div>
+          <h3>Vulnerability Remediation Management</h3>
+          <p>Move beyond individual security reports toward an organized approach to addressing identified weaknesses.</p>
+          <ul class="nb-checklist">
+            <li>Review existing vulnerability findings</li>
+            <li>Identify affected business assets</li>
+            <li>Evaluate severity, exposure and business impact</li>
+            <li>Prioritize patches and configuration improvements</li>
+            <li>Coordinate approved remediation activities</li>
+            <li>Review resolution evidence and remaining risks</li>
+          </ul>
+          <a href="/#enquiry" class="nb-card-link mt-4" onclick="gtag('event','vulnerability_remediation_enquiry');">Discuss Remediation Support <i class="bi bi-arrow-right"></i></a>
+        </article>
       </div>
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-bug"></i>
-          </div>
-
-          <h3>Vulnerability Review</h3>
-
-          <p>
-            Review identified vulnerabilities and prioritize remediation based on risk and exposure.
-          </p>
-
-        </div>
-
-      </div>
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-laptop"></i>
-          </div>
-
-          <h3>Endpoint Security Review</h3>
-
-          <p>
-            Review device protection, update practices and endpoint security configurations.
-          </p>
-
-        </div>
-
-      </div>
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-hdd-network"></i>
-          </div>
-
-          <h3>Network Security Review</h3>
-
-          <p>
-            Review firewall rules, network exposure, segmentation and unnecessary open access.
-          </p>
-
-        </div>
-
-      </div>
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-lock"></i>
-          </div>
-
-          <h3>Security Hardening</h3>
-
-          <p>
-            Improve operating systems, access controls, cloud services and infrastructure configurations.
-          </p>
-
-        </div>
-
-      </div>
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-database-check"></i>
-          </div>
-
-          <h3>Backup & Recovery Review</h3>
-
-          <p>
-            Review backup coverage, recovery readiness and protection of important business information.
-          </p>
-
-        </div>
-
-      </div>
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-journal-check"></i>
-          </div>
-
-          <h3>Security Configuration Review</h3>
-
-          <p>
-            Review important system and platform configuration settings against practical security expectations.
-          </p>
-
-        </div>
-
-      </div>
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-people"></i>
-          </div>
-
-          <h3>Security Awareness Guidance</h3>
-
-          <p>
-            Practical guidance around phishing, passwords, user access and common security risks.
-          </p>
-
-        </div>
-
-      </div>
-
     </div>
 
+    <p class="nb-center-note">Security testing is performed only with appropriate written authorization, agreed testing boundaries and confirmed technical delivery arrangements. Specialized testing may require qualified delivery partners.</p>
   </div>
-
 </section>
 
-
-<section class="service-section">
-
+<!-- NANOBRICKS SECURITY PRODUCTS -->
+<section class="nb-section alt">
   <div class="container">
+    <div class="nb-section-heading">
+      <h2>Security Tools Developed by Nanobricks</h2>
+      <p>Explore our own software products for endpoint visibility, vulnerability information and practical security assessments.</p>
+    </div>
 
-    <div class="security-focus-box">
-
-      <div class="row align-items-center gy-4">
-
-        <div class="col-lg-7">
-
-          <div class="service-label">
-            <i class="bi bi-shield-check"></i>
-            Practical Security Improvement
+    <div class="row gy-4">
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-product-banner endpoint">
+            <div class="nb-product-type">Windows Security Assessment <i class="bi bi-windows"></i></div>
+            <div class="nb-product-name"><i class="bi bi-pc-display"></i>Endpoint360</div>
+            <div class="nb-product-caption">Device Health &bull; Security &bull; Compliance</div>
           </div>
+          <h3>Nanobricks Endpoint360</h3>
+          <p>Read-only Windows endpoint assessment software providing system inventory, security configuration visibility, device health checks and interactive local reporting.</p>
+          <ul class="nb-checklist">
+            <li>System and software inventory</li>
+            <li>Endpoint security configuration</li>
+            <li>Compliance-related findings</li>
+            <li>Evidence-based assessment reports</li>
+          </ul>
+          <a href="/tools/endpoint360/" class="nb-card-link mt-4" onclick="gtag('event','cybersecurity_endpoint360_click');">Explore Endpoint360 <i class="bi bi-arrow-right"></i></a>
+        </article>
+      </div>
 
-          <h2>
-            Focus on the Security Gaps That Matter
-          </h2>
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-product-banner threat">
+            <div class="nb-product-type">Online Security Tool <i class="bi bi-globe2"></i></div>
+            <div class="nb-product-name"><i class="bi bi-shield-check"></i>Threat360</div>
+            <div class="nb-product-caption">Vulnerabilities &bull; CVE Information</div>
+          </div>
+          <h3>Nanobricks Threat360</h3>
+          <p>Explore publicly available vulnerability information and CVE records to support security research and vulnerability review activities.</p>
+          <ul class="nb-checklist">
+            <li>CVE information lookup</li>
+            <li>Vulnerability intelligence</li>
+            <li>Security research assistance</li>
+            <li>Vulnerability awareness</li>
+          </ul>
+          <a href="/tools/threat360/" class="nb-card-link mt-4" onclick="gtag('event','cybersecurity_threat360_click');">Explore Threat360 <i class="bi bi-arrow-right"></i></a>
+        </article>
+      </div>
 
-          <p>
-            Security improvement is not only about running scanners.
-            Identity, endpoints, networking, backups, configurations
-            and user behavior all contribute to business risk.
-          </p>
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-product-banner utilities">
+            <div class="nb-product-type">Browser-Based Utilities <i class="bi bi-browser-chrome"></i></div>
+            <div class="nb-product-name"><i class="bi bi-grid"></i>Security Tools</div>
+            <div class="nb-product-caption">Cloud &bull; Security &bull; IT Utilities</div>
+          </div>
+          <h3>Online Security Utilities</h3>
+          <p>Practical browser-based tools designed to assist with selected security, cloud and technology-related activities.</p>
+          <ul class="nb-checklist">
+            <li>Cloud security utilities</li>
+            <li>Technical information tools</li>
+            <li>Security-related calculations</li>
+            <li>Everyday IT utilities</li>
+          </ul>
+          <a href="/tools/" class="nb-card-link mt-4">Explore All Tools <i class="bi bi-arrow-right"></i></a>
+        </article>
+      </div>
+    </div>
 
-          <p>
-            Nanobricks can help review the agreed environment,
-            prioritize meaningful findings and support practical remediation.
-          </p>
+    <p class="nb-center-note">These tools support assessment and research activities. They do not replace comprehensive security testing, formal compliance certification or managed threat detection services.</p>
+  </div>
+</section>
 
+<!-- COMPLIANCE READINESS -->
+<section id="compliance-readiness" class="nb-section">
+  <div class="container">
+    <div class="nb-panel gradient">
+      <div class="row gy-4 gx-lg-5 align-items-center">
+        <div class="col-lg-6">
+          <div class="nb-label"><i class="bi bi-journal-check"></i> Security Governance &amp; Readiness</div>
+          <h2>Prepare your business for security reviews.</h2>
+          <p>Customers, business partners and internal stakeholders increasingly require organizations to demonstrate appropriate security controls and documented practices.</p>
+          <p>Nanobricks can assist with technical control reviews, evidence collection, security gap identification and improvement planning against selected requirements.</p>
+          <a href="/#enquiry" class="btn btn-success" onclick="gtag('event','compliance_readiness_enquiry');">Discuss Compliance Readiness <i class="bi bi-arrow-right"></i></a>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="nb-two-grid nb-feature-grid">
+            <div class="nb-feature-item"><i class="bi bi-shield-check"></i>CIS Benchmark Reviews</div>
+            <div class="nb-feature-item"><i class="bi bi-diagram-3"></i>NIST-Aligned Assessments</div>
+            <div class="nb-feature-item"><i class="bi bi-journal-check"></i>ISO 27001 Readiness</div>
+            <div class="nb-feature-item"><i class="bi bi-person-lock"></i>Access Control Reviews</div>
+            <div class="nb-feature-item"><i class="bi bi-file-earmark-text"></i>Security Documentation</div>
+            <div class="nb-feature-item"><i class="bi bi-clipboard-data"></i>Evidence Collection</div>
+            <div class="nb-feature-item"><i class="bi bi-list-check"></i>Gap Assessment</div>
+            <div class="nb-feature-item"><i class="bi bi-tools"></i>Remediation Planning</div>
+          </div>
+          <p class="nb-scope-note">Readiness assessments and technical reviews are not formal certification audits. Framework coverage, evidence requirements and deliverables are agreed individually.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ENGAGEMENT MODELS -->
+<section id="security-engagement-models" class="nb-section alt">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Flexible Security Engagement Models</h2>
+      <p>Start with an assessment, implement a security improvement project or establish ongoing security review arrangements.</p>
+    </div>
+
+    <div class="row gy-4">
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card nb-plan">
+          <div class="nb-plan-type">Assessment &amp; Consulting</div>
+          <div class="nb-card-icon nb-blue"><i class="bi bi-clipboard-data"></i></div>
+          <h3>Business Security Assessment</h3>
+          <p>Understand existing security controls and identify meaningful improvement requirements.</p>
+          <ul class="nb-checklist">
+            <li>Technology environment review</li>
+            <li>Identity and access assessment</li>
+            <li>Endpoint and network security reviews</li>
+            <li>Security configuration findings</li>
+            <li>Prioritized recommendations</li>
+          </ul>
+          <a href="/it-assessment/" class="btn btn-outline-success mt-auto" onclick="gtag('event','security_assessment_enquiry');">Request an Assessment</a>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card nb-plan green">
+          <div class="nb-plan-type">Project-Based Implementation</div>
+          <div class="nb-card-icon nb-green"><i class="bi bi-shield-check"></i></div>
+          <h3>Security Implementation</h3>
+          <p>Introduce agreed security solutions and configuration improvements within a defined project scope.</p>
+          <ul class="nb-checklist">
+            <li>Security solution implementation</li>
+            <li>Endpoint and network protection</li>
+            <li>Access and authentication improvements</li>
+            <li>Security hardening and remediation</li>
+            <li>Verification and documentation</li>
+          </ul>
+          <a href="/#enquiry" class="btn btn-success mt-auto" onclick="gtag('event','security_implementation_enquiry');">Discuss Security Implementation</a>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card nb-plan teal">
+          <div class="nb-plan-type">Ongoing Security Arrangement</div>
+          <div class="nb-card-icon nb-teal"><i class="bi bi-calendar-check"></i></div>
+          <h3>Periodic Security Support</h3>
+          <p>Review supported business security controls through agreed monthly or annual arrangements.</p>
+          <ul class="nb-checklist">
+            <li>Periodic security assessments</li>
+            <li>Endpoint protection reviews</li>
+            <li>Vulnerability finding reviews</li>
+            <li>Remediation coordination</li>
+            <li>Agreed reporting and recommendations</li>
+          </ul>
+          <a href="/#enquiry" class="btn btn-outline-success mt-auto" onclick="gtag('event','periodic_security_support_enquiry');">Discuss Ongoing Security Support</a>
+        </article>
+      </div>
+    </div>
+
+    <p class="nb-center-note">Engagement models are indicative. Assessment depth, supported assets, service hours, deliverables and pricing are defined in the individual agreement.</p>
+  </div>
+</section>
+
+<!-- SECURITY PROCESS -->
+<section id="security-process" class="nb-section">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Our Cybersecurity Approach</h2>
+      <p>A structured process focused on understanding business risk, identifying weaknesses and implementing approved improvements.</p>
+    </div>
+
+    <div class="row gy-4 nb-process-row">
+      <div class="col-lg-2 col-md-4 col-6"><div class="nb-process-card">
+        <span class="nb-step-number">STEP 01</span><i class="bi bi-chat-dots"></i>
+        <h3>Understand</h3><p>Identify your business, assets and security requirements.</p>
+      </div></div>
+
+      <div class="col-lg-2 col-md-4 col-6"><div class="nb-process-card">
+        <span class="nb-step-number">STEP 02</span><i class="bi bi-search"></i>
+        <h3>Assess</h3><p>Review authorized systems, controls and configuration weaknesses.</p>
+      </div></div>
+
+      <div class="col-lg-2 col-md-4 col-6"><div class="nb-process-card">
+        <span class="nb-step-number">STEP 03</span><i class="bi bi-list-check"></i>
+        <h3>Prioritize</h3><p>Evaluate findings according to exposure and business impact.</p>
+      </div></div>
+
+      <div class="col-lg-2 col-md-4 col-6"><div class="nb-process-card">
+        <span class="nb-step-number">STEP 04</span><i class="bi bi-tools"></i>
+        <h3>Remediate</h3><p>Implement or coordinate agreed security improvements.</p>
+      </div></div>
+
+      <div class="col-lg-2 col-md-4 col-6"><div class="nb-process-card">
+        <span class="nb-step-number">STEP 05</span><i class="bi bi-clipboard-check"></i>
+        <h3>Verify</h3><p>Review approved changes and available remediation evidence.</p>
+      </div></div>
+
+      <div class="col-lg-2 col-md-4 col-6"><div class="nb-process-card">
+        <span class="nb-step-number">STEP 06</span><i class="bi bi-arrow-repeat"></i>
+        <h3>Improve</h3><p>Document remaining risks and plan future security reviews.</p>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ONGOING SECURITY SUPPORT -->
+<section id="ongoing-security-support" class="nb-section alt">
+  <div class="container">
+    <div class="nb-panel soft">
+      <div class="row gy-4 gx-lg-5 align-items-center">
+        <div class="col-lg-6">
+          <div class="nb-label"><i class="bi bi-calendar-check"></i> Ongoing Security Improvement</div>
+          <h2>Security is an ongoing business requirement.</h2>
+          <p>New devices, software updates, changing employee access and emerging vulnerabilities can affect your organization's security over time.</p>
+          <p>Nanobricks can support periodic security reviews, configuration assessments and remediation coordination as part of an agreed ongoing support arrangement.</p>
           <div class="d-flex flex-wrap gap-3 mt-4">
-
-            <a href="/#it-assessment"
-               class="btn btn-success">
-              Request Security Assessment
-            </a>
-
-            <a href="/services/cloud-security/"
-               class="btn btn-outline-success">
-              Explore Cloud Security
-            </a>
-
+            <a href="/#enquiry" class="btn btn-success" onclick="gtag('event','security_maintenance_enquiry');">Discuss Security Support <i class="bi bi-arrow-right"></i></a>
+            <a href="/services/managed-it/" class="btn btn-outline-success">Explore Managed IT</a>
           </div>
-
         </div>
 
-        <div class="col-lg-5">
-
-          <div class="security-highlight">
-
-            <h4>
-              Key Review Areas
-            </h4>
-
-            <p>
-              <i class="bi bi-check-circle-fill"></i>
-              Identity & access
-            </p>
-
-            <p>
-              <i class="bi bi-check-circle-fill"></i>
-              Endpoint security
-            </p>
-
-            <p>
-              <i class="bi bi-check-circle-fill"></i>
-              Vulnerabilities
-            </p>
-
-            <p>
-              <i class="bi bi-check-circle-fill"></i>
-              Network exposure
-            </p>
-
-            <p>
-              <i class="bi bi-check-circle-fill"></i>
-              Security hardening
-            </p>
-
-            <p>
-              <i class="bi bi-check-circle-fill"></i>
-              Backup readiness
-            </p>
-
-            <p>
-              <i class="bi bi-check-circle-fill"></i>
-              Logging & monitoring
-            </p>
-
+        <div class="col-lg-6">
+          <div class="nb-two-grid nb-feature-grid">
+            <div class="nb-feature-item"><i class="bi bi-shield-check"></i>Endpoint Security Reviews</div>
+            <div class="nb-feature-item"><i class="bi bi-bug"></i>Vulnerability Reviews</div>
+            <div class="nb-feature-item"><i class="bi bi-person-lock"></i>Access Reviews</div>
+            <div class="nb-feature-item"><i class="bi bi-hdd-network"></i>Firewall Reviews</div>
+            <div class="nb-feature-item"><i class="bi bi-arrow-repeat"></i>Patch Coordination</div>
+            <div class="nb-feature-item"><i class="bi bi-database-check"></i>Backup Security Checks</div>
+            <div class="nb-feature-item"><i class="bi bi-activity"></i>Logging Reviews</div>
+            <div class="nb-feature-item"><i class="bi bi-file-earmark-text"></i>Security Reporting</div>
           </div>
-
+          <p class="nb-scope-note">Periodic security support does not imply 24/7 SOC monitoring, emergency incident response or unlimited remediation. These requirements need separate evaluation and agreement.</p>
         </div>
-
       </div>
-
     </div>
-
   </div>
-
 </section>
 
-
-<section class="service-section alt">
-
+<!-- BUSINESS BENEFITS -->
+<section class="nb-section">
   <div class="container">
-
-    <div class="row gy-5">
-
-      <div class="col-lg-6">
-
-        <div class="service-card">
-
-          <h3>
-            What We Can Review
-          </h3>
-
-          <ul class="check-list mt-4">
-
-            <li>User and administrator access</li>
-            <li>MFA and authentication controls</li>
-            <li>Endpoint protection</li>
-            <li>Operating system and software patching</li>
-            <li>Firewall and network exposure</li>
-            <li>Cloud security configuration</li>
-            <li>Backup and recovery readiness</li>
-            <li>Vulnerability findings</li>
-            <li>Security logging and monitoring</li>
-
-          </ul>
-
-        </div>
-
-      </div>
-
-      <div class="col-lg-6">
-
-        <div class="service-card">
-
-          <h3>
-            Ideal For
-          </h3>
-
-          <ul class="check-list mt-4">
-
-            <li>Small and medium businesses</li>
-            <li>Startups improving security controls</li>
-            <li>Organizations without a dedicated security team</li>
-            <li>Businesses preparing for customer security reviews</li>
-            <li>Teams addressing vulnerability findings</li>
-            <li>Organizations improving access controls</li>
-            <li>Businesses moving workloads to cloud environments</li>
-
-          </ul>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<section class="service-section">
-
-  <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        Our Security Approach
-      </h2>
-
-      <p>
-        A practical process focused on identifying meaningful risks and prioritizing remediation.
-      </p>
-
+    <div class="nb-section-heading">
+      <h2>Build a Stronger Security Foundation</h2>
+      <p>Practical cybersecurity improvements designed to support business operations and reduce avoidable technology risks.</p>
     </div>
 
     <div class="row gy-4">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-eye"></i></div>
+        <h3>Better Security Visibility</h3>
+        <p>Understand important security controls, existing weaknesses and improvement priorities.</p>
+      </article></div>
 
-      <div class="col-lg-3 col-md-6">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-shield-check"></i></div>
+        <h3>Stronger Business Protection</h3>
+        <p>Introduce appropriate safeguards for business devices, users, networks and information.</p>
+      </article></div>
 
-        <div class="process-card">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-teal"><i class="bi bi-list-check"></i></div>
+        <h3>Risk-Based Improvements</h3>
+        <p>Prioritize meaningful security weaknesses rather than treating every finding equally.</p>
+      </article></div>
 
-          <span>01</span>
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-navy"><i class="bi bi-journal-check"></i></div>
+        <h3>Security Review Readiness</h3>
+        <p>Maintain clearer records of security controls, findings and agreed improvement activities.</p>
+      </article></div>
 
-          <h3>Understand</h3>
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-database-check"></i></div>
+        <h3>Improved Business Resilience</h3>
+        <p>Consider backup protection, recovery readiness and security configuration within business operations.</p>
+      </article></div>
 
-          <p>
-            Understand users, systems, infrastructure and security requirements.
-          </p>
-
-        </div>
-
-      </div>
-
-      <div class="col-lg-3 col-md-6">
-
-        <div class="process-card">
-
-          <span>02</span>
-
-          <h3>Assess</h3>
-
-          <p>
-            Review agreed security controls, configurations and key risk areas.
-          </p>
-
-        </div>
-
-      </div>
-
-      <div class="col-lg-3 col-md-6">
-
-        <div class="process-card">
-
-          <span>03</span>
-
-          <h3>Prioritize</h3>
-
-          <p>
-            Identify the most important findings based on risk and business impact.
-          </p>
-
-        </div>
-
-      </div>
-
-      <div class="col-lg-3 col-md-6">
-
-        <div class="process-card">
-
-          <span>04</span>
-
-          <h3>Improve</h3>
-
-          <p>
-            Implement or support agreed remediation and security improvements.
-          </p>
-
-        </div>
-
-      </div>
-
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-people"></i></div>
+        <h3>Security-Aware Employees</h3>
+        <p>Help employees recognize common risks and follow safer everyday technology practices.</p>
+      </article></div>
     </div>
-
   </div>
-
 </section>
 
-
-<section class="service-section alt">
-
+<!-- IDEAL CUSTOMERS -->
+<section class="nb-section alt">
   <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        Ways to Engage Nanobricks
-      </h2>
-
-      <p>
-        Start with an assessment or engage us for remediation and improvement support.
-      </p>
-
+    <div class="nb-section-heading">
+      <h2>Cybersecurity for Different Business Environments</h2>
+      <p>Security requirements vary by organization size, technology environment and the information being protected.</p>
     </div>
 
     <div class="row gy-4">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-rocket-takeoff"></i></div>
+        <h3>Startups &amp; SMEs</h3><p>Establish practical business security controls without unnecessary complexity.</p>
+      </article></div>
 
-      <div class="col-lg-4">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-briefcase"></i></div>
+        <h3>Professional Services</h3><p>Protect business computers, confidential documents, email and customer information.</p>
+      </article></div>
 
-        <div class="service-card">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-teal"><i class="bi bi-code-slash"></i></div>
+        <h3>Software Businesses</h3><p>Review application security, infrastructure exposure and development security practices.</p>
+      </article></div>
 
-          <div class="service-icon">
-            <i class="bi bi-clipboard-data"></i>
-          </div>
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-navy"><i class="bi bi-mortarboard"></i></div>
+        <h3>Education &amp; Institutions</h3><p>Improve device security, institutional access controls and employee security awareness.</p>
+      </article></div>
 
-          <h3>Security Assessment</h3>
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-building"></i></div>
+        <h3>Engineering &amp; Manufacturing</h3><p>Review business IT security, workstation configurations and information access controls.</p>
+      </article></div>
 
-          <p>
-            Review the agreed environment and identify security weaknesses and improvement opportunities.
-          </p>
-
-        </div>
-
-      </div>
-
-      <div class="col-lg-4">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-tools"></i>
-          </div>
-
-          <h3>Security Hardening</h3>
-
-          <p>
-            Support implementation of agreed configuration improvements, access changes and system hardening.
-          </p>
-
-        </div>
-
-      </div>
-
-      <div class="col-lg-4">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-arrow-repeat"></i>
-          </div>
-
-          <h3>Periodic Security Review</h3>
-
-          <p>
-            Scheduled reviews to identify new risks, configuration gaps and improvement opportunities.
-          </p>
-
-        </div>
-
-      </div>
-
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-shop"></i></div>
+        <h3>Retail &amp; Service Businesses</h3><p>Strengthen protection for everyday technology, business applications and customer records.</p>
+      </article></div>
     </div>
-
   </div>
-
 </section>
 
-
-<section class="service-section">
-
+<!-- RELATED SERVICES -->
+<section class="nb-section">
   <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        Related Nanobricks Services
-      </h2>
-
-      <p>
-        Connect cybersecurity with cloud security and ongoing IT operations.
-      </p>
-
+    <div class="nb-section-heading">
+      <h2>Connect Security With Your Complete IT Strategy</h2>
+      <p>Extend cybersecurity improvements across infrastructure, software, cloud environments and ongoing IT operations.</p>
     </div>
 
     <div class="row gy-4">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-cloud-lock"></i></div>
+        <h3>Cloud Security</h3>
+        <p>Specialized cloud posture, IAM, CNAPP, CSPM and workload security services.</p>
+        <a href="/services/cloud-security/" class="nb-card-link">Explore Cloud Security <i class="bi bi-arrow-right"></i></a>
+      </article></div>
 
-      <div class="col-lg-4">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-teal"><i class="bi bi-headset"></i></div>
+        <h3>Managed IT Services</h3>
+        <p>Connect business security with ongoing technology maintenance, updates and support.</p>
+        <a href="/services/managed-it/" class="nb-card-link">Explore Managed IT <i class="bi bi-arrow-right"></i></a>
+      </article></div>
 
-        <div class="related-card">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-building-gear"></i></div>
+        <h3>Business IT Setup</h3>
+        <p>Establish standardized computers, secure configurations and professional workplace technology.</p>
+        <a href="/services/business-it-setup/" class="nb-card-link">Explore Business IT Setup <i class="bi bi-arrow-right"></i></a>
+      </article></div>
 
-          <div class="service-icon">
-            <i class="bi bi-cloud-lock"></i>
-          </div>
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-diagram-3"></i></div>
+        <h3>DevOps &amp; Automation</h3>
+        <p>Integrate security controls into development, infrastructure and application delivery workflows.</p>
+        <a href="/services/devops-automation/" class="nb-card-link">Explore DevOps <i class="bi bi-arrow-right"></i></a>
+      </article></div>
 
-          <h3>Cloud Security</h3>
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-teal"><i class="bi bi-database-check"></i></div>
+        <h3>Backup &amp; Business Continuity</h3>
+        <p>Improve business data protection, backup arrangements and recovery readiness.</p>
+        <a href="/services/backup-continuity/" class="nb-card-link">Explore Backup &amp; Continuity <i class="bi bi-arrow-right"></i></a>
+      </article></div>
 
-          <p>
-            IAM, CNAPP/CSPM, cloud posture, Kubernetes and cloud hardening services.
-          </p>
-
-          <a href="/services/cloud-security/"
-             class="btn btn-outline-success mt-4">
-            Explore Cloud Security
-          </a>
-
-        </div>
-
-      </div>
-
-      <div class="col-lg-4">
-
-        <div class="related-card">
-
-          <div class="service-icon">
-            <i class="bi bi-tools"></i>
-          </div>
-
-          <h3>Managed IT & AMC</h3>
-
-          <p>
-            Ongoing endpoint, patching, infrastructure, backup and technology support.
-          </p>
-
-          <a href="/services/managed-it/"
-             class="btn btn-outline-success mt-4">
-            Explore Managed IT
-          </a>
-
-        </div>
-
-      </div>
-
-      <div class="col-lg-4">
-
-        <div class="related-card">
-
-          <div class="service-icon">
-            <i class="bi bi-building-gear"></i>
-          </div>
-
-          <h3>Business IT Setup</h3>
-
-          <p>
-            Build standardized devices, user access, business email, backups and security controls.
-          </p>
-
-          <a href="/services/business-it-setup/"
-             class="btn btn-outline-success mt-4">
-            Explore Business IT
-          </a>
-
-        </div>
-
-      </div>
-
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-lightbulb"></i></div>
+        <h3>IT Consulting</h3>
+        <p>Plan technology investments, security improvements and future business IT requirements.</p>
+        <a href="/services/it-consulting/" class="nb-card-link">Explore IT Consulting <i class="bi bi-arrow-right"></i></a>
+      </article></div>
     </div>
-
   </div>
-
 </section>
 
-
-<section class="service-section alt faq-section">
-
+<!-- FAQ -->
+<section id="faq" class="nb-section alt">
   <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        Frequently Asked Questions
-      </h2>
-
-      <p>
-        Common questions about Nanobricks Cybersecurity Services.
-      </p>
-
+    <div class="nb-section-heading">
+      <h2>Frequently Asked Questions</h2>
+      <p>Common questions about cybersecurity assessments, security solutions and ongoing support.</p>
     </div>
 
-    <div class="row justify-content-center">
+    <div class="nb-faq">
+      <details>
+        <summary>What does a cybersecurity assessment include?</summary>
+        <div class="nb-faq-answer"><p>Depending on the agreed scope, an assessment can include identity, access, endpoints, networks, vulnerabilities, backup arrangements, security configurations and improvement recommendations.</p></div>
+      </details>
 
-      <div class="col-lg-9">
+      <details>
+        <summary>Do you provide vulnerability assessment and penetration testing?</summary>
+        <div class="nb-faq-answer"><p>VAPT requirements can be evaluated for separately scoped engagements. Testing requires written authorization, agreed assets, testing restrictions and confirmed qualified delivery resources.</p></div>
+      </details>
 
-        <div class="service-card">
+      <details>
+        <summary>Can you help resolve existing security findings?</summary>
+        <div class="nb-faq-answer"><p>Yes. We can review existing findings, prioritize remediation and implement or coordinate approved security improvements according to the agreed scope.</p></div>
+      </details>
 
-          <h3>
-            What does a cybersecurity assessment include?
-          </h3>
+      <details>
+        <summary>Can you provide antivirus and endpoint security solutions?</summary>
+        <div class="nb-faq-answer"><p>We can assist with evaluating suitable antivirus, endpoint protection and EDR solutions, including procurement coordination and supported implementation activities.</p></div>
+      </details>
 
-          <p>
-            Scope may include identity, access, endpoints, networking, vulnerabilities, backups, cloud configuration and security controls.
-          </p>
+      <details>
+        <summary>Do you provide firewall and network security services?</summary>
+        <div class="nb-faq-answer"><p>Yes. Services can include firewall planning, configuration reviews, network exposure assessment, access controls and approved security improvements.</p></div>
+      </details>
 
-        </div>
+      <details>
+        <summary>Can you help protect sensitive business information?</summary>
+        <div class="nb-faq-answer"><p>We can evaluate access permissions, data protection requirements, encryption options, sharing controls and suitable Data Loss Prevention solutions.</p></div>
+      </details>
 
-        <div class="service-card">
+      <details>
+        <summary>Do you support Microsoft 365 and Google Workspace security?</summary>
+        <div class="nb-faq-answer"><p>Yes. Supported activities can include authentication, mailbox access, email security settings, domain authentication and administrative security reviews.</p></div>
+      </details>
 
-          <h3>
-            Can you help fix security findings?
-          </h3>
+      <details>
+        <summary>Can you help us prepare for ISO 27001 or customer security reviews?</summary>
+        <div class="nb-faq-answer"><p>We can assist with agreed technical control reviews, gap assessments, evidence collection and remediation planning. Formal certification must be conducted through appropriate independent certification arrangements.</p></div>
+      </details>
 
-          <p>
-            Yes. Nanobricks can support agreed remediation activities such as access improvements, configuration changes and security hardening.
-          </p>
+      <details>
+        <summary>Do you also provide cloud security services?</summary>
+        <div class="nb-faq-answer"><p>Yes. Nanobricks offers dedicated cloud security services for AWS, Microsoft Azure and Google Cloud, covering selected posture, IAM, configuration and workload security requirements.</p></div>
+      </details>
 
-        </div>
+      <details>
+        <summary>Can you provide ongoing cybersecurity support?</summary>
+        <div class="nb-faq-answer"><p>Monthly or annual arrangements can include agreed security reviews, vulnerability management assistance, configuration checks and remediation coordination. Service hours and coverage are defined separately.</p></div>
+      </details>
 
-        <div class="service-card">
+      <details>
+        <summary>Does a cybersecurity assessment guarantee complete security?</summary>
+        <div class="nb-faq-answer"><p>No. An assessment identifies observed risks within its agreed scope, available evidence and assessment period. Security requires continuing maintenance, reviews and improvement.</p></div>
+      </details>
 
-          <h3>
-            Do you support cloud security?
-          </h3>
-
-          <p>
-            Yes. Nanobricks provides dedicated cloud security services across AWS, Microsoft Azure and Google Cloud.
-          </p>
-
-        </div>
-
-        <div class="service-card">
-
-          <h3>
-            Do you provide vulnerability remediation support?
-          </h3>
-
-          <p>
-            Yes. Existing vulnerability findings can be reviewed and prioritized, with remediation support based on scope.
-          </p>
-
-        </div>
-
-        <div class="service-card">
-
-          <h3>
-            Does a security assessment guarantee complete security?
-          </h3>
-
-          <p>
-            No. An assessment identifies risks observed within the agreed scope and time period. Security should be continuously reviewed and improved.
-          </p>
-
-        </div>
-
-        <div class="service-card">
-
-          <h3>
-            How is cybersecurity pricing calculated?
-          </h3>
-
-          <p>
-            Pricing depends on the number of systems, users, environments, assessment depth and remediation requirements.
-          </p>
-
-        </div>
-
-      </div>
-
+      <details>
+        <summary>How much do cybersecurity services cost?</summary>
+        <div class="nb-faq-answer"><p>Pricing depends on users, devices, applications, infrastructure, assessment depth, selected security products and implementation requirements. Customized quotations are prepared after an initial discussion.</p></div>
+      </details>
     </div>
-
   </div>
-
 </section>
 
-
-<section class="service-cta">
-
+<!-- FINAL CTA -->
+<section class="nb-final-cta">
   <div class="container text-center">
-
-    <h2>
-      Not Sure Where Your Security Gaps Are?
-    </h2>
-
-    <p>
-      Tell us about your users, devices, infrastructure, cloud environment and current security concerns.
-    </p>
+    <h2>Build a More Secure Business With Nanobricks.</h2>
+    <p>Concerned about security risks, vulnerable systems, employee access or protecting important business information? Tell us about your technology environment.</p>
 
     <div class="d-flex justify-content-center flex-wrap gap-3 mt-4">
-
-      <a href="/#it-assessment"
-         class="btn btn-light btn-lg">
-        Request Security Assessment
-      </a>
-
-      <a href="/#enquiry"
-         class="btn btn-outline-light btn-lg">
-        Submit Enquiry
-      </a>
-
+      <a href="/it-assessment/" class="btn btn-light" onclick="gtag('event','cybersecurity_final_assessment');">Request Security Assessment <i class="bi bi-arrow-right"></i></a>
+      <a href="/#enquiry" class="btn btn-outline-light" onclick="gtag('event','cybersecurity_final_enquiry');"><i class="bi bi-send"></i>Discuss Your Requirements</a>
+      <a href="https://wa.me/917995720507?text=Hi%20Nanobricks%2C%20I%20would%20like%20to%20discuss%20Cybersecurity%20Services%20for%20my%20business." class="btn btn-outline-light" target="_blank" rel="noopener" onclick="gtag('event','whatsapp_click',{service:'cybersecurity'});"><i class="bi bi-whatsapp"></i>Chat on WhatsApp</a>
     </div>
-
   </div>
-
 </section>
-
 
 </main>
 
-
-<footer id="footer"
-        class="footer-premium">
-
+<!-- Shared footer fallback -->
+<footer id="footer" class="bg-dark text-white py-4">
   <div class="container">
-
-    <div class="row gy-4 align-items-start">
-
-      <div class="col-lg-4 col-md-6">
-
-        <a href="/" class="footer-brand">
-
-          <img src="/assets/img/nano-log.png"
-               alt="Nanobricks"
-               class="footer-logo">
-
-          <span>Nanobricks</span>
-
-        </a>
-
-        <p class="footer-description">
-          Practical technology services for growing businesses across
-          Managed IT, Cloud, Cybersecurity, DevOps and Software Solutions.
-        </p>
-
-        <div class="footer-social">
-
-          <a href="https://www.linkedin.com/company/nanobricks"
-             target="_blank"
-             rel="noopener"
-             aria-label="Nanobricks LinkedIn">
-
-            <i class="bi bi-linkedin"></i>
-
-          </a>
-
-        </div>
-
+    <div class="row gy-3">
+      <div class="col-md-6">
+        <strong>Nanobricks</strong>
+        <div>Software &amp; Technology Solutions</div>
+        <div>Hyderabad, Telangana, India</div>
+        <div>We pay attention to every minute detail to solve the problem.</div>
       </div>
-
-      <div class="col-lg-5 col-md-6">
-
-        <h4 class="footer-heading">Explore</h4>
-
-        <div class="footer-links-grid">
-
-          <a href="/#services">Services</a>
-          <a href="/case-studies/">Case Studies</a>
-          <a href="/tools/">Tools</a>
-          <a href="/academy/">Academy</a>
-          <a href="/company-story/">Company Story</a>
-          <a href="/media/">Media & Press</a>
-          <a href="/#it-assessment">IT Assessment</a>
-          <a href="/#contact">Contact</a>
-          <a href="/privacy-policy/">Privacy Policy</a>
-          <a href="/terms/">Terms of Use</a>
-
-        </div>
-
+      <div class="col-md-6">
+        <a class="text-white" href="mailto:info@nanobricks.in">info@nanobricks.in</a><br>
+        <a class="text-white" href="tel:+917995720507">+91 79957 20507</a><br>
+        <a class="text-white" href="/privacy-policy/">Privacy Policy</a> |
+        <a class="text-white" href="/terms/">Terms of Use</a>
       </div>
-
-      <div class="col-lg-3 col-md-12">
-
-        <h4 class="footer-heading">Contact</h4>
-
-        <div class="footer-contact-item">
-          <i class="bi bi-geo-alt"></i>
-          <span>Hyderabad, Telangana, India</span>
-        </div>
-
-        <div class="footer-contact-item">
-          <i class="bi bi-telephone"></i>
-          <a href="tel:+917995720507">+91 79957 20507</a>
-        </div>
-
-        <div class="footer-contact-item">
-          <i class="bi bi-envelope"></i>
-          <a href="mailto:info@nanobricks.in">info@nanobricks.in</a>
-        </div>
-
-        <a href="https://wa.me/917995720507?text=Hi%20I%20would%20like%20to%20discuss%20Cybersecurity%20services"
-           class="footer-whatsapp"
-           target="_blank"
-           rel="noopener">
-
-          <i class="bi bi-whatsapp"></i>
-          WhatsApp
-
-        </a>
-
-      </div>
-
     </div>
-
-
-    <div class="footer-bottom">
-
-      <span>
-        © 2026 Nanobricks. All Rights Reserved.
-      </span>
-
-      <span>
-        Cybersecurity Services • Hyderabad, India
-      </span>
-
-    </div>
-
+    <hr>
+    <small>&copy; 2027 Nanobricks. All Rights Reserved.</small>
   </div>
-
 </footer>
 
+<!-- Floating contact controls -->
+<div class="nb-floating-contact">
+  <a href="tel:+917995720507" class="nb-call"><i class="bi bi-telephone"></i>Call</a>
+  <a href="https://wa.me/917995720507?text=Hi%20Nanobricks%2C%20I%20would%20like%20to%20discuss%20Cybersecurity%20Services." class="nb-whatsapp" target="_blank" rel="noopener" onclick="gtag('event','whatsapp_click',{service:'cybersecurity'});"><i class="bi bi-whatsapp"></i>WhatsApp</a>
+</div>
 
-<a href="https://wa.me/917995720507?text=Hi%20I%20would%20like%20to%20discuss%20Cybersecurity%20services"
-   class="whatsapp-float"
-   target="_blank"
-   rel="noopener">
-
-  <i class="bi bi-whatsapp"></i>
-
-</a>
-
-
-<a href="#"
-   class="back-to-top d-flex align-items-center justify-content-center">
-
+<a href="#" class="back-to-top d-flex align-items-center justify-content-center" aria-label="Back to top">
   <i class="bi bi-arrow-up-short"></i>
-
 </a>
-
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script src="/assets/js/main.js"></script>
