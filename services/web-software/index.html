@@ -1,431 +1,1975 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
-
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="index, follow">
 
-  <title>Web & Software Development Services | Nanobricks</title>
+  <title>Software Development Services in Hyderabad | Nanobricks</title>
 
   <meta name="description"
-        content="Nanobricks provides website development, web applications, business portals, APIs, system integration, workflow automation and custom software solutions for businesses and institutions.">
+        content="Nanobricks provides custom software development, business applications, website development, customer portals, dashboards, business automation, system integrations and ongoing software maintenance.">
+
+  <meta name="theme-color" content="#102638">
 
   <link rel="canonical"
-        href="https://www.nanobricks.in/services/web-software/">
-
-  <meta property="og:title"
-        content="Web & Software Development Services | Nanobricks">
-
-  <meta property="og:description"
-        content="Business websites, web applications, portals, APIs, automation and custom software solutions from Nanobricks.">
-
-  <meta property="og:type"
-        content="website">
-
-  <meta property="og:url"
-        content="https://www.nanobricks.in/services/web-software/">
+        href="https://nanobricks.in/services/web-software/">
 
   <link href="/assets/img/nano-log.png" rel="icon">
   <link href="/assets/img/nano-log.png" rel="apple-touch-icon">
 
-  <link
-    href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,600,600i,700,700i"
-    rel="stylesheet">
+  <!-- FONTS -->
 
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-    rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
-    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+  <!-- STYLESHEETS -->
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+        rel="stylesheet">
 
   <link href="/assets/css/style.css" rel="stylesheet">
 
+  <!-- GOOGLE ANALYTICS -->
+
+  <script async
+          src="https://www.googletagmanager.com/gtag/js?id=G-MSKW1ESHK7">
+  </script>
+
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+
+    gtag('js', new Date());
+    gtag('config', 'G-MSKW1ESHK7');
+  </script>
+
+  <!-- SOCIAL PREVIEW -->
+
+  <meta property="og:type" content="website">
+
+  <meta property="og:title"
+        content="Software Development Services | Nanobricks">
+
+  <meta property="og:description"
+        content="Custom software, digital applications, professional websites and business automation built around your requirements.">
+
+  <meta property="og:url"
+        content="https://nanobricks.in/services/web-software/">
+
+  <meta property="og:image"
+        content="https://nanobricks.in/assets/img/nano-log.png">
+
+  <!-- PAGE STYLING -->
+
   <style>
 
-    .service-hero {
-      margin-top: 72px;
-      padding: 100px 0 80px;
-      background: linear-gradient(135deg,#f8fbf8,#f3f8ff);
-      border-bottom: 1px solid #e7ece9;
+    /* ==========================================
+       BRAND DESIGN SYSTEM
+    ========================================== */
+
+    :root {
+      --nb-navy: #102638;
+      --nb-blue: #087da8;
+      --nb-blue-dark: #086184;
+      --nb-green: #248f3d;
+      --nb-green-dark: #196b31;
+      --nb-teal: #16877f;
+
+      --nb-muted: #526573;
+      --nb-border: #dfe8eb;
+
+      --nb-white: #ffffff;
+      --nb-light: #f6f9fa;
+      --nb-soft-blue: #e7f3fa;
+      --nb-soft-green: #e8f5eb;
+      --nb-soft-teal: #e7f5f3;
     }
 
-    .service-hero h1 {
-      font-size: 48px;
-      font-weight: 700;
-      color: #25372b;
-      margin-bottom: 18px;
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
     }
 
-    .service-hero p {
-      font-size: 20px;
-      color: #647168;
-      line-height: 1.7;
-      max-width: 820px;
+    body {
+      font-family: "Inter", sans-serif;
+      color: var(--nb-navy);
+      background: #ffffff;
+      -webkit-font-smoothing: antialiased;
     }
 
-    .service-label {
+    h1, h2, h3, h4, h5, h6 {
+      font-family: "Inter", sans-serif;
+      letter-spacing: -.035em;
+    }
+
+    a {
+      transition:
+        color .2s ease,
+        background-color .2s ease,
+        border-color .2s ease;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    summary:focus-visible {
+      outline: 3px solid #65a9dc;
+      outline-offset: 4px;
+    }
+
+    /* ==========================================
+       HEADER
+    ========================================== */
+
+    #header {
+      background: rgba(255,255,255,.97);
+      border-bottom: 1px solid #e8edeb;
+      box-shadow: 0 3px 20px rgba(16,38,56,.04);
+    }
+
+    #header .navbar a {
+      font-family: "Inter", sans-serif;
+      font-size: 13px;
+    }
+
+    /* ==========================================
+       BREADCRUMBS
+    ========================================== */
+
+    .nb-breadcrumbs {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+
+      color: var(--nb-muted);
+      font-size: 12px;
+
+      margin-bottom: 28px;
+    }
+
+    .nb-breadcrumbs a {
+      color: var(--nb-blue-dark);
+      text-decoration: none;
+    }
+
+    .nb-breadcrumbs i {
+      font-size: 9px;
+      color: #8b9ca9;
+    }
+
+    /* ==========================================
+       SOFTWARE HERO
+    ========================================== */
+
+    .nb-software-hero {
+      position: relative;
+      overflow: hidden;
+
+      margin: 0;
+      padding: 110px 0 60px;
+
+      background:
+        radial-gradient(
+          ellipse at 95% 15%,
+          rgba(116,194,224,.24),
+          transparent 50%
+        ),
+        radial-gradient(
+          ellipse at 5% 90%,
+          rgba(129,206,143,.16),
+          transparent 45%
+        ),
+        linear-gradient(
+          120deg,
+          #ffffff 0%,
+          #f5faf8 50%,
+          #edf6fa 100%
+        );
+    }
+
+    .nb-software-hero::before,
+    .nb-software-hero::after {
+      content: none;
+      display: none;
+    }
+
+    .nb-service-label {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      color: #2fa93a;
+
+      padding: 8px 13px;
+
+      background: rgba(255,255,255,.9);
+      border: 1px solid #cce3d8;
+      border-radius: 40px;
+
+      color: var(--nb-green-dark);
+
+      font-size: 11px;
       font-weight: 700;
+      letter-spacing: .6px;
       text-transform: uppercase;
+
+      margin-bottom: 22px;
+    }
+
+    .nb-service-label i {
+      font-size: 15px;
+    }
+
+    .nb-software-hero h1 {
+      color: var(--nb-navy);
+
+      font-size: clamp(38px,3.8vw,58px);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -2px;
+
+      margin: 0 0 22px;
+    }
+
+    .nb-software-hero h1 span {
+      display: block;
+
+      margin-top: 5px;
+
+      color: var(--nb-green-dark);
+
+      background: linear-gradient(
+        90deg,
+        #087da8,
+        #16877f,
+        #248f3d
+      );
+
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .nb-hero-description {
+      max-width: 590px;
+
+      color: var(--nb-muted);
+
+      font-size: 17px;
+      font-weight: 400;
+      line-height: 1.85;
+
+      margin-bottom: 26px;
+    }
+
+    .nb-hero-buttons {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .nb-software-hero .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+
+      min-height: 49px;
+      padding: 12px 22px;
+
+      border-radius: 10px;
+
       font-size: 14px;
+      font-weight: 600;
+    }
+
+    .nb-software-hero .btn-success {
+      background: linear-gradient(
+        110deg,
+        #087da8,
+        #248f3d
+      );
+
+      border: 0;
+      color: #ffffff;
+
+      box-shadow: 0 8px 22px rgba(24,119,86,.17);
+    }
+
+    .nb-software-hero .btn-success:hover {
+      background: linear-gradient(
+        110deg,
+        #086184,
+        #196b31
+      );
+    }
+
+    .nb-software-hero .btn-outline-dark {
+      color: var(--nb-navy);
+      background: rgba(255,255,255,.9);
+      border-color: #cddde1;
+    }
+
+    .nb-software-hero .btn-outline-dark:hover {
+      background: var(--nb-soft-blue);
+    }
+
+    .nb-hero-notes {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 18px;
+
+      color: var(--nb-muted);
+      font-size: 12px;
+      line-height: 1.7;
+
+      margin-top: 23px;
+    }
+
+    .nb-hero-notes i {
+      color: var(--nb-green);
+      margin-right: 5px;
+    }
+
+    /* ==========================================
+       HERO BRAND SHOWCASE
+    ========================================== */
+
+    .nb-software-visual {
+      position: relative;
+
+      width: 100%;
+      max-width: 490px;
+
+      margin: 0 auto;
+      padding: 20px;
+
+      background: rgba(255,255,255,.96);
+
+      border: 1px solid #dbe8ec;
+      border-radius: 23px;
+
+      box-shadow:
+        0 20px 45px rgba(16,38,56,.08),
+        0 5px 15px rgba(8,125,168,.04);
+    }
+
+    .nb-visual-accent {
+      position: absolute;
+
+      top: 0;
+      left: 23px;
+      right: 23px;
+
+      height: 4px;
+
+      border-radius: 0 0 6px 6px;
+
+      background: linear-gradient(
+        90deg,
+        #102638,
+        #089bc7,
+        #248f3d,
+        #42c83d
+      );
+    }
+
+    .nb-visual-brand {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      gap: 17px;
+
+      padding: 16px 8px 20px;
+
       margin-bottom: 18px;
+
+      border-bottom: 1px solid #e5edef;
     }
 
-    .hero-icon {
-      width: 180px;
-      height: 180px;
-      margin: auto;
-      background: #ffffff;
-      border-radius: 30px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 18px 60px rgba(0,0,0,.08);
+    .nb-visual-brand img {
+      width: 88px;
+      height: auto;
+      object-fit: contain;
     }
 
-    .hero-icon i {
-      font-size: 75px;
-      color: #33bc3b;
+    .nb-visual-brand strong {
+      display: block;
+
+      color: var(--nb-navy);
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -1px;
     }
 
-    .service-section {
-      padding: 80px 0;
+    .nb-visual-brand span {
+      display: block;
+
+      color: var(--nb-muted);
+
+      font-size: 10px;
+      font-weight: 600;
+
+      letter-spacing: .8px;
+      text-transform: uppercase;
     }
 
-    .service-section.alt {
-      background: #f8faf9;
+    .nb-visual-grid {
+      display: grid;
+      grid-template-columns: repeat(2,minmax(0,1fr));
+      gap: 12px;
     }
 
-    .service-card,
-    .related-card {
-      background: #ffffff;
-      border: 1px solid #e6ece7;
-      border-radius: 14px;
-      padding: 30px;
-      height: 100%;
-      box-shadow: 0 8px 28px rgba(0,0,0,.04);
-      transition: .25s ease;
+    .nb-visual-tile {
+      min-height: 135px;
+      padding: 17px;
+
+      border-radius: 13px;
+      border: 1px solid transparent;
     }
 
-    .service-card:hover,
-    .related-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 16px 35px rgba(0,0,0,.07);
-    }
-
-    .service-icon {
-      width: 52px;
-      height: 52px;
-      border-radius: 12px;
-      background: #eff9f0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 20px;
-    }
-
-    .service-icon i {
-      color: #2fa93a;
-      font-size: 26px;
-    }
-
-    .service-card h3,
-    .related-card h3 {
-      color: #25372b;
-      font-size: 20px;
-      font-weight: 700;
+    .nb-visual-tile i {
+      display: block;
+      font-size: 25px;
       margin-bottom: 12px;
     }
 
-    .service-card p,
-    .related-card p {
-      color: #647168;
+    .nb-visual-tile h3 {
+      color: var(--nb-navy);
+
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 1.4;
+
+      margin: 0 0 7px;
+    }
+
+    .nb-visual-tile p {
+      color: var(--nb-muted);
+
+      font-size: 12px;
+      line-height: 1.65;
+
+      margin: 0;
+    }
+
+    .nb-tile-blue {
+      background: #e7f3fa;
+      border-color: #dbeaf3;
+      color: var(--nb-blue);
+    }
+
+    .nb-tile-green {
+      background: #e8f5eb;
+      border-color: #d7eadd;
+      color: var(--nb-green);
+    }
+
+    .nb-tile-teal {
+      background: #e7f5f3;
+      border-color: #d5eae7;
+      color: var(--nb-teal);
+    }
+
+    .nb-tile-navy {
+      background: #edf2f8;
+      border-color: #e0e8f2;
+      color: #345e87;
+    }
+
+    .nb-visual-caption {
+      color: var(--nb-muted);
+
+      font-size: 11px;
+      font-weight: 500;
       line-height: 1.7;
+
+      text-align: center;
+
+      padding-top: 15px;
+      margin-top: 15px;
+
+      border-top: 1px solid #e5edef;
+    }
+
+    /* ==========================================
+       COMMON SECTION STYLING
+    ========================================== */
+
+    #nb-main .nb-section {
+      padding: 75px 0;
+    }
+
+    #nb-main .nb-section.alt {
+      background: #f5f8f9;
+    }
+
+    .nb-section-heading {
+      text-align: center;
+      margin-bottom: 38px;
+    }
+
+    .nb-section-heading h2 {
+      color: var(--nb-navy);
+
+      font-size: clamp(27px,3vw,38px);
+      font-weight: 750;
+      line-height: 1.3;
+      letter-spacing: -1.1px;
+
+      margin: 0 0 13px;
+    }
+
+    .nb-section-heading p {
+      color: var(--nb-muted);
+
+      max-width: 780px;
+
+      font-size: 15px;
+      line-height: 1.8;
+
+      margin: 0 auto;
+    }
+
+    .nb-section-heading::after {
+      content: "";
+
+      display: block;
+
+      width: 48px;
+      height: 3px;
+
+      border-radius: 5px;
+
+      background: linear-gradient(
+        90deg,
+        #087da8,
+        #248f3d
+      );
+
+      margin: 20px auto 0;
+    }
+
+    /* ==========================================
+       SERVICE CARDS
+    ========================================== */
+
+    .nb-card {
+      display: flex;
+      flex-direction: column;
+
+      height: 100%;
+      padding: 28px;
+
+      background: #ffffff;
+
+      border: 1px solid var(--nb-border);
+      border-radius: 19px;
+
+      box-shadow: 0 6px 24px rgba(16,38,56,.035);
+
+      transition:
+        transform .25s ease,
+        box-shadow .25s ease,
+        border-color .25s ease;
+    }
+
+    .nb-card:hover {
+      transform: translateY(-4px);
+
+      border-color: #b0d7cc;
+
+      box-shadow: 0 16px 36px rgba(16,38,56,.07);
+    }
+
+    .nb-card-icon {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      width: 53px;
+      height: 53px;
+
+      border-radius: 14px;
+
+      background: var(--nb-soft-green);
+      color: var(--nb-green);
+
+      margin-bottom: 20px;
+    }
+
+    .nb-card-icon i {
+      color: inherit;
+      font-size: 25px;
+    }
+
+    .nb-icon-blue {
+      background: var(--nb-soft-blue);
+      color: var(--nb-blue);
+    }
+
+    .nb-icon-green {
+      background: var(--nb-soft-green);
+      color: var(--nb-green);
+    }
+
+    .nb-icon-teal {
+      background: var(--nb-soft-teal);
+      color: var(--nb-teal);
+    }
+
+    .nb-icon-navy {
+      background: #edf2f8;
+      color: #345e87;
+    }
+
+    .nb-card h3 {
+      color: var(--nb-navy);
+
+      font-size: 21px;
+      font-weight: 700;
+      line-height: 1.4;
+
+      margin-bottom: 12px;
+    }
+
+    .nb-card p {
+      color: var(--nb-muted);
+
+      font-size: 14px;
+      line-height: 1.85;
+
+      margin-bottom: 18px;
+    }
+
+    .nb-card p:last-child {
       margin-bottom: 0;
     }
 
-    .check-list {
+    .nb-card-link {
+      display: inline-flex;
+      align-items: center;
+      align-self: flex-start;
+      gap: 8px;
+
+      margin-top: auto;
+
+      color: var(--nb-green-dark);
+      text-decoration: none;
+
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .nb-card-link:hover {
+      color: var(--nb-blue);
+    }
+
+    /* ==========================================
+       CHECKLISTS
+    ========================================== */
+
+    .nb-checklist {
       list-style: none;
+
       padding: 0;
       margin: 0;
     }
 
-    .check-list li {
+    .nb-checklist li {
       position: relative;
-      padding-left: 30px;
-      margin-bottom: 14px;
-      color: #647168;
-      line-height: 1.6;
-    }
 
-    .check-list li::before {
-      content: "✓";
-      position: absolute;
-      left: 0;
-      color: #2fa93a;
-      font-weight: 700;
-    }
+      padding-left: 25px;
 
-    .tech-card {
-      background: #ffffff;
-      border: 1px solid #e6ece7;
-      border-radius: 12px;
-      padding: 22px;
-      text-align: center;
-      font-weight: 700;
-      color: #25372b;
-      height: 100%;
-    }
+      color: var(--nb-muted);
 
-    .process-card {
-      background: #ffffff;
-      border: 1px solid #e6ece7;
-      border-radius: 14px;
-      padding: 28px;
-      height: 100%;
-      text-align: center;
-    }
-
-    .process-card span {
-      color: #33bc3b;
-      font-weight: 700;
-    }
-
-    .process-card h3 {
-      margin-top: 10px;
-      color: #25372b;
-      font-size: 20px;
-      font-weight: 700;
-    }
-
-    .process-card p {
-      color: #647168;
+      font-size: 13px;
       line-height: 1.7;
+
+      margin-bottom: 10px;
+    }
+
+    .nb-checklist li:last-child {
       margin-bottom: 0;
     }
 
-    .software-focus-box {
-      background: #ffffff;
-      border: 1px solid #e6ece7;
-      border-radius: 18px;
-      padding: 38px;
-      box-shadow: 0 12px 36px rgba(0,0,0,.05);
+    .nb-checklist li::before {
+      content: "\2713";
+
+      position: absolute;
+      top: 0;
+      left: 0;
+
+      color: var(--nb-green);
+
+      font-weight: 800;
     }
 
-    .software-focus-box h2 {
-      color: #25372b;
-      font-weight: 700;
+    /* ==========================================
+       BUSINESS SOLUTIONS SHOWCASE
+    ========================================== */
+
+    .nb-solution-panel {
+      height: 100%;
+
+      padding: 32px;
+
+      background:
+        radial-gradient(
+          ellipse at 95% 0%,
+          #dceef8,
+          transparent 55%
+        ),
+        linear-gradient(
+          135deg,
+          #e8f5eb,
+          #f7fafc
+        );
+
+      border: 1px solid #dfe8eb;
+      border-radius: 24px;
     }
 
-    .software-focus-box p {
-      color: #647168;
-      line-height: 1.75;
-    }
+    .nb-solution-panel h2 {
+      color: var(--nb-navy);
 
-    .software-highlight {
-      background: #f8faf9;
-      border: 1px solid #e6ece7;
-      border-radius: 14px;
-      padding: 26px;
-    }
+      font-size: 30px;
+      font-weight: 750;
 
-    .software-highlight h4 {
-      color: #25372b;
-      font-weight: 700;
-      font-size: 18px;
+      line-height: 1.3;
+
       margin-bottom: 18px;
     }
 
-    .software-highlight p {
-      color: #5e6d63;
-      margin-bottom: 11px;
+    .nb-solution-panel > p {
+      color: var(--nb-muted);
+
+      font-size: 15px;
+      line-height: 1.8;
+
+      margin-bottom: 24px;
     }
 
-    .software-highlight i {
-      color: #33bc3b;
-      margin-right: 8px;
+    .nb-solution-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+
+      background: rgba(255,255,255,.92);
+
+      border: 1px solid rgba(255,255,255,.8);
+      border-radius: 13px;
+
+      padding: 16px;
+      margin-bottom: 12px;
     }
 
-    .faq-section .service-card {
-      height: auto;
-      margin-bottom: 16px;
+    .nb-solution-item:last-child {
+      margin-bottom: 0;
     }
 
-    .faq-section .service-card:hover {
-      transform: none;
+    .nb-solution-item > i {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      flex: 0 0 42px;
+
+      width: 42px;
+      height: 42px;
+
+      background: var(--nb-soft-blue);
+      color: var(--nb-blue);
+
+      border-radius: 11px;
+
+      font-size: 20px;
     }
 
-    .service-cta {
-      background: #1f6f2b;
+    .nb-solution-item:nth-of-type(even) > i {
+      background: var(--nb-soft-green);
+      color: var(--nb-green);
+    }
+
+    .nb-solution-item strong {
+      display: block;
+
+      color: var(--nb-navy);
+      font-size: 15px;
+
+      margin-bottom: 5px;
+    }
+
+    .nb-solution-item p {
+      color: var(--nb-muted);
+
+      font-size: 13px;
+      line-height: 1.7;
+
+      margin: 0;
+    }
+
+    /* ==========================================
+       CONCEPTUAL SOFTWARE INTERFACE
+    ========================================== */
+
+    .nb-app-preview {
+      overflow: hidden;
+
+      background: #ffffff;
+
+      border: 1px solid #dce6ea;
+      border-radius: 20px;
+
+      box-shadow: 0 18px 40px rgba(16,38,56,.08);
+    }
+
+    .nb-app-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      gap: 10px;
+
+      padding: 16px 18px;
+
+      background: #102638;
       color: #ffffff;
-      padding: 80px 0;
     }
 
-    .service-cta h2 {
-      color: #ffffff;
+    .nb-app-brand {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .nb-app-brand img {
+      width: 30px;
+      height: 30px;
+
+      background: #ffffff;
+
+      border-radius: 6px;
+      padding: 3px;
+
+      object-fit: contain;
+    }
+
+    .nb-app-topbar > span {
+      color: #b5d8e3;
+
+      font-size: 10px;
+      letter-spacing: .2px;
+    }
+
+    .nb-app-body {
+      padding: 22px;
+
+      background: #f6f9fa;
+    }
+
+    .nb-app-heading {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      gap: 10px;
+
+      margin-bottom: 20px;
+    }
+
+    .nb-app-heading strong {
+      color: var(--nb-navy);
+      font-size: 17px;
       font-weight: 700;
     }
 
-    .service-cta p {
-      color: rgba(255,255,255,.88);
-      font-size: 18px;
+    .nb-app-heading span {
+      color: var(--nb-muted);
+      font-size: 10px;
     }
 
-    /* PREMIUM FOOTER */
-
-    .footer-premium {
-      background: #0d1726;
-      color: #cbd5e1;
-      padding: 46px 0 18px;
-    }
-
-    .footer-brand {
-      display: inline-flex;
-      align-items: center;
+    .nb-app-modules {
+      display: grid;
+      grid-template-columns: repeat(2,minmax(0,1fr));
       gap: 12px;
-      color: #ffffff;
-      text-decoration: none;
+    }
+
+    .nb-app-module {
+      min-width: 0;
+
+      background: #ffffff;
+      border: 1px solid #e0e8eb;
+      border-radius: 10px;
+
+      padding: 16px;
+    }
+
+    .nb-app-module i {
+      display: block;
+
+      color: var(--nb-blue);
+      font-size: 23px;
+
+      margin-bottom: 12px;
+    }
+
+    .nb-app-module:nth-child(even) i {
+      color: var(--nb-green);
+    }
+
+    .nb-app-module strong {
+      display: block;
+
+      color: var(--nb-navy);
+      font-size: 13px;
+
+      margin-bottom: 6px;
+    }
+
+    .nb-app-module span {
+      display: block;
+
+      color: var(--nb-muted);
+      font-size: 11px;
+      line-height: 1.6;
+    }
+
+    .nb-app-workflow {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+
+      gap: 9px;
+
+      margin-top: 18px;
+      padding: 15px 10px;
+
+      border: 1px solid #e0e8eb;
+      border-radius: 10px;
+
+      background: #ffffff;
+    }
+
+    .nb-app-workflow span {
+      color: var(--nb-green-dark);
+      background: var(--nb-soft-green);
+
+      font-size: 11px;
+      font-weight: 600;
+
+      border-radius: 7px;
+      padding: 8px 10px;
+    }
+
+    .nb-app-workflow i {
+      color: #8495a1;
+      font-size: 11px;
+    }
+
+    .nb-app-caption {
+      padding: 12px 16px;
+
+      color: var(--nb-muted);
+
+      font-size: 11px;
+      line-height: 1.6;
+      text-align: center;
+
+      border-top: 1px solid #e3ebee;
+    }
+
+    /* ==========================================
+       DEVELOPMENT PROCESS
+    ========================================== */
+
+    .nb-process-card {
+      height: 100%;
+
+      padding: 24px 18px;
+
+      background: #ffffff;
+
+      border: 1px solid var(--nb-border);
+      border-radius: 17px;
+
+      text-align: center;
+
+      transition:
+        transform .25s ease,
+        box-shadow .25s ease;
+    }
+
+    .nb-process-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 28px rgba(16,38,56,.06);
+    }
+
+    .nb-step-number {
+      display: block;
+
+      color: #687d8d;
+
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+
       margin-bottom: 16px;
     }
 
-    .footer-logo {
+    .nb-process-card i {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+
+      width: 48px;
+      height: 48px;
+
+      background: var(--nb-soft-green);
+      color: var(--nb-green);
+
+      border-radius: 13px;
+
+      font-size: 23px;
+    }
+
+    #development-process .row > div:nth-child(odd)
+    .nb-process-card i {
+      background: var(--nb-soft-blue);
+      color: var(--nb-blue);
+    }
+
+    .nb-process-card h3 {
+      color: var(--nb-navy);
+
+      font-size: 17px;
+      font-weight: 700;
+
+      margin: 18px 0 10px;
+    }
+
+    .nb-process-card p {
+      color: var(--nb-muted);
+
+      font-size: 13px;
+      line-height: 1.75;
+
+      margin: 0;
+    }
+
+    /* ==========================================
+       ENGAGEMENT MODELS
+    ========================================== */
+
+    .nb-engagement-card {
+      position: relative;
+
+      padding-top: 32px;
+
+      overflow: hidden;
+    }
+
+    .nb-engagement-card::before {
+      content: "";
+
+      position: absolute;
+
+      top: 0;
+      left: 0;
+      right: 0;
+
+      height: 4px;
+
+      background: var(--nb-blue);
+    }
+
+    .nb-engagement-card.recurring::before {
+      background: var(--nb-green);
+    }
+
+    .nb-engagement-card.enhancement::before {
+      background: var(--nb-teal);
+    }
+
+    .nb-engagement-type {
+      color: var(--nb-blue-dark);
+
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .6px;
+      text-transform: uppercase;
+
+      margin-bottom: 15px;
+    }
+
+    .nb-engagement-card.recurring
+    .nb-engagement-type {
+      color: var(--nb-green-dark);
+    }
+
+    .nb-engagement-card.enhancement
+    .nb-engagement-type {
+      color: var(--nb-teal);
+    }
+
+    .nb-engagement-card .nb-checklist {
+      padding-top: 6px;
+      margin-bottom: 24px;
+    }
+
+    /* ==========================================
+       SOFTWARE PRODUCTS
+    ========================================== */
+
+    .nb-product-banner {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+
+      min-height: 165px;
+
+      padding: 18px;
+
+      border-radius: 14px;
+
+      margin-bottom: 23px;
+    }
+
+    .nb-product-banner.endpoint {
+      background: linear-gradient(
+        135deg,
+        #e1ecfd,
+        #f0f5ff
+      );
+    }
+
+    .nb-product-banner.threat {
+      background: linear-gradient(
+        135deg,
+        #e2f5e9,
+        #f1faf4
+      );
+    }
+
+    .nb-product-banner.utilities {
+      background: linear-gradient(
+        135deg,
+        #ece7fc,
+        #f8f5ff
+      );
+    }
+
+    .nb-product-type {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      color: var(--nb-muted);
+
+      font-size: 10px;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+
+    .nb-product-type i {
+      font-size: 18px;
+    }
+
+    .nb-product-name {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+
+      color: var(--nb-navy);
+
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -.8px;
+    }
+
+    .nb-product-name i {
+      color: #315bb5;
+      font-size: 32px;
+    }
+
+    .threat .nb-product-name i {
+      color: #16865e;
+    }
+
+    .utilities .nb-product-name i {
+      color: #7953ba;
+    }
+
+    .nb-product-caption {
+      color: var(--nb-muted);
+
+      font-size: 11px;
+      text-align: center;
+    }
+
+    /* ==========================================
+       SOFTWARE MAINTENANCE
+    ========================================== */
+
+    .nb-maintenance-panel {
+      padding: 34px;
+
+      background: linear-gradient(
+        125deg,
+        #ffffff,
+        #edf7f8
+      );
+
+      border: 1px solid var(--nb-border);
+      border-radius: 23px;
+    }
+
+    .nb-maintenance-panel h2 {
+      color: var(--nb-navy);
+
+      font-size: clamp(27px,3vw,35px);
+      font-weight: 750;
+      line-height: 1.3;
+
+      margin-bottom: 17px;
+    }
+
+    .nb-maintenance-panel p {
+      color: var(--nb-muted);
+
+      font-size: 15px;
+      line-height: 1.8;
+    }
+
+    .nb-maintenance-list {
+      display: grid;
+      grid-template-columns: repeat(2,minmax(0,1fr));
+      gap: 12px;
+    }
+
+    .nb-maintenance-item {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+
+      padding: 17px 14px;
+
+      background: #ffffff;
+
+      border: 1px solid #deeaed;
+      border-radius: 12px;
+
+      color: var(--nb-navy);
+
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 1.5;
+    }
+
+    .nb-maintenance-item i {
+      color: var(--nb-green);
+      font-size: 19px;
+    }
+
+    .nb-scope-note {
+      color: var(--nb-muted);
+
+      font-size: 12px;
+      line-height: 1.7;
+
+      margin-top: 20px;
+    }
+
+    /* ==========================================
+       BUTTONS
+    ========================================== */
+
+    #nb-main .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+
+      border-radius: 10px;
+
+      padding: 12px 20px;
+
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    #nb-main .btn-success {
+      background: var(--nb-green-dark);
+      border-color: var(--nb-green-dark);
+
+      color: #ffffff;
+    }
+
+    #nb-main .btn-success:hover {
+      background: #135729;
+      border-color: #135729;
+    }
+
+    #nb-main .btn-outline-success {
+      color: var(--nb-green-dark);
+      border-color: #a4cdb0;
+    }
+
+    #nb-main .btn-outline-success:hover {
+      background: var(--nb-green-dark);
+      border-color: var(--nb-green-dark);
+
+      color: #ffffff;
+    }
+
+    /* ==========================================
+       FAQ
+    ========================================== */
+
+    .nb-faq {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    .nb-faq details {
+      background: #ffffff;
+
+      border: 1px solid var(--nb-border);
+      border-radius: 13px;
+
+      overflow: hidden;
+
+      margin-bottom: 12px;
+    }
+
+    .nb-faq summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      gap: 15px;
+
+      padding: 20px 24px;
+
+      color: var(--nb-navy);
+
+      font-size: 15px;
+      font-weight: 600;
+
+      cursor: pointer;
+
+      list-style: none;
+    }
+
+    .nb-faq summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .nb-faq summary::after {
+      content: "+";
+
+      flex-shrink: 0;
+
+      color: var(--nb-green);
+
+      font-size: 22px;
+      font-weight: 400;
+    }
+
+    .nb-faq details[open] summary {
+      background: #f6faf8;
+    }
+
+    .nb-faq details[open] summary::after {
+      content: "\2212";
+    }
+
+    .nb-faq-answer {
+      padding: 2px 24px 20px;
+
+      color: var(--nb-muted);
+
+      font-size: 14px;
+      line-height: 1.85;
+    }
+
+    .nb-faq-answer p {
+      margin: 12px 0 0;
+    }
+
+    /* ==========================================
+       FINAL CALL TO ACTION
+    ========================================== */
+
+    .nb-final-cta {
+      position: relative;
+      overflow: hidden;
+
+      padding: 75px 20px;
+
+      color: #ffffff;
+
+      background:
+        radial-gradient(
+          ellipse at 95% 10%,
+          rgba(89,208,167,.18),
+          transparent 55%
+        ),
+        linear-gradient(
+          115deg,
+          #102638 0%,
+          #086184 48%,
+          #196b31 100%
+        );
+    }
+
+    .nb-final-cta h2 {
+      color: #ffffff;
+
+      max-width: 900px;
+
+      font-size: clamp(28px,3vw,40px);
+      font-weight: 750;
+      line-height: 1.3;
+
+      margin: 0 auto 17px;
+    }
+
+    .nb-final-cta p {
+      color: #e0eef0;
+
+      max-width: 700px;
+
+      font-size: 16px;
+      line-height: 1.8;
+
+      margin: 0 auto;
+    }
+
+    #nb-main .nb-final-cta .btn-light {
+      background: #ffffff;
+      color: var(--nb-green-dark);
+      border-color: #ffffff;
+    }
+
+    #nb-main .nb-final-cta .btn-outline-light {
+      color: #ffffff;
+      border-color: rgba(255,255,255,.55);
+    }
+
+    #nb-main .nb-final-cta .btn-outline-light:hover {
+      background: rgba(255,255,255,.12);
+    }
+
+    /* ==========================================
+       CORPORATE FOOTER
+    ========================================== */
+
+    #footer.footer-premium {
+      background: #0d1726;
+      color: #b6c3d2;
+
+      padding: 50px 0 23px;
+    }
+
+    .nb-footer-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr 1fr 1fr 1.15fr;
+      gap: 28px;
+    }
+
+    #footer .footer-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+
+      color: #ffffff;
+      text-decoration: none;
+
+      margin-bottom: 18px;
+    }
+
+    #footer .footer-logo {
       width: 42px;
       height: 42px;
+
       object-fit: contain;
+
       background: #ffffff;
       border-radius: 10px;
       padding: 5px;
     }
 
-    .footer-brand span {
-      font-family: "Raleway", sans-serif;
-      font-size: 23px;
+    #footer .footer-brand span {
+      color: #ffffff;
+
+      font-size: 22px;
       font-weight: 700;
     }
 
-    .footer-description {
-      max-width: 340px;
-      color: #94a3b8;
-      line-height: 1.7;
-      font-size: 14px;
-      margin-bottom: 18px;
+    #footer .footer-description {
+      color: #b6c3d2;
+
+      font-size: 13px;
+      line-height: 1.8;
     }
 
-    .footer-social a {
-      width: 36px;
-      height: 36px;
+    #footer .footer-social {
+      display: flex;
+      gap: 9px;
+    }
+
+    #footer .footer-social a {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      border: 1px solid rgba(255,255,255,.10);
-      background: rgba(255,255,255,.04);
+
+      width: 36px;
+      height: 36px;
+
       color: #e2e8f0;
+
+      background: rgba(255,255,255,.05);
+      border: 1px solid rgba(255,255,255,.12);
       border-radius: 9px;
+
       text-decoration: none;
     }
 
-    .footer-social a:hover {
-      background: #1f6f2b;
-      border-color: #1f6f2b;
+    #footer .footer-heading {
       color: #ffffff;
-    }
 
-    .footer-heading {
-      color: #ffffff;
-      font-size: 15px;
+      font-size: 14px;
       font-weight: 700;
-      margin: 4px 0 17px;
+
+      margin: 5px 0 20px;
     }
 
-    .footer-links-grid {
-      display: grid;
-      grid-template-columns: repeat(2,minmax(0,1fr));
-      gap: 10px 24px;
+    #footer .nb-footer-links {
+      display: flex;
+      flex-direction: column;
+
+      gap: 12px;
     }
 
-    .footer-links-grid a,
-    .footer-contact-item a {
-      color: #aeb9c8;
+    #footer .nb-footer-links a {
+      color: #b6c3d2;
+
+      font-size: 12px;
+      line-height: 1.6;
+
       text-decoration: none;
-      font-size: 14px;
     }
 
-    .footer-links-grid a:hover,
-    .footer-contact-item a:hover {
+    #footer .nb-footer-links a:hover {
       color: #ffffff;
     }
 
-    .footer-contact-item {
+    #footer .footer-contact-item {
       display: flex;
-      gap: 10px;
-      color: #aeb9c8;
-      font-size: 14px;
-      margin-bottom: 12px;
+      align-items: flex-start;
+      gap: 9px;
+
+      color: #b6c3d2;
+
+      font-size: 12px;
+      line-height: 1.7;
+
+      margin-bottom: 14px;
+
+      overflow-wrap: anywhere;
     }
 
-    .footer-contact-item i {
-      color: #49c354;
+    #footer .footer-contact-item i {
+      color: #79dba7;
+      font-size: 16px;
     }
 
-    .footer-whatsapp {
+    #footer .footer-contact-item a {
+      color: #b6c3d2;
+      text-decoration: none;
+    }
+
+    #footer .footer-whatsapp {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
-      margin-top: 5px;
-      padding: 8px 13px;
-      border-radius: 9px;
-      border: 1px solid rgba(73,195,84,.35);
+      gap: 7px;
+
+      padding: 9px 13px;
+
       background: rgba(73,195,84,.08);
-      color: #67d970;
+      border: 1px solid rgba(73,195,84,.35);
+      border-radius: 9px;
+
+      color: #79dba7;
+
+      font-size: 12px;
+      font-weight: 600;
+
       text-decoration: none;
+    }
+
+    #footer .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+
+      gap: 12px;
+
+      padding-top: 22px;
+      margin-top: 38px;
+
+      border-top: 1px solid rgba(255,255,255,.10);
+
+      color: #9caec0;
+
+      font-size: 12px;
+    }
+
+    #footer .footer-legal {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    #footer .footer-legal a {
+      color: #9caec0;
+
+      font-size: 12px;
+      text-decoration: none;
+    }
+
+    /* ==========================================
+       FLOATING CONTACT BUTTONS
+    ========================================== */
+
+    .nb-floating-contact {
+      position: fixed;
+
+      right: 20px;
+      bottom: 76px;
+
+      display: flex;
+      flex-direction: column;
+
+      gap: 9px;
+
+      z-index: 998;
+    }
+
+    .nb-floating-contact a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+
+      min-width: 115px;
+      min-height: 43px;
+
+      padding: 10px 17px;
+
+      border-radius: 30px;
+
       font-size: 13px;
       font-weight: 600;
+
+      text-decoration: none;
+
+      box-shadow: 0 5px 18px rgba(16,38,56,.13);
     }
 
-    .footer-whatsapp:hover {
-      background: #25D366;
+    .nb-floating-contact .nb-call {
+      color: var(--nb-green-dark);
+      background: #ffffff;
+
+      border: 1px solid #a4cdb0;
+    }
+
+    .nb-floating-contact .nb-whatsapp {
       color: #ffffff;
+      background: #12834b;
+
+      border: 1px solid #12834b;
     }
 
-    .footer-bottom {
-      margin-top: 34px;
-      padding-top: 17px;
-      border-top: 1px solid rgba(255,255,255,.08);
-      display: flex;
-      justify-content: space-between;
-      gap: 16px;
-      color: #718096;
-      font-size: 12.5px;
+    .back-to-top {
+      right: 20px !important;
+      bottom: 18px !important;
+
+      border-radius: 10px !important;
+
+      background: var(--nb-green) !important;
     }
 
-    @media(max-width:768px) {
+    /* ==========================================
+       RESPONSIVE DESIGN
+    ========================================== */
 
-      .service-hero h1 {
-        font-size: 34px;
+    @media (min-width: 992px) {
+
+      .nb-software-hero .nb-hero-content {
+        width: 54%;
+        padding-right: 30px;
       }
 
-      .service-hero p {
-        font-size: 17px;
+      .nb-software-hero .nb-hero-visual-column {
+        width: 46%;
       }
 
-      .hero-icon {
-        width: 140px;
-        height: 140px;
+    }
+
+    @media (max-width: 1199px) {
+
+      .nb-footer-grid {
+        grid-template-columns: repeat(3,minmax(0,1fr));
       }
 
-      .footer-links-grid {
-        grid-template-columns: 1fr 1fr;
+    }
+
+    @media (max-width: 991px) {
+
+      .nb-software-hero {
+        padding: 105px 0 50px;
       }
 
-      .footer-bottom {
-        flex-direction: column;
+      .nb-software-hero h1 {
+        font-size: clamp(35px,6vw,48px);
+        letter-spacing: -1.4px;
+      }
+
+      .nb-software-visual {
+        max-width: 540px;
+
+        margin: 10px auto 0;
+      }
+
+      #nb-main .nb-section {
+        padding: 60px 0;
+      }
+
+      .nb-footer-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+      }
+
+    }
+
+    @media (max-width: 575px) {
+
+      .nb-software-hero {
+        padding: 95px 0 35px;
+      }
+
+      .nb-breadcrumbs {
+        font-size: 11px;
+
+        margin-bottom: 22px;
+      }
+
+      .nb-software-hero h1 {
+        font-size: 35px;
+        letter-spacing: -1.2px;
+      }
+
+      .nb-hero-description {
+        font-size: 15px;
+        line-height: 1.75;
+
+        margin-bottom: 21px;
+      }
+
+      .nb-service-label {
+        font-size: 10px;
+      }
+
+      .nb-software-hero .btn {
+        font-size: 12px;
+
+        padding: 11px 15px;
+
+        min-height: 45px;
+      }
+
+      .nb-hero-notes {
+        font-size: 11px;
+      }
+
+      .nb-software-visual {
+        padding: 15px;
+
+        border-radius: 18px;
+      }
+
+      .nb-visual-brand {
+        gap: 13px;
+      }
+
+      .nb-visual-brand img {
+        width: 68px;
+      }
+
+      .nb-visual-brand strong {
+        font-size: 21px;
+      }
+
+      .nb-visual-brand span {
+        font-size: 9px;
+      }
+
+      .nb-visual-tile {
+        min-height: 130px;
+
+        padding: 13px;
+      }
+
+      .nb-visual-tile h3 {
+        font-size: 13px;
+      }
+
+      .nb-visual-tile p {
+        font-size: 11px;
+      }
+
+      #nb-main .nb-section {
+        padding: 48px 0;
+      }
+
+      .nb-section-heading h2 {
+        font-size: 28px;
+      }
+
+      .nb-section-heading p {
+        font-size: 14px;
+      }
+
+      .nb-card {
+        padding: 23px;
+      }
+
+      .nb-card h3 {
+        font-size: 20px;
+      }
+
+      .nb-solution-panel {
+        padding: 22px;
+      }
+
+      .nb-solution-panel h2 {
+        font-size: 27px;
+      }
+
+      .nb-app-body {
+        padding: 15px;
+      }
+
+      .nb-app-module {
+        padding: 13px;
+      }
+
+      .nb-maintenance-panel {
+        padding: 23px;
+      }
+
+      .nb-maintenance-list {
+        grid-template-columns: 1fr;
+      }
+
+      .nb-product-name {
+        font-size: 22px;
+      }
+
+      .nb-faq summary {
+        padding: 17px 18px;
+        font-size: 14px;
+      }
+
+      .nb-faq-answer {
+        padding: 2px 18px 18px;
+      }
+
+      .nb-final-cta {
+        padding: 55px 16px;
+      }
+
+      .nb-footer-grid {
+        gap: 28px 18px;
+      }
+
+      .nb-footer-brand-column,
+      .nb-footer-contact-column {
+        grid-column: 1 / -1;
+      }
+
+      #footer.footer-premium {
+        padding-bottom: 145px;
+      }
+
+      .nb-floating-contact {
+        right: 12px;
+        bottom: 72px;
+      }
+
+      .nb-floating-contact a {
+        min-width: 100px;
+        min-height: 38px;
+
+        padding: 8px 12px;
+
+        font-size: 12px;
+      }
+
+      .back-to-top {
+        right: 12px !important;
+        bottom: 14px !important;
+      }
+
+    }
+
+    @media (max-width: 350px) {
+
+      .nb-software-hero h1 {
+        font-size: 30px;
+      }
+
+      .nb-visual-grid,
+      .nb-app-modules,
+      .nb-footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      html {
+        scroll-behavior: auto !important;
+      }
+
+      .nb-card,
+      .nb-process-card {
+        transition: none !important;
+      }
+
+      .nb-card:hover,
+      .nb-process-card:hover {
+        transform: none !important;
       }
 
     }
@@ -436,6 +1980,9 @@
 
 <body>
 
+<!-- ==========================================
+     HEADER
+========================================== -->
 
 <header id="header"
         class="fixed-top d-flex align-items-center">
@@ -452,19 +1999,17 @@
 
     </div>
 
-
     <nav id="navbar" class="navbar">
 
       <ul>
 
-        <li>
-          <a href="/">Home</a>
-        </li>
+        <li><a href="/">Home</a></li>
 
+        <!-- SERVICES -->
 
         <li class="dropdown">
 
-          <a class="active" href="/#services">
+          <a href="/#services">
 
             <span>Services</span>
             <i class="bi bi-chevron-down"></i>
@@ -474,8 +2019,16 @@
           <ul>
 
             <li>
+              <a href="/services/web-software/"
+                 class="active"
+                 aria-current="page">
+                Software Development
+              </a>
+            </li>
+
+            <li>
               <a href="/services/managed-it/">
-                Managed IT & AMC
+                Managed IT Services
               </a>
             </li>
 
@@ -492,14 +2045,8 @@
             </li>
 
             <li>
-              <a href="/services/cloud-security/">
-                Cloud Security
-              </a>
-            </li>
-
-            <li>
               <a href="/services/devops-automation/">
-                DevOps & Automation
+                DevOps &amp; Automation
               </a>
             </li>
 
@@ -510,15 +2057,14 @@
             </li>
 
             <li>
-              <a class="active"
-                 href="/services/web-software/">
-                Web & Software
+              <a href="/services/cloud-security/">
+                Cloud Security
               </a>
             </li>
 
             <li>
               <a href="/services/backup-continuity/">
-                Backup & Continuity
+                Backup &amp; Continuity
               </a>
             </li>
 
@@ -532,6 +2078,7 @@
 
         </li>
 
+        <!-- PRODUCTS AND TOOLS -->
 
         <li class="dropdown">
 
@@ -555,15 +2102,26 @@
             </li>
 
             <li>
-              <a href="/tools/pdf/">
-                PDF Tools
+              <a href="/tools/endpoint360/">
+                Endpoint360
               </a>
+            </li>
+
+            <li>
+              <a href="/tools/threat360/">
+                Threat360
+              </a>
+            </li>
+
+            <li>
+              <a href="/tools/pdf/">PDF Tools</a>
             </li>
 
           </ul>
 
         </li>
 
+        <!-- CASE STUDIES -->
 
         <li class="dropdown">
 
@@ -577,9 +2135,7 @@
           <ul>
 
             <li>
-              <a href="/case-studies/">
-                All Case Studies
-              </a>
+              <a href="/case-studies/">All Case Studies</a>
             </li>
 
             <li>
@@ -598,10 +2154,7 @@
 
         </li>
 
-
-        <li>
-          <a href="/#about">About</a>
-        </li>
+        <li><a href="/#about">About</a></li>
 
         <li>
           <a href="/company-story/">Company Story</a>
@@ -611,17 +2164,12 @@
           <a href="/academy/">Academy</a>
         </li>
 
-        <li>
-          <a href="/#contact">Contact</a>
-        </li>
+        <li><a href="/#contact">Contact</a></li>
 
         <li>
 
-          <a class="getstarted"
-             href="/#it-assessment">
-
-            Request IT Assessment
-
+          <a class="getstarted" href="/#enquiry">
+            Talk to Us
           </a>
 
         </li>
@@ -636,59 +2184,196 @@
 
 </header>
 
+<main id="nb-main">
 
-<section class="service-hero">
+<!-- ==========================================
+     SOFTWARE DEVELOPMENT HERO
+========================================== -->
+
+<section class="nb-software-hero">
 
   <div class="container">
 
-    <div class="row align-items-center gy-4">
+    <nav class="nb-breadcrumbs"
+         aria-label="Breadcrumb">
 
-      <div class="col-lg-8">
+      <a href="/">Home</a>
 
-        <div class="service-label">
+      <i class="bi bi-chevron-right"></i>
+
+      <a href="/#services">Services</a>
+
+      <i class="bi bi-chevron-right"></i>
+
+      <span aria-current="page">
+        Software Development
+      </span>
+
+    </nav>
+
+    <div class="row gy-4 gx-lg-5 align-items-center">
+
+      <!-- LEFT CONTENT -->
+
+      <div class="col-lg-6 nb-hero-content">
+
+        <div class="nb-service-label">
 
           <i class="bi bi-code-slash"></i>
-          Nanobricks Technology Services
+
+          Nanobricks Software Development
 
         </div>
 
         <h1>
-          Web & Software Solutions
+
+          Your ideas.
+
+          <span>Our software expertise.</span>
+
         </h1>
 
-        <p>
+        <p class="nb-hero-description">
 
-          Build websites, web applications, business portals,
-          APIs and custom digital solutions designed around
-          real business requirements.
+          Build software that works the way your business does.
+          From custom applications and professional websites
+          to digital platforms, business automation and system
+          integrations, we create solutions around your needs.
 
         </p>
 
-        <div class="d-flex flex-wrap gap-3 mt-4">
+        <div class="nb-hero-buttons">
 
-          <a href="/#it-assessment"
-             class="btn btn-success btn-lg">
+          <a href="/#enquiry"
+             class="btn btn-success"
+             onclick="gtag('event','software_project_enquiry');">
 
             Discuss Your Project
+
+            <i class="bi bi-arrow-right"></i>
 
           </a>
 
           <a href="#software-services"
-             class="btn btn-outline-dark btn-lg">
+             class="btn btn-outline-dark">
 
-            Explore Software Services
+            Explore Our Services
 
           </a>
 
         </div>
 
+        <div class="nb-hero-notes">
+
+          <span>
+
+            <i class="bi bi-check-circle"></i>
+
+            Custom Development
+
+          </span>
+
+          <span>
+
+            <i class="bi bi-check-circle"></i>
+
+            Business-Focused Design
+
+          </span>
+
+          <span>
+
+            <i class="bi bi-check-circle"></i>
+
+            Ongoing Support
+
+          </span>
+
+        </div>
+
       </div>
 
+      <!-- RIGHT BRAND SHOWCASE -->
 
-      <div class="col-lg-4 text-center">
+      <div class="col-lg-6 nb-hero-visual-column">
 
-        <div class="hero-icon">
-          <i class="bi bi-code-slash"></i>
+        <div class="nb-software-visual">
+
+          <div class="nb-visual-accent"></div>
+
+          <div class="nb-visual-brand">
+
+            <img src="/assets/img/nano-log.png"
+                 alt="Nanobricks logo">
+
+            <div>
+
+              <strong>NANOBRICKS</strong>
+
+              <span>Software Development</span>
+
+            </div>
+
+          </div>
+
+          <div class="nb-visual-grid">
+
+            <div class="nb-visual-tile nb-tile-blue">
+
+              <i class="bi bi-window-stack"></i>
+
+              <h3>Custom Applications</h3>
+
+              <p>
+                Software built around your business processes.
+              </p>
+
+            </div>
+
+            <div class="nb-visual-tile nb-tile-green">
+
+              <i class="bi bi-globe2"></i>
+
+              <h3>Digital Experiences</h3>
+
+              <p>
+                Professional websites and customer platforms.
+              </p>
+
+            </div>
+
+            <div class="nb-visual-tile nb-tile-teal">
+
+              <i class="bi bi-diagram-3"></i>
+
+              <h3>Business Automation</h3>
+
+              <p>
+                Connected workflows and simplified operations.
+              </p>
+
+            </div>
+
+            <div class="nb-visual-tile nb-tile-navy">
+
+              <i class="bi bi-tools"></i>
+
+              <h3>Software Support</h3>
+
+              <p>
+                Ongoing maintenance and improvements.
+              </p>
+
+            </div>
+
+          </div>
+
+          <div class="nb-visual-caption">
+
+            Understand. Design. Develop. Deliver. Improve.
+
+          </div>
+
         </div>
 
       </div>
@@ -699,322 +2384,633 @@
 
 </section>
 
-
-<main>
-
-
-<section class="service-section">
-
-  <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        Software Built Around Your Business Requirements
-      </h2>
-
-      <p>
-        From professional websites to custom web applications and internal tools.
-      </p>
-
-    </div>
-
-
-    <div class="row gy-4">
-
-      <div class="col-lg-4">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-window"></i>
-          </div>
-
-          <h3>Professional Websites</h3>
-
-          <p>
-            Responsive websites designed around your services, brand and customer requirements.
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-laptop"></i>
-          </div>
-
-          <h3>Web Applications</h3>
-
-          <p>
-            Browser-based applications for business workflows, portals and digital services.
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-gear"></i>
-          </div>
-
-          <h3>Business Automation</h3>
-
-          <p>
-            Reduce repetitive manual work with digital workflows and custom automation.
-          </p>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
+<!-- ==========================================
+     SOFTWARE DEVELOPMENT SERVICES
+========================================== -->
 
 <section id="software-services"
-         class="service-section alt">
+         class="nb-section alt">
 
   <div class="container">
 
-    <div class="section-title">
+    <div class="nb-section-heading">
 
-      <h2>
-        Web & Software Services
-      </h2>
+      <h2>Our Software Development Services</h2>
 
       <p>
-        Flexible development services for startups, businesses and institutions.
+
+        Flexible software and digital solutions for startups,
+        growing businesses, professional organizations and institutions.
+
       </p>
 
     </div>
 
-
     <div class="row gy-4">
 
-      <div class="col-lg-4 col-md-6">
-        <div class="service-card">
-          <div class="service-icon"><i class="bi bi-globe"></i></div>
-          <h3>Business Website Development</h3>
-          <p>Responsive websites for companies, startups, institutions and professional services.</p>
-        </div>
-      </div>
+      <!-- CUSTOM SOFTWARE -->
 
       <div class="col-lg-4 col-md-6">
-        <div class="service-card">
-          <div class="service-icon"><i class="bi bi-layout-text-window"></i></div>
-          <h3>Landing Pages</h3>
-          <p>Focused pages for campaigns, products, services, programs and lead generation.</p>
-        </div>
-      </div>
 
-      <div class="col-lg-4 col-md-6">
-        <div class="service-card">
-          <div class="service-icon"><i class="bi bi-window-stack"></i></div>
-          <h3>Web Applications</h3>
-          <p>Custom applications built around specific workflows and user requirements.</p>
-        </div>
-      </div>
+        <article class="nb-card">
 
-      <div class="col-lg-4 col-md-6">
-        <div class="service-card">
-          <div class="service-icon"><i class="bi bi-person-workspace"></i></div>
-          <h3>Business Portals</h3>
-          <p>Internal or customer-facing portals for information, workflows and services.</p>
-        </div>
-      </div>
+          <div class="nb-card-icon nb-icon-blue">
 
-      <div class="col-lg-4 col-md-6">
-        <div class="service-card">
-          <div class="service-icon"><i class="bi bi-braces"></i></div>
-          <h3>API Development</h3>
-          <p>API development and integration for connecting applications and business systems.</p>
-        </div>
-      </div>
+            <i class="bi bi-code-slash"></i>
 
-      <div class="col-lg-4 col-md-6">
-        <div class="service-card">
-          <div class="service-icon"><i class="bi bi-arrow-left-right"></i></div>
-          <h3>System Integration</h3>
-          <p>Connect supported applications and platforms to improve information flow.</p>
-        </div>
-      </div>
-
-      <div class="col-lg-4 col-md-6">
-        <div class="service-card">
-          <div class="service-icon"><i class="bi bi-robot"></i></div>
-          <h3>Workflow Automation</h3>
-          <p>Automate repetitive activities using APIs, scripts and custom workflows.</p>
-        </div>
-      </div>
-
-      <div class="col-lg-4 col-md-6">
-        <div class="service-card">
-          <div class="service-icon"><i class="bi bi-cloud-arrow-up"></i></div>
-          <h3>Cloud Deployment</h3>
-          <p>Deploy supported websites and applications to suitable cloud environments.</p>
-        </div>
-      </div>
-
-      <div class="col-lg-4 col-md-6">
-        <div class="service-card">
-          <div class="service-icon"><i class="bi bi-tools"></i></div>
-          <h3>Website Maintenance & AMC</h3>
-          <p>Ongoing content updates, backup checks, SSL monitoring and minor website maintenance.</p>
-        </div>
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<section class="service-section">
-
-  <div class="container">
-
-    <div class="software-focus-box">
-
-      <div class="row align-items-center gy-4">
-
-        <div class="col-lg-7">
-
-          <div class="service-label">
-            <i class="bi bi-window-stack"></i>
-            Business-Focused Development
           </div>
 
-          <h2>
-            Build What the Business Actually Needs
-          </h2>
+          <h3>Custom Software Development</h3>
 
           <p>
 
-            Good software starts with understanding users,
-            business processes and the problem being solved.
+            Build applications tailored to your business
+            requirements instead of adapting your business
+            to limitations in existing software.
 
           </p>
 
-          <p>
+          <ul class="nb-checklist">
 
-            Nanobricks can help turn a requirement into a practical
-            website, portal, workflow, API integration or custom web application.
+            <li>Internal business applications</li>
 
-          </p>
+            <li>Department-specific software</li>
 
-          <div class="d-flex flex-wrap gap-3 mt-4">
+            <li>Custom operational tools</li>
 
-            <a href="/#enquiry"
-               class="btn btn-success">
-              Discuss Your Project
-            </a>
+            <li>Software modernization</li>
 
-            <a href="/services/devops-automation/"
-               class="btn btn-outline-success">
-              Explore DevOps
-            </a>
+          </ul>
 
-          </div>
-
-        </div>
-
-
-        <div class="col-lg-5">
-
-          <div class="software-highlight">
-
-            <h4>
-              Solutions We Can Deliver
-            </h4>
-
-            <p><i class="bi bi-check-circle-fill"></i> Business websites</p>
-            <p><i class="bi bi-check-circle-fill"></i> Web applications</p>
-            <p><i class="bi bi-check-circle-fill"></i> Customer portals</p>
-            <p><i class="bi bi-check-circle-fill"></i> Internal tools</p>
-            <p><i class="bi bi-check-circle-fill"></i> APIs & integrations</p>
-            <p><i class="bi bi-check-circle-fill"></i> Workflow automation</p>
-            <p><i class="bi bi-check-circle-fill"></i> Cloud deployment</p>
-
-          </div>
-
-        </div>
+        </article>
 
       </div>
 
-    </div>
+      <!-- WEBSITE DEVELOPMENT -->
 
-  </div>
+      <div class="col-lg-4 col-md-6">
 
-</section>
+        <article class="nb-card">
 
+          <div class="nb-card-icon nb-icon-green">
 
-<section class="service-section alt">
+            <i class="bi bi-globe2"></i>
 
-  <div class="container">
+          </div>
 
-    <div class="row gy-5">
+          <h3>Website Development</h3>
 
-      <div class="col-lg-6">
+          <p>
 
-        <div class="service-card">
+            Professional websites that communicate your brand,
+            showcase your services and help customers connect
+            with your business.
 
-          <h3>
-            Solutions We Can Build
-          </h3>
+          </p>
 
-          <ul class="check-list mt-4">
+          <ul class="nb-checklist">
 
             <li>Corporate and business websites</li>
-            <li>Startup websites</li>
-            <li>College and institution websites</li>
-            <li>Customer portals</li>
-            <li>Internal business tools</li>
-            <li>Lead and enquiry systems</li>
-            <li>Dashboard applications</li>
-            <li>API-based integrations</li>
-            <li>Workflow automation</li>
+
+            <li>Startup and institutional websites</li>
+
+            <li>Product and service landing pages</li>
+
+            <li>Responsive and search-friendly design</li>
 
           </ul>
 
-        </div>
+        </article>
 
       </div>
 
+      <!-- WEB APPLICATIONS -->
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-teal">
+
+            <i class="bi bi-window-stack"></i>
+
+          </div>
+
+          <h3>Web Applications</h3>
+
+          <p>
+
+            Browser-based applications that help users access
+            business information, manage activities and
+            complete everyday tasks.
+
+          </p>
+
+          <ul class="nb-checklist">
+
+            <li>Business management applications</li>
+
+            <li>Digital service platforms</li>
+
+            <li>Self-service applications</li>
+
+            <li>Role-based user access</li>
+
+          </ul>
+
+        </article>
+
+      </div>
+
+      <!-- BUSINESS PORTALS -->
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-navy">
+
+            <i class="bi bi-person-workspace"></i>
+
+          </div>
+
+          <h3>Customer &amp; Business Portals</h3>
+
+          <p>
+
+            Centralized digital portals that help customers,
+            employees and business partners access
+            information and services.
+
+          </p>
+
+          <ul class="nb-checklist">
+
+            <li>Customer self-service portals</li>
+
+            <li>Employee and internal portals</li>
+
+            <li>Document and request management</li>
+
+            <li>Partner and vendor portals</li>
+
+          </ul>
+
+        </article>
+
+      </div>
+
+      <!-- DASHBOARDS -->
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-blue">
+
+            <i class="bi bi-bar-chart-line"></i>
+
+          </div>
+
+          <h3>Dashboards &amp; Reporting</h3>
+
+          <p>
+
+            Turn business information into meaningful
+            reports and dashboards that support
+            better day-to-day decisions.
+
+          </p>
+
+          <ul class="nb-checklist">
+
+            <li>Business performance dashboards</li>
+
+            <li>Operational reports</li>
+
+            <li>Data visualization</li>
+
+            <li>Custom reporting tools</li>
+
+          </ul>
+
+        </article>
+
+      </div>
+
+      <!-- AUTOMATION -->
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-green">
+
+            <i class="bi bi-diagram-3"></i>
+
+          </div>
+
+          <h3>Business Process Automation</h3>
+
+          <p>
+
+            Reduce repetitive work, simplify approvals
+            and connect everyday business activities
+            through digital workflows.
+
+          </p>
+
+          <ul class="nb-checklist">
+
+            <li>Approval and request workflows</li>
+
+            <li>Automated notifications</li>
+
+            <li>Repetitive task automation</li>
+
+            <li>Digital forms and data collection</li>
+
+          </ul>
+
+        </article>
+
+      </div>
+
+      <!-- INTEGRATIONS -->
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-teal">
+
+            <i class="bi bi-arrow-left-right"></i>
+
+          </div>
+
+          <h3>API &amp; System Integration</h3>
+
+          <p>
+
+            Connect compatible business applications
+            and platforms so information can move
+            between systems more efficiently.
+
+          </p>
+
+          <ul class="nb-checklist">
+
+            <li>API development</li>
+
+            <li>Third-party platform integration</li>
+
+            <li>Data exchange between systems</li>
+
+            <li>Integration with existing applications</li>
+
+          </ul>
+
+        </article>
+
+      </div>
+
+      <!-- CLOUD DEPLOYMENT -->
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-blue">
+
+            <i class="bi bi-cloud-arrow-up"></i>
+
+          </div>
+
+          <h3>Application Deployment</h3>
+
+          <p>
+
+            Prepare and deploy supported applications
+            to suitable hosting or cloud environments
+            according to project requirements.
+
+          </p>
+
+          <ul class="nb-checklist">
+
+            <li>Website and application hosting</li>
+
+            <li>Cloud deployment</li>
+
+            <li>Domain and SSL configuration</li>
+
+            <li>Release and deployment automation</li>
+
+          </ul>
+
+        </article>
+
+      </div>
+
+      <!-- MAINTENANCE -->
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-green">
+
+            <i class="bi bi-tools"></i>
+
+          </div>
+
+          <h3>Software Maintenance &amp; Support</h3>
+
+          <p>
+
+            Keep business websites and applications
+            supported through agreed maintenance,
+            fixes and ongoing improvement arrangements.
+
+          </p>
+
+          <ul class="nb-checklist">
+
+            <li>Website and application updates</li>
+
+            <li>Issue resolution and bug fixes</li>
+
+            <li>Performance and security reviews</li>
+
+            <li>Monthly or annual maintenance plans</li>
+
+          </ul>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ==========================================
+     BUSINESS SOLUTIONS
+========================================== -->
+
+<section class="nb-section">
+
+  <div class="container">
+
+    <div class="nb-section-heading">
+
+      <h2>Turn Business Requirements Into Digital Solutions</h2>
+
+      <p>
+
+        Every business operates differently.
+        We focus on the problem you need to solve before
+        deciding how the software should be built.
+
+      </p>
+
+    </div>
+
+    <div class="row gy-4 align-items-center">
+
+      <!-- CUSTOMER REQUIREMENTS -->
 
       <div class="col-lg-6">
 
-        <div class="service-card">
+        <div class="nb-solution-panel">
 
-          <h3>
-            Ideal For
-          </h3>
+          <h2>Software that fits your business.</h2>
 
-          <ul class="check-list mt-4">
+          <p>
 
-            <li>Startups launching a digital presence</li>
-            <li>SMEs modernizing business websites</li>
-            <li>Institutions requiring digital portals</li>
-            <li>Businesses replacing manual workflows</li>
-            <li>Teams requiring custom internal tools</li>
-            <li>Organizations integrating existing systems</li>
-            <li>Businesses requiring ongoing website support</li>
+            Whether you are replacing spreadsheets,
+            improving an existing application or
+            introducing an entirely new digital service,
+            we help define a practical way forward.
 
-          </ul>
+          </p>
+
+          <div class="nb-solution-item">
+
+            <i class="bi bi-people"></i>
+
+            <div>
+
+              <strong>Manage Customers</strong>
+
+              <p>
+
+                Organize enquiries, customer records,
+                requests and communication.
+
+              </p>
+
+            </div>
+
+          </div>
+
+          <div class="nb-solution-item">
+
+            <i class="bi bi-clipboard-check"></i>
+
+            <div>
+
+              <strong>Manage Daily Operations</strong>
+
+              <p>
+
+                Simplify tasks, approvals, records
+                and internal business workflows.
+
+              </p>
+
+            </div>
+
+          </div>
+
+          <div class="nb-solution-item">
+
+            <i class="bi bi-bar-chart-line"></i>
+
+            <div>
+
+              <strong>Understand Business Performance</strong>
+
+              <p>
+
+                Access useful reports, dashboards
+                and organized business information.
+
+              </p>
+
+            </div>
+
+          </div>
+
+          <div class="nb-solution-item">
+
+            <i class="bi bi-arrow-repeat"></i>
+
+            <div>
+
+              <strong>Improve Existing Systems</strong>
+
+              <p>
+
+                Enhance applications, connect systems
+                and reduce unnecessary manual work.
+
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- ILLUSTRATIVE SOFTWARE INTERFACE -->
+
+      <div class="col-lg-6">
+
+        <div class="nb-app-preview">
+
+          <div class="nb-app-topbar">
+
+            <div class="nb-app-brand">
+
+              <img src="/assets/img/nano-log.png"
+                   alt="">
+
+              Nanobricks
+
+            </div>
+
+            <span>Application Concept</span>
+
+          </div>
+
+          <div class="nb-app-body">
+
+            <div class="nb-app-heading">
+
+              <strong>Business Workspace</strong>
+
+              <span>Illustrative interface</span>
+
+            </div>
+
+            <div class="nb-app-modules">
+
+              <div class="nb-app-module">
+
+                <i class="bi bi-people"></i>
+
+                <strong>Customers</strong>
+
+                <span>
+                  Customer records and communication
+                </span>
+
+              </div>
+
+              <div class="nb-app-module">
+
+                <i class="bi bi-folder2-open"></i>
+
+                <strong>Projects</strong>
+
+                <span>
+                  Project activities and deliverables
+                </span>
+
+              </div>
+
+              <div class="nb-app-module">
+
+                <i class="bi bi-clipboard-data"></i>
+
+                <strong>Operations</strong>
+
+                <span>
+                  Tasks, requests and approvals
+                </span>
+
+              </div>
+
+              <div class="nb-app-module">
+
+                <i class="bi bi-bar-chart-line"></i>
+
+                <strong>Reports</strong>
+
+                <span>
+                  Business insights and reporting
+                </span>
+
+              </div>
+
+              <div class="nb-app-module">
+
+                <i class="bi bi-file-earmark-text"></i>
+
+                <strong>Documents</strong>
+
+                <span>
+                  Organized business information
+                </span>
+
+              </div>
+
+              <div class="nb-app-module">
+
+                <i class="bi bi-person-check"></i>
+
+                <strong>User Access</strong>
+
+                <span>
+                  Permissions and account management
+                </span>
+
+              </div>
+
+            </div>
+
+            <div class="nb-app-workflow">
+
+              <span>Request</span>
+
+              <i class="bi bi-arrow-right"></i>
+
+              <span>Review</span>
+
+              <i class="bi bi-arrow-right"></i>
+
+              <span>Approve</span>
+
+              <i class="bi bi-arrow-right"></i>
+
+              <span>Complete</span>
+
+            </div>
+
+          </div>
+
+          <div class="nb-app-caption">
+
+            Conceptual business application design.
+            Actual features are defined by customer requirements
+            and agreed project scope.
+
+          </div>
 
         </div>
 
@@ -1022,38 +3018,17 @@
 
     </div>
 
-  </div>
+    <div class="text-center mt-4">
 
-</section>
+      <a href="/#enquiry"
+         class="btn btn-success"
+         onclick="gtag('event','custom_solution_enquiry');">
 
+        Discuss Your Software Requirements
 
-<section class="service-section">
+        <i class="bi bi-arrow-right"></i>
 
-  <div class="container">
-
-    <div class="section-title">
-
-      <h2>Technologies & Platforms</h2>
-
-      <p>
-        Technology choices depend on project requirements and scalability needs.
-      </p>
-
-    </div>
-
-
-    <div class="row gy-3 justify-content-center">
-
-      <div class="col-lg-2 col-md-4 col-6"><div class="tech-card">HTML5</div></div>
-      <div class="col-lg-2 col-md-4 col-6"><div class="tech-card">CSS3</div></div>
-      <div class="col-lg-2 col-md-4 col-6"><div class="tech-card">JavaScript</div></div>
-      <div class="col-lg-2 col-md-4 col-6"><div class="tech-card">Bootstrap</div></div>
-      <div class="col-lg-2 col-md-4 col-6"><div class="tech-card">Python</div></div>
-      <div class="col-lg-2 col-md-4 col-6"><div class="tech-card">APIs</div></div>
-      <div class="col-lg-2 col-md-4 col-6"><div class="tech-card">GitHub</div></div>
-      <div class="col-lg-2 col-md-4 col-6"><div class="tech-card">AWS</div></div>
-      <div class="col-lg-2 col-md-4 col-6"><div class="tech-card">Microsoft Azure</div></div>
-      <div class="col-lg-2 col-md-4 col-6"><div class="tech-card">Google Cloud</div></div>
+      </a>
 
     </div>
 
@@ -1061,87 +3036,341 @@
 
 </section>
 
+<!-- ==========================================
+     EXAMPLES OF SOFTWARE SOLUTIONS
+========================================== -->
 
-<section class="service-section alt">
+<section class="nb-section alt">
 
   <div class="container">
 
-    <div class="section-title">
+    <div class="nb-section-heading">
 
-      <h2>
-        Our Development Process
-      </h2>
+      <h2>Solutions We Can Build</h2>
 
       <p>
-        A simple process designed to keep the solution aligned with the business requirement.
+
+        Examples of business applications and digital systems
+        that can be developed around your specific requirements.
+
       </p>
 
     </div>
-
 
     <div class="row gy-4">
 
-      <div class="col-lg-3 col-md-6">
+      <!-- CUSTOMER MANAGEMENT -->
 
-        <div class="process-card">
+      <div class="col-lg-4 col-md-6">
 
-          <span>01</span>
+        <article class="nb-card">
 
-          <h3>Understand</h3>
+          <div class="nb-card-icon nb-icon-blue">
+
+            <i class="bi bi-person-lines-fill"></i>
+
+          </div>
+
+          <h3>Customer &amp; Lead Management</h3>
 
           <p>
-            Understand business goals, users, features and technical requirements.
+
+            Organize enquiries, customer details,
+            sales activities, follow-ups and
+            business opportunities.
+
+          </p>
+
+        </article>
+
+      </div>
+
+      <!-- INVENTORY -->
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-green">
+
+            <i class="bi bi-box-seam"></i>
+
+          </div>
+
+          <h3>Inventory &amp; Asset Management</h3>
+
+          <p>
+
+            Maintain organized records of stock,
+            equipment, business assets and
+            related activities.
+
+          </p>
+
+        </article>
+
+      </div>
+
+      <!-- WORKFLOW SYSTEMS -->
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-teal">
+
+            <i class="bi bi-diagram-3"></i>
+
+          </div>
+
+          <h3>Workflow &amp; Approval Systems</h3>
+
+          <p>
+
+            Digitize internal requests, approvals,
+            task assignments and repetitive
+            business processes.
+
+          </p>
+
+        </article>
+
+      </div>
+
+      <!-- DOCUMENT MANAGEMENT -->
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-navy">
+
+            <i class="bi bi-folder2-open"></i>
+
+          </div>
+
+          <h3>Document Management Solutions</h3>
+
+          <p>
+
+            Organize business documents, access
+            permissions, records and information
+            sharing within your organization.
+
+          </p>
+
+        </article>
+
+      </div>
+
+      <!-- PROJECT MANAGEMENT -->
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-blue">
+
+            <i class="bi bi-kanban"></i>
+
+          </div>
+
+          <h3>Project &amp; Task Management</h3>
+
+          <p>
+
+            Track project activities, responsibilities,
+            deadlines, deliverables and
+            internal team coordination.
+
+          </p>
+
+        </article>
+
+      </div>
+
+      <!-- REPORTING -->
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-green">
+
+            <i class="bi bi-graph-up-arrow"></i>
+
+          </div>
+
+          <h3>Business Intelligence &amp; Reporting</h3>
+
+          <p>
+
+            Present important business information
+            through custom reports, dashboards
+            and data visualization.
+
+          </p>
+
+        </article>
+
+      </div>
+
+    </div>
+
+    <div class="text-center mt-4">
+
+      <p class="nb-scope-note">
+
+        These are example solution areas, not a fixed list
+        of ready-made software products. Each project is
+        evaluated according to its requirements and feasibility.
+
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ==========================================
+     DEVELOPMENT PROCESS
+========================================== -->
+
+<section id="development-process"
+         class="nb-section">
+
+  <div class="container">
+
+    <div class="nb-section-heading">
+
+      <h2>How We Develop Your Software</h2>
+
+      <p>
+
+        A structured approach that keeps your business
+        requirements at the center of the project.
+
+      </p>
+
+    </div>
+
+    <div class="row gy-4">
+
+      <div class="col-lg-2 col-md-4 col-6">
+
+        <div class="nb-process-card">
+
+          <span class="nb-step-number">STEP 01</span>
+
+          <i class="bi bi-chat-dots"></i>
+
+          <h3>Discover</h3>
+
+          <p>
+
+            Understand your business, users and requirements.
+
           </p>
 
         </div>
 
       </div>
 
+      <div class="col-lg-2 col-md-4 col-6">
 
-      <div class="col-lg-3 col-md-6">
+        <div class="nb-process-card">
 
-        <div class="process-card">
+          <span class="nb-step-number">STEP 02</span>
 
-          <span>02</span>
+          <i class="bi bi-pencil-square"></i>
 
           <h3>Design</h3>
 
           <p>
-            Plan the solution structure, user experience and technical approach.
+
+            Define features, user experience and project scope.
+
           </p>
 
         </div>
 
       </div>
 
+      <div class="col-lg-2 col-md-4 col-6">
 
-      <div class="col-lg-3 col-md-6">
+        <div class="nb-process-card">
 
-        <div class="process-card">
+          <span class="nb-step-number">STEP 03</span>
 
-          <span>03</span>
+          <i class="bi bi-code-slash"></i>
 
-          <h3>Build</h3>
+          <h3>Develop</h3>
 
           <p>
-            Develop, configure and integrate the agreed solution.
+
+            Build and integrate the agreed software solution.
+
           </p>
 
         </div>
 
       </div>
 
+      <div class="col-lg-2 col-md-4 col-6">
 
-      <div class="col-lg-3 col-md-6">
+        <div class="nb-process-card">
 
-        <div class="process-card">
+          <span class="nb-step-number">STEP 04</span>
 
-          <span>04</span>
+          <i class="bi bi-clipboard-check"></i>
 
-          <h3>Deploy & Support</h3>
+          <h3>Test</h3>
 
           <p>
-            Deploy the solution and provide agreed maintenance or ongoing support.
+
+            Verify functionality, usability and agreed requirements.
+
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="col-lg-2 col-md-4 col-6">
+
+        <div class="nb-process-card">
+
+          <span class="nb-step-number">STEP 05</span>
+
+          <i class="bi bi-cloud-arrow-up"></i>
+
+          <h3>Deploy</h3>
+
+          <p>
+
+            Release the application and complete the handover.
+
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="col-lg-2 col-md-4 col-6">
+
+        <div class="nb-process-card">
+
+          <span class="nb-step-number">STEP 06</span>
+
+          <i class="bi bi-headset"></i>
+
+          <h3>Support</h3>
+
+          <p>
+
+            Provide agreed maintenance and future improvements.
+
           </p>
 
         </div>
@@ -1154,76 +3383,452 @@
 
 </section>
 
+<!-- ==========================================
+     PROJECT DELIVERY AND QUALITY
+========================================== -->
 
-<section class="service-section">
+<section class="nb-section alt">
 
   <div class="container">
 
-    <div class="section-title">
+    <div class="nb-section-heading">
 
-      <h2>
-        Ways to Engage Nanobricks
-      </h2>
+      <h2>Designed for Business. Built with Care.</h2>
 
       <p>
-        Start with a website project, custom application or ongoing support requirement.
+
+        Our development approach focuses on usability,
+        maintainability, security and long-term business value.
+
       </p>
 
     </div>
 
+    <div class="row gy-4">
+
+      <div class="col-lg-3 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-blue">
+
+            <i class="bi bi-person-check"></i>
+
+          </div>
+
+          <h3>Easy to Use</h3>
+
+          <p>
+
+            Clear interfaces and practical workflows
+            designed around the people using the software.
+
+          </p>
+
+        </article>
+
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-green">
+
+            <i class="bi bi-shield-check"></i>
+
+          </div>
+
+          <h3>Security-Aware</h3>
+
+          <p>
+
+            Appropriate access controls, data protection
+            and security considerations based on project scope.
+
+          </p>
+
+        </article>
+
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-teal">
+
+            <i class="bi bi-arrows-angle-expand"></i>
+
+          </div>
+
+          <h3>Room to Grow</h3>
+
+          <p>
+
+            Software designed with future requirements,
+            enhancements and maintainability in mind.
+
+          </p>
+
+        </article>
+
+      </div>
+
+      <div class="col-lg-3 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-navy">
+
+            <i class="bi bi-file-earmark-check"></i>
+
+          </div>
+
+          <h3>Clear Handover</h3>
+
+          <p>
+
+            Agreed deliverables, documentation and
+            support arrangements for smoother operations.
+
+          </p>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ==========================================
+     ENGAGEMENT MODELS
+========================================== -->
+
+<section id="engagement-models"
+         class="nb-section">
+
+  <div class="container">
+
+    <div class="nb-section-heading">
+
+      <h2>Flexible Ways to Work With Nanobricks</h2>
+
+      <p>
+
+        Start with a new software project, improve your
+        existing application or choose ongoing support.
+
+      </p>
+
+    </div>
 
     <div class="row gy-4">
 
-      <div class="col-lg-4">
+      <!-- PROJECT BASED -->
 
-        <div class="service-card">
+      <div class="col-lg-4 col-md-6">
 
-          <div class="service-icon">
-            <i class="bi bi-globe"></i>
+        <article class="nb-card nb-engagement-card">
+
+          <div class="nb-engagement-type">
+
+            Project-Based Engagement
+
           </div>
 
-          <h3>Website Project</h3>
+          <div class="nb-card-icon nb-icon-blue">
+
+            <i class="bi bi-rocket-takeoff"></i>
+
+          </div>
+
+          <h3>Build a New Solution</h3>
 
           <p>
-            Design and development of a professional, responsive business or institutional website.
+
+            Suitable for businesses launching a new
+            website, application, portal or digital platform.
+
           </p>
 
-        </div>
+          <ul class="nb-checklist">
+
+            <li>Requirement discussion</li>
+
+            <li>Defined project scope</li>
+
+            <li>Agreed features and deliverables</li>
+
+            <li>Development and testing</li>
+
+            <li>Deployment and handover</li>
+
+          </ul>
+
+          <a href="/#enquiry"
+             class="btn btn-outline-success mt-auto"
+             onclick="gtag('event','new_software_project');">
+
+            Discuss a New Project
+
+          </a>
+
+        </article>
 
       </div>
 
+      <!-- APPLICATION ENHANCEMENT -->
 
-      <div class="col-lg-4">
+      <div class="col-lg-4 col-md-6">
 
-        <div class="service-card">
+        <article class="nb-card nb-engagement-card enhancement">
 
-          <div class="service-icon">
-            <i class="bi bi-window-stack"></i>
+          <div class="nb-engagement-type">
+
+            Improvement-Based Engagement
+
           </div>
 
-          <h3>Custom Software</h3>
+          <div class="nb-card-icon nb-icon-teal">
+
+            <i class="bi bi-arrow-repeat"></i>
+
+          </div>
+
+          <h3>Improve Existing Software</h3>
 
           <p>
-            Build a custom web application, portal or workflow based on business requirements.
+
+            Suitable for organizations that need
+            enhancements, integrations or improvements
+            to an existing application.
+
           </p>
 
-        </div>
+          <ul class="nb-checklist">
+
+            <li>Existing application review</li>
+
+            <li>Feature enhancements</li>
+
+            <li>Interface improvements</li>
+
+            <li>System integrations</li>
+
+            <li>Performance and quality improvements</li>
+
+          </ul>
+
+          <a href="/#enquiry"
+             class="btn btn-outline-success mt-auto"
+             onclick="gtag('event','software_enhancement_enquiry');">
+
+            Discuss Improvements
+
+          </a>
+
+        </article>
 
       </div>
 
+      <!-- ONGOING SUPPORT -->
 
-      <div class="col-lg-4">
+      <div class="col-lg-4 col-md-6">
 
-        <div class="service-card">
+        <article class="nb-card nb-engagement-card recurring">
 
-          <div class="service-icon">
+          <div class="nb-engagement-type">
+
+            Ongoing Service Arrangement
+
+          </div>
+
+          <div class="nb-card-icon nb-icon-green">
+
+            <i class="bi bi-headset"></i>
+
+          </div>
+
+          <h3>Maintain &amp; Support</h3>
+
+          <p>
+
+            Suitable for businesses looking for reliable
+            ongoing website or application maintenance
+            without managing everything internally.
+
+          </p>
+
+          <ul class="nb-checklist">
+
+            <li>Monthly or annual arrangements</li>
+
+            <li>Agreed maintenance activities</li>
+
+            <li>Issue resolution and updates</li>
+
+            <li>Periodic application reviews</li>
+
+            <li>Future improvement planning</li>
+
+          </ul>
+
+          <a href="/#enquiry"
+             class="btn btn-success mt-auto"
+             onclick="gtag('event','software_maintenance_enquiry');">
+
+            Request Support Options
+
+          </a>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ==========================================
+     SOFTWARE MAINTENANCE AND AMC
+========================================== -->
+
+<section id="software-maintenance"
+         class="nb-section alt">
+
+  <div class="container">
+
+    <div class="nb-maintenance-panel">
+
+      <div class="row gy-4 gx-lg-5 align-items-center">
+
+        <div class="col-lg-6">
+
+          <div class="nb-service-label">
+
             <i class="bi bi-tools"></i>
+
+            Long-Term Software Support
+
           </div>
 
-          <h3>Website AMC</h3>
+          <h2>
+
+            Your software needs support beyond launch.
+
+          </h2>
 
           <p>
-            Ongoing updates, backup checks, SSL monitoring and minor maintenance support.
+
+            Business websites and applications need
+            ongoing attention as requirements evolve,
+            systems change and new improvements
+            become necessary.
+
+          </p>
+
+          <p>
+
+            Nanobricks offers monthly and annual maintenance
+            arrangements based on the software, business
+            requirements and agreed support scope.
+
+          </p>
+
+          <a href="/#enquiry"
+             class="btn btn-success mt-2"
+             onclick="gtag('event','software_amc_enquiry');">
+
+            Discuss Software AMC
+
+            <i class="bi bi-arrow-right"></i>
+
+          </a>
+
+        </div>
+
+        <div class="col-lg-6">
+
+          <div class="nb-maintenance-list">
+
+            <div class="nb-maintenance-item">
+
+              <i class="bi bi-pencil-square"></i>
+
+              Content Updates
+
+            </div>
+
+            <div class="nb-maintenance-item">
+
+              <i class="bi bi-bug"></i>
+
+              Bug Fixes
+
+            </div>
+
+            <div class="nb-maintenance-item">
+
+              <i class="bi bi-arrow-repeat"></i>
+
+              Software Updates
+
+            </div>
+
+            <div class="nb-maintenance-item">
+
+              <i class="bi bi-shield-check"></i>
+
+              Security Reviews
+
+            </div>
+
+            <div class="nb-maintenance-item">
+
+              <i class="bi bi-database-check"></i>
+
+              Backup Checks
+
+            </div>
+
+            <div class="nb-maintenance-item">
+
+              <i class="bi bi-speedometer2"></i>
+
+              Performance Reviews
+
+            </div>
+
+            <div class="nb-maintenance-item">
+
+              <i class="bi bi-globe2"></i>
+
+              Hosting &amp; SSL Reviews
+
+            </div>
+
+            <div class="nb-maintenance-item">
+
+              <i class="bi bi-headset"></i>
+
+              Technical Support
+
+            </div>
+
+          </div>
+
+          <p class="nb-scope-note">
+
+            Included activities, support hours, response
+            expectations and exclusions are defined in
+            the individual maintenance agreement.
+
           </p>
 
         </div>
@@ -1236,94 +3841,494 @@
 
 </section>
 
+<!-- ==========================================
+     NANOBRICKS SOFTWARE PRODUCTS
+========================================== -->
 
-<section class="service-section alt">
+<section class="nb-section">
 
   <div class="container">
 
-    <div class="section-title">
+    <div class="nb-section-heading">
 
-      <h2>
-        Related Nanobricks Services
-      </h2>
+      <h2>Software Developed by Nanobricks</h2>
 
       <p>
-        Connect development with cloud deployment, DevOps and ongoing IT support.
+
+        Explore our own software products and practical
+        online utilities to see examples of our
+        software development capabilities.
+
       </p>
 
     </div>
 
+    <div class="row gy-4">
+
+      <!-- ENDPOINT360 -->
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-product-banner endpoint">
+
+            <div class="nb-product-type">
+
+              <span>Windows Application</span>
+
+              <i class="bi bi-windows"></i>
+
+            </div>
+
+            <div class="nb-product-name">
+
+              <i class="bi bi-pc-display"></i>
+
+              Endpoint360
+
+            </div>
+
+            <div class="nb-product-caption">
+
+              Device Health &bull; Security &bull; Compliance
+
+            </div>
+
+          </div>
+
+          <h3>Nanobricks Endpoint360</h3>
+
+          <p>
+
+            Windows endpoint assessment software with
+            system inventory, device health, security
+            configuration, compliance evaluation
+            and interactive reporting.
+
+          </p>
+
+          <a href="/tools/endpoint360/"
+             class="nb-card-link">
+
+            Explore Endpoint360
+
+            <i class="bi bi-arrow-right"></i>
+
+          </a>
+
+        </article>
+
+      </div>
+
+      <!-- THREAT360 -->
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-product-banner threat">
+
+            <div class="nb-product-type">
+
+              <span>Online Security Tool</span>
+
+              <i class="bi bi-globe2"></i>
+
+            </div>
+
+            <div class="nb-product-name">
+
+              <i class="bi bi-shield-check"></i>
+
+              Threat360
+
+            </div>
+
+            <div class="nb-product-caption">
+
+              Vulnerabilities &bull; CVE Lookup
+
+            </div>
+
+          </div>
+
+          <h3>Nanobricks Threat360</h3>
+
+          <p>
+
+            Vulnerability intelligence and CVE lookup
+            tools that help technology professionals
+            explore publicly available security information.
+
+          </p>
+
+          <a href="/tools/threat360/"
+             class="nb-card-link">
+
+            Explore Threat360
+
+            <i class="bi bi-arrow-right"></i>
+
+          </a>
+
+        </article>
+
+      </div>
+
+      <!-- ONLINE TOOLS -->
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-product-banner utilities">
+
+            <div class="nb-product-type">
+
+              <span>Browser-Based Utilities</span>
+
+              <i class="bi bi-browser-chrome"></i>
+
+            </div>
+
+            <div class="nb-product-name">
+
+              <i class="bi bi-grid"></i>
+
+              Online Tools
+
+            </div>
+
+            <div class="nb-product-caption">
+
+              PDF &bull; Images &bull; Cloud &bull; IT Utilities
+
+            </div>
+
+          </div>
+
+          <h3>Free Online Tools</h3>
+
+          <p>
+
+            A collection of browser-based PDF tools,
+            image utilities, cloud tools, security
+            utilities and everyday productivity solutions.
+
+          </p>
+
+          <a href="/tools/"
+             class="nb-card-link">
+
+            Explore All Tools
+
+            <i class="bi bi-arrow-right"></i>
+
+          </a>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ==========================================
+     WHO WE WORK WITH
+========================================== -->
+
+<section class="nb-section alt">
+
+  <div class="container">
+
+    <div class="nb-section-heading">
+
+      <h2>Software for Different Business Needs</h2>
+
+      <p>
+
+        We evaluate software requirements across different
+        industries and business environments.
+
+      </p>
+
+    </div>
 
     <div class="row gy-4">
 
-      <div class="col-lg-4">
+      <div class="col-lg-4 col-md-6">
 
-        <div class="related-card">
+        <article class="nb-card">
 
-          <div class="service-icon">
+          <div class="nb-card-icon nb-icon-blue">
+
+            <i class="bi bi-rocket-takeoff"></i>
+
+          </div>
+
+          <h3>Startups &amp; SMEs</h3>
+
+          <p>
+
+            Digital presence, customer management,
+            custom applications and workflow automation.
+
+          </p>
+
+        </article>
+
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-green">
+
+            <i class="bi bi-mortarboard"></i>
+
+          </div>
+
+          <h3>Education &amp; Institutions</h3>
+
+          <p>
+
+            Institutional websites, digital portals,
+            enquiry management and administrative tools.
+
+          </p>
+
+        </article>
+
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-teal">
+
+            <i class="bi bi-briefcase"></i>
+
+          </div>
+
+          <h3>Professional Services</h3>
+
+          <p>
+
+            Customer portals, document workflows,
+            reporting applications and internal business tools.
+
+          </p>
+
+        </article>
+
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-navy">
+
+            <i class="bi bi-house-door"></i>
+
+          </div>
+
+          <h3>Real Estate</h3>
+
+          <p>
+
+            Property websites, enquiry systems,
+            lead management and business applications.
+
+          </p>
+
+        </article>
+
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-green">
+
+            <i class="bi bi-shop"></i>
+
+          </div>
+
+          <h3>Retail &amp; Hospitality</h3>
+
+          <p>
+
+            Digital customer experiences, catalogues,
+            inventory tools and operational workflows.
+
+          </p>
+
+        </article>
+
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-blue">
+
+            <i class="bi bi-building"></i>
+
+          </div>
+
+          <h3>Engineering &amp; Manufacturing</h3>
+
+          <p>
+
+            Project tracking, business reporting,
+            document management and operational applications.
+
+          </p>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ==========================================
+     RELATED TECHNOLOGY SERVICES
+========================================== -->
+
+<section class="nb-section">
+
+  <div class="container">
+
+    <div class="nb-section-heading">
+
+      <h2>More Than Software Development</h2>
+
+      <p>
+
+        Connect your software with reliable infrastructure,
+        cloud services, automation and ongoing technology support.
+
+      </p>
+
+    </div>
+
+    <div class="row gy-4">
+
+      <!-- CLOUD SERVICES -->
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-blue">
+
             <i class="bi bi-cloud"></i>
+
           </div>
 
           <h3>Cloud Services</h3>
 
           <p>
-            Deploy and operate supported applications across AWS, Azure and Google Cloud.
+
+            Deploy and operate your applications in
+            suitable cloud environments with
+            infrastructure designed around your requirements.
+
           </p>
 
           <a href="/services/cloud-services/"
-             class="btn btn-outline-success mt-4">
+             class="nb-card-link">
+
             Explore Cloud Services
+
+            <i class="bi bi-arrow-right"></i>
+
           </a>
 
-        </div>
+        </article>
 
       </div>
 
+      <!-- DEVOPS -->
 
-      <div class="col-lg-4">
+      <div class="col-lg-4 col-md-6">
 
-        <div class="related-card">
+        <article class="nb-card">
 
-          <div class="service-icon">
-            <i class="bi bi-git"></i>
+          <div class="nb-card-icon nb-icon-teal">
+
+            <i class="bi bi-diagram-3"></i>
+
           </div>
 
-          <h3>DevOps & Automation</h3>
+          <h3>DevOps &amp; Automation</h3>
 
           <p>
-            Automate builds, deployments and infrastructure using CI/CD and Infrastructure as Code.
+
+            Improve software delivery with automated
+            deployments, connected development processes
+            and efficient infrastructure operations.
+
           </p>
 
           <a href="/services/devops-automation/"
-             class="btn btn-outline-success mt-4">
-            Explore DevOps
+             class="nb-card-link">
+
+            Explore Automation
+
+            <i class="bi bi-arrow-right"></i>
+
           </a>
 
-        </div>
+        </article>
 
       </div>
 
+      <!-- MANAGED IT -->
 
-      <div class="col-lg-4">
+      <div class="col-lg-4 col-md-6">
 
-        <div class="related-card">
+        <article class="nb-card">
 
-          <div class="service-icon">
-            <i class="bi bi-tools"></i>
+          <div class="nb-card-icon nb-icon-green">
+
+            <i class="bi bi-headset"></i>
+
           </div>
 
-          <h3>Managed IT & AMC</h3>
+          <h3>Managed IT Services</h3>
 
           <p>
-            Extend websites and software solutions with ongoing business technology support.
+
+            Extend your software solutions with
+            ongoing business IT support, system maintenance
+            and workplace technology management.
+
           </p>
 
           <a href="/services/managed-it/"
-             class="btn btn-outline-success mt-4">
+             class="nb-card-link">
+
             Explore Managed IT
+
+            <i class="bi bi-arrow-right"></i>
+
           </a>
 
-        </div>
+        </article>
 
       </div>
 
@@ -1333,57 +4338,261 @@
 
 </section>
 
+<!-- ==========================================
+     FREQUENTLY ASKED QUESTIONS
+========================================== -->
 
-<section class="service-section faq-section">
+<section id="faq" class="nb-section alt">
 
   <div class="container">
 
-    <div class="section-title">
+    <div class="nb-section-heading">
 
       <h2>Frequently Asked Questions</h2>
 
       <p>
-        Common questions about Nanobricks Web & Software Services.
+
+        Common questions about software development,
+        project delivery and ongoing support.
+
       </p>
 
     </div>
 
+    <div class="nb-faq">
 
-    <div class="row justify-content-center">
+      <details>
 
-      <div class="col-lg-9">
+        <summary>
 
-        <div class="service-card">
-          <h3>Do you build business websites?</h3>
-          <p>Yes. Nanobricks can develop responsive business, startup and institutional websites based on agreed requirements.</p>
+          Can Nanobricks develop software specifically for my business?
+
+        </summary>
+
+        <div class="nb-faq-answer">
+
+          <p>
+
+            Yes. We can evaluate your business requirements
+            and propose a custom application, portal,
+            automation solution or other suitable software
+            based on technical feasibility and agreed scope.
+
+          </p>
+
         </div>
 
-        <div class="service-card">
-          <h3>Can you build custom web applications?</h3>
-          <p>Yes. Custom web applications, portals and business workflow tools can be developed based on project scope.</p>
+      </details>
+
+      <details>
+
+        <summary>
+
+          Do you develop professional business websites?
+
+        </summary>
+
+        <div class="nb-faq-answer">
+
+          <p>
+
+            Yes. Nanobricks develops business, startup
+            and institutional websites with responsive
+            design, customer enquiry features and
+            content based on agreed requirements.
+
+          </p>
+
         </div>
 
-        <div class="service-card">
-          <h3>Do you provide website maintenance?</h3>
-          <p>Yes. Website AMC can include content updates, backup checks, SSL monitoring and minor maintenance.</p>
+      </details>
+
+      <details>
+
+        <summary>
+
+          Can you replace our spreadsheet-based processes?
+
+        </summary>
+
+        <div class="nb-faq-answer">
+
+          <p>
+
+            We can review existing spreadsheet-based
+            processes and evaluate whether a custom
+            application, database, dashboard or automated
+            workflow would be a suitable improvement.
+
+          </p>
+
         </div>
 
-        <div class="service-card">
-          <h3>Can you integrate APIs?</h3>
-          <p>Yes. API integrations can be implemented for supported systems and platforms based on technical feasibility.</p>
+      </details>
+
+      <details>
+
+        <summary>
+
+          Can you improve software that we already use?
+
+        </summary>
+
+        <div class="nb-faq-answer">
+
+          <p>
+
+            Yes, subject to technical feasibility,
+            source code availability, access permissions
+            and existing software licensing arrangements.
+            We can evaluate enhancements, integrations
+            and application improvements.
+
+          </p>
+
         </div>
 
-        <div class="service-card">
-          <h3>Can you deploy applications in the cloud?</h3>
-          <p>Yes. Supported websites and applications can be deployed to AWS, Microsoft Azure or Google Cloud depending on requirements.</p>
+      </details>
+
+      <details>
+
+        <summary>
+
+          How much does custom software development cost?
+
+        </summary>
+
+        <div class="nb-faq-answer">
+
+          <p>
+
+            Pricing depends on project scope, application
+            features, design requirements, integrations,
+            hosting, complexity and ongoing support.
+            We prepare a project-specific quotation after
+            understanding the requirements.
+
+          </p>
+
         </div>
 
-        <div class="service-card">
-          <h3>How is software development pricing calculated?</h3>
-          <p>Pricing depends on scope, pages or features, integrations, hosting requirements, complexity and ongoing support needs.</p>
+      </details>
+
+      <details>
+
+        <summary>
+
+          How long does a software development project take?
+
+        </summary>
+
+        <div class="nb-faq-answer">
+
+          <p>
+
+            Development timelines depend on the number of
+            features, design requirements, integrations,
+            testing and customer feedback. An estimated
+            delivery schedule is discussed during project planning.
+
+          </p>
+
         </div>
 
-      </div>
+      </details>
+
+      <details>
+
+        <summary>
+
+          Who owns the software and source code?
+
+        </summary>
+
+        <div class="nb-faq-answer">
+
+          <p>
+
+            Ownership, source code handover, licensing
+            and permitted usage are defined in the
+            individual project agreement. Third-party
+            components remain subject to their applicable licenses.
+
+          </p>
+
+        </div>
+
+      </details>
+
+      <details>
+
+        <summary>
+
+          Do you provide hosting and cloud deployment?
+
+        </summary>
+
+        <div class="nb-faq-answer">
+
+          <p>
+
+            Yes. Supported websites and applications can
+            be deployed to suitable hosting or cloud
+            environments. Hosting responsibilities and
+            recurring infrastructure charges are discussed
+            as part of the project scope.
+
+          </p>
+
+        </div>
+
+      </details>
+
+      <details>
+
+        <summary>
+
+          Do you provide ongoing software maintenance?
+
+        </summary>
+
+        <div class="nb-faq-answer">
+
+          <p>
+
+            Yes. Monthly and annual maintenance arrangements
+            can include agreed updates, issue resolution,
+            backup checks, security reviews and technical support.
+            Major new features may be quoted separately.
+
+          </p>
+
+        </div>
+
+      </details>
+
+      <details>
+
+        <summary>
+
+          How do we start a project with Nanobricks?
+
+        </summary>
+
+        <div class="nb-faq-answer">
+
+          <p>
+
+            Contact us with a brief description of your
+            business requirements. We can discuss the
+            expected solution, project scope, feasibility,
+            delivery approach and commercial proposal.
+
+          </p>
+
+        </div>
+
+      </details>
 
     </div>
 
@@ -1391,29 +4600,62 @@
 
 </section>
 
+<!-- ==========================================
+     FINAL CALL TO ACTION
+========================================== -->
 
-<section class="service-cta">
+<section class="nb-final-cta">
 
   <div class="container text-center">
 
     <h2>
-      Have a Website or Software Idea?
+
+      Let's Build Something That Moves Your Business Forward.
+
     </h2>
 
     <p>
-      Tell us what your business needs. Nanobricks can help turn the requirement into a practical digital solution.
+
+      Have a software idea, a business challenge or an
+      existing application that needs improvement?
+      Tell us what you need and we can explore the right solution.
+
     </p>
 
     <div class="d-flex justify-content-center flex-wrap gap-3 mt-4">
 
-      <a href="/#it-assessment"
-         class="btn btn-light btn-lg">
+      <a href="/#enquiry"
+         class="btn btn-light"
+         onclick="gtag('event','software_final_enquiry');">
+
         Discuss Your Project
+
+        <i class="bi bi-arrow-right"></i>
+
       </a>
 
-      <a href="/#enquiry"
-         class="btn btn-outline-light btn-lg">
-        Submit Enquiry
+      <a href="https://wa.me/917995720507?text=Hi%20Nanobricks%2C%20I%20would%20like%20to%20discuss%20a%20software%20development%20requirement."
+         class="btn btn-outline-light"
+         target="_blank"
+         rel="noopener"
+         onclick="gtag('event','whatsapp_click',{service:'software_development'});">
+
+        <i class="bi bi-whatsapp"></i>
+
+        Chat on WhatsApp
+
+      </a>
+
+      <a href="/assets/docs/Nanobricks-Company-Profile.pdf"
+         class="btn btn-outline-light"
+         target="_blank"
+         rel="noopener"
+         onclick="gtag('event','company_profile_download');">
+
+        <i class="bi bi-file-earmark-pdf"></i>
+
+        Company Profile 2027
+
       </a>
 
     </div>
@@ -1422,18 +4664,22 @@
 
 </section>
 
-
 </main>
 
+<!-- ==========================================
+     CORPORATE FOOTER
+========================================== -->
 
 <footer id="footer"
         class="footer-premium">
 
   <div class="container">
 
-    <div class="row gy-4 align-items-start">
+    <div class="nb-footer-grid">
 
-      <div class="col-lg-4 col-md-6">
+      <!-- COMPANY BRAND -->
+
+      <div class="nb-footer-brand-column">
 
         <a href="/" class="footer-brand">
 
@@ -1446,8 +4692,19 @@
         </a>
 
         <p class="footer-description">
-          Practical technology services for growing businesses across
-          Managed IT, Cloud, Cybersecurity, DevOps and Software Solutions.
+
+          Software development and technology solutions
+          for growing businesses. Custom software,
+          Managed IT, business infrastructure,
+          cloud and cybersecurity.
+
+        </p>
+
+        <p class="footer-description">
+
+          We pay attention to every minute detail
+          to solve the problem.
+
         </p>
 
         <div class="footer-social">
@@ -1461,58 +4718,186 @@
 
           </a>
 
+          <a href="mailto:info@nanobricks.in"
+             aria-label="Email Nanobricks">
+
+            <i class="bi bi-envelope"></i>
+
+          </a>
+
         </div>
 
       </div>
 
+      <!-- SERVICES -->
 
-      <div class="col-lg-5 col-md-6">
+      <div>
 
-        <h4 class="footer-heading">Explore</h4>
+        <h4 class="footer-heading">Services</h4>
 
-        <div class="footer-links-grid">
+        <div class="nb-footer-links">
 
-          <a href="/#services">Services</a>
-          <a href="/case-studies/">Case Studies</a>
-          <a href="/tools/">Tools</a>
-          <a href="/academy/">Academy</a>
-          <a href="/company-story/">Company Story</a>
-          <a href="/media/">Media & Press</a>
-          <a href="/#it-assessment">IT Assessment</a>
+          <a href="/services/web-software/">
+            Software Development
+          </a>
+
+          <a href="/services/managed-it/">
+            Managed IT Services
+          </a>
+
+          <a href="/services/business-it-setup/">
+            Business IT Setup
+          </a>
+
+          <a href="/services/cloud-services/">
+            Cloud Services
+          </a>
+
+          <a href="/services/devops-automation/">
+            DevOps &amp; Automation
+          </a>
+
+          <a href="/services/cybersecurity/">
+            Cybersecurity
+          </a>
+
+          <a href="/services/cloud-security/">
+            Cloud Security
+          </a>
+
+          <a href="/services/backup-continuity/">
+            Backup &amp; Continuity
+          </a>
+
+          <a href="/services/it-consulting/">
+            IT Consulting
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- PRODUCTS AND TOOLS -->
+
+      <div>
+
+        <h4 class="footer-heading">Products &amp; Tools</h4>
+
+        <div class="nb-footer-links">
+
+          <a href="/tools/endpoint360/">
+            Endpoint360
+          </a>
+
+          <a href="/tools/threat360/">
+            Threat360
+          </a>
+
+          <a href="/tools/endpoint-assessment/">
+            Endpoint Assessment
+          </a>
+
+          <a href="/tools/pdf/">
+            PDF Tools
+          </a>
+
+          <a href="/tools/">
+            All Online Tools
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- COMPANY -->
+
+      <div>
+
+        <h4 class="footer-heading">Company</h4>
+
+        <div class="nb-footer-links">
+
+          <a href="/#about">About Us</a>
+
+          <a href="/company-story/">
+            Company Story
+          </a>
+
+          <a href="/assets/docs/Nanobricks-Company-Profile.pdf"
+             target="_blank"
+             rel="noopener"
+             onclick="gtag('event','company_profile_download');">
+
+            Company Profile 2027
+
+          </a>
+
+          <a href="/case-studies/">
+            Case Studies
+          </a>
+
+          <a href="/academy/">
+            Nanobricks Academy
+          </a>
+
+          <a href="/media/">
+            Media &amp; Press
+          </a>
+
+          <a href="/it-assessment/">
+            IT Assessment
+          </a>
+
           <a href="/#contact">Contact</a>
-          <a href="/privacy-policy/">Privacy Policy</a>
-          <a href="/terms/">Terms of Use</a>
 
         </div>
 
       </div>
 
+      <!-- CONTACT -->
 
-      <div class="col-lg-3 col-md-12">
+      <div class="nb-footer-contact-column">
 
         <h4 class="footer-heading">Contact</h4>
 
         <div class="footer-contact-item">
+
           <i class="bi bi-geo-alt"></i>
-          <span>Hyderabad, Telangana, India</span>
+
+          <span>
+            Hyderabad, Telangana, India
+          </span>
+
         </div>
 
         <div class="footer-contact-item">
+
           <i class="bi bi-telephone"></i>
-          <a href="tel:+917995720507">+91 79957 20507</a>
+
+          <a href="tel:+917995720507">
+            +91 79957 20507
+          </a>
+
         </div>
 
         <div class="footer-contact-item">
+
           <i class="bi bi-envelope"></i>
-          <a href="mailto:info@nanobricks.in">info@nanobricks.in</a>
+
+          <a href="mailto:info@nanobricks.in">
+            info@nanobricks.in
+          </a>
+
         </div>
 
-        <a href="https://wa.me/917995720507?text=Hi%20I%20would%20like%20to%20discuss%20Web%20and%20Software%20services"
+        <a href="https://wa.me/917995720507?text=Hi%20I%20would%20like%20to%20discuss%20Nanobricks%20software%20development%20services"
            class="footer-whatsapp"
            target="_blank"
-           rel="noopener">
+           rel="noopener"
+           onclick="gtag('event','whatsapp_click');">
 
           <i class="bi bi-whatsapp"></i>
+
           WhatsApp
 
         </a>
@@ -1521,16 +4906,26 @@
 
     </div>
 
-
     <div class="footer-bottom">
 
       <span>
-        © 2026 Nanobricks. All Rights Reserved.
+
+        &copy; <span id="copyright-year">2027</span>
+        Nanobricks. All Rights Reserved.
+
       </span>
 
-      <span>
-        Web & Software Solutions • Hyderabad, India
-      </span>
+      <div class="footer-legal">
+
+        <a href="/privacy-policy/">
+          Privacy Policy
+        </a>
+
+        <a href="/terms/">
+          Terms of Use
+        </a>
+
+      </div>
 
     </div>
 
@@ -1538,27 +4933,92 @@
 
 </footer>
 
+<!-- ==========================================
+     FLOATING CONTACT BUTTONS
+========================================== -->
 
-<a href="https://wa.me/917995720507?text=Hi%20I%20would%20like%20to%20discuss%20Web%20and%20Software%20services"
-   class="whatsapp-float"
-   target="_blank"
-   rel="noopener">
+<div class="nb-floating-contact">
 
-  <i class="bi bi-whatsapp"></i>
+  <a href="tel:+917995720507"
+     class="nb-call">
 
-</a>
+    <i class="bi bi-telephone"></i>
 
+    Call
+
+  </a>
+
+  <a href="https://wa.me/917995720507?text=Hi%20Nanobricks%2C%20I%20would%20like%20to%20discuss%20a%20software%20development%20requirement."
+     class="nb-whatsapp"
+     target="_blank"
+     rel="noopener"
+     onclick="gtag('event','whatsapp_click',{service:'software_development'});">
+
+    <i class="bi bi-whatsapp"></i>
+
+    WhatsApp
+
+  </a>
+
+</div>
+
+<!-- ==========================================
+     BACK TO TOP
+========================================== -->
 
 <a href="#"
-   class="back-to-top d-flex align-items-center justify-content-center">
+   class="back-to-top d-flex align-items-center justify-content-center"
+   aria-label="Back to top">
 
   <i class="bi bi-arrow-up-short"></i>
 
 </a>
 
+<!-- ==========================================
+     JAVASCRIPT
+========================================== -->
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script src="/assets/js/main.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+</script>
+
+<script src="/assets/js/main.js">
+</script>
+
+<!-- COPYRIGHT YEAR -->
+
+<script>
+
+  (function () {
+
+    function updateCopyrightYear() {
+
+      const copyrightYear =
+        document.getElementById("copyright-year");
+
+      if (copyrightYear) {
+
+        copyrightYear.textContent =
+          Math.max(2027, new Date().getFullYear());
+
+      }
+
+    }
+
+    updateCopyrightYear();
+
+    document.addEventListener(
+      "DOMContentLoaded",
+      updateCopyrightYear
+    );
+
+    window.addEventListener(
+      "load",
+      updateCopyrightYear
+    );
+
+  })();
+
+</script>
 
 </body>
 
