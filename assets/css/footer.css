@@ -1,318 +1,874 @@
-
 /* ==========================================================
    NANOBRICKS SHARED CORPORATE FOOTER
-   Version: 1.0.0
+   Version: 1.1.0
+
+   - Premium corporate footer
+   - Software-first company positioning
+   - Five-column desktop layout
+   - Responsive tablet and mobile layouts
+   - Blue-green brand alignment
+   - Accessible navigation and contact controls
    ========================================================== */
 
 #footer.nb-footer {
-  background: #0d1726;
-  color: #cbd5e1;
-  padding: 55px 0 22px;
+  --nb-footer-bg: #0d1726;
+  --nb-footer-surface: #102638;
+  --nb-footer-white: #ffffff;
+  --nb-footer-text: #bdcbd7;
+  --nb-footer-muted: #a0b1c2;
+  --nb-footer-green: #67d970;
+  --nb-footer-blue: #75c7ed;
+  --nb-footer-border: rgba(255, 255, 255, .11);
+  --nb-footer-font: "Inter", "Segoe UI", Arial, sans-serif;
+
+  position: relative;
+
+  width: 100%;
+
+  background:
+    radial-gradient(
+      ellipse at 0% 0%,
+      rgba(8, 125, 168, .10),
+      transparent 38%
+    ),
+    radial-gradient(
+      ellipse at 100% 0%,
+      rgba(36, 143, 61, .08),
+      transparent 35%
+    ),
+    var(--nb-footer-bg);
+
+  color: var(--nb-footer-text);
+
+  padding: 60px 0 24px;
   margin: 0;
-  font-family: "Segoe UI", Arial, sans-serif;
-  line-height: 1.7;
+
+  font-family: var(--nb-footer-font);
   font-size: 14px;
+  line-height: 1.7;
+
   border: 0;
+  border-top: 3px solid #248f3d;
 }
 
-.nb-footer *,
-.nb-footer *::before,
-.nb-footer *::after {
+#footer.nb-footer *,
+#footer.nb-footer *::before,
+#footer.nb-footer *::after {
   box-sizing: border-box;
 }
 
-.nb-footer-container {
+
+/* ==========================================================
+   FOOTER CONTAINER
+   ========================================================== */
+
+#footer.nb-footer .nb-footer-container {
   width: 100%;
-  max-width: 1420px;
+  max-width: 1560px;
+
   margin: 0 auto;
-  padding: 0 32px;
+  padding: 0 40px;
 }
 
-.nb-footer-grid {
+
+/* ==========================================================
+   FIVE-COLUMN DESKTOP GRID
+   ========================================================== */
+
+#footer.nb-footer .nb-footer-grid {
   display: grid;
+
   grid-template-columns:
-    minmax(220px, 1.35fr)
-    repeat(3, minmax(140px, 1fr))
-    minmax(220px, 1.2fr);
-  gap: 32px;
+    minmax(230px, 1.4fr)
+    minmax(170px, 1fr)
+    minmax(150px, 1fr)
+    minmax(150px, 1fr)
+    minmax(195px, 1.15fr);
+
+  gap: 30px;
+
   align-items: start;
 }
 
-.nb-footer-column {
+#footer.nb-footer .nb-footer-column {
   min-width: 0;
 }
 
-/* BRAND */
+#footer.nb-footer .nb-footer-brand-column {
+  padding-right: 8px;
+}
 
-#footer .nb-footer-brand {
+
+/* ==========================================================
+   COMPANY BRAND
+   ========================================================== */
+
+#footer.nb-footer .nb-footer-brand {
   display: inline-flex;
+
   align-items: center;
+
   gap: 12px;
-  margin: 0 0 18px;
-  color: #ffffff;
+
+  margin: 0 0 12px;
+
+  color: var(--nb-footer-white);
+
   text-decoration: none;
 }
 
-.nb-footer-brand img {
+#footer.nb-footer .nb-footer-brand:hover {
+  color: var(--nb-footer-white);
+
+  text-decoration: none;
+}
+
+#footer.nb-footer .nb-footer-brand img {
   display: block;
-  width: 46px;
-  height: 42px;
+
+  width: 52px;
+  height: 48px;
+
+  flex-shrink: 0;
+
   object-fit: contain;
-  border-radius: 8px;
+
   padding: 5px;
+  margin: 0;
+
   background: #ffffff;
+
+  border-radius: 9px;
 }
 
-.nb-footer-brand span {
-  color: #ffffff;
-  font-family: "Segoe UI", Arial, sans-serif;
+#footer.nb-footer .nb-footer-brand span {
+  color: var(--nb-footer-white);
+
+  font-family: var(--nb-footer-font);
+  font-size: 24px;
   font-weight: 750;
-  font-size: 22px;
-  letter-spacing: -.4px;
+
+  line-height: 1.2;
+  letter-spacing: -.6px;
+
+  white-space: nowrap;
 }
 
-#footer .nb-footer-description {
-  color: #94a3b8;
+
+/* ==========================================================
+   COMPANY DESCRIPTOR
+   ========================================================== */
+
+#footer.nb-footer .nb-footer-descriptor {
+  color: var(--nb-footer-green);
+
   font-size: 13px;
-  line-height: 1.85;
-  margin: 0 0 18px;
+  font-weight: 650;
+
+  line-height: 1.6;
+
+  margin: 0 0 16px;
 }
 
-/* COLUMN HEADINGS */
 
-#footer .nb-footer-heading {
-  font-family: "Segoe UI", Arial, sans-serif;
-  color: #ffffff;
-  font-weight: 700;
-  font-size: 15px;
-  margin: 8px 0 20px;
-  letter-spacing: .1px;
-}
+/* ==========================================================
+   COMPANY DESCRIPTION
+   ========================================================== */
 
-/* NAVIGATION LINKS */
+#footer.nb-footer .nb-footer-description {
+  color: var(--nb-footer-muted);
 
-#footer .nb-footer-links {
-  display: flex;
-  flex-direction: column;
-  gap: 11px;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-#footer .nb-footer-links li {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-#footer .nb-footer-links a {
-  display: inline-block;
   font-size: 13px;
   font-weight: 400;
+
+  line-height: 1.85;
+
+  margin: 0 0 18px;
+}
+
+
+/* ==========================================================
+   OFFICIAL COMPANY TAGLINE
+   ========================================================== */
+
+#footer.nb-footer .nb-footer-tagline {
+  color: #d6e2ec;
+
+  font-size: 12.5px;
+  font-weight: 450;
+  font-style: italic;
+
+  line-height: 1.8;
+
+  margin: 0 0 20px;
+  padding: 4px 0 4px 13px;
+
+  border-left: 2px solid #248f3d;
+}
+
+
+/* ==========================================================
+   COLUMN HEADINGS
+   ========================================================== */
+
+#footer.nb-footer .nb-footer-heading {
+  position: relative;
+
+  color: var(--nb-footer-white);
+
+  font-family: var(--nb-footer-font);
+  font-size: 15px;
+  font-weight: 700;
+
   line-height: 1.5;
-  color: #aeb9c8;
-  text-decoration: none;
-  transition: color .2s ease;
+  letter-spacing: -.1px;
+
+  margin: 8px 0 22px;
+
+  padding-bottom: 12px;
 }
 
-#footer .nb-footer-links a:hover {
-  color: #67d970;
+#footer.nb-footer .nb-footer-heading::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  bottom: 0;
+
+  width: 28px;
+  height: 2px;
+
+  background: linear-gradient(
+    90deg,
+    #087da8,
+    #49c354
+  );
+
+  border-radius: 3px;
 }
 
-/* CONTACT INFORMATION */
 
-#footer .nb-footer-contact {
+/* ==========================================================
+   FOOTER NAVIGATION LINKS
+   ========================================================== */
+
+#footer.nb-footer .nb-footer-links {
   display: flex;
-  align-items: flex-start;
+
+  flex-direction: column;
+
   gap: 10px;
-  color: #aeb9c8;
-  font-size: 13px;
-  margin: 0 0 16px;
-  line-height: 1.7;
+
+  list-style: none;
+
+  margin: 0;
+  padding: 0;
 }
 
-.nb-footer-contact i {
+#footer.nb-footer .nb-footer-links li {
+  min-width: 0;
+
+  margin: 0;
+  padding: 0;
+
+  list-style: none;
+}
+
+#footer.nb-footer .nb-footer-links a {
+  display: inline-block;
+
+  max-width: 100%;
+
+  color: var(--nb-footer-text);
+
+  font-family: var(--nb-footer-font);
+  font-size: 13px;
+  font-weight: 400;
+
+  line-height: 1.65;
+
+  text-decoration: none;
+
+  overflow-wrap: break-word;
+
+  transition:
+    color .18s ease,
+    text-decoration-color .18s ease;
+}
+
+#footer.nb-footer .nb-footer-links a:hover {
+  color: var(--nb-footer-green);
+
+  text-decoration: underline;
+
+  text-underline-offset: 4px;
+}
+
+
+/* ==========================================================
+   CORPORATE PDF RESOURCE LINKS
+   ========================================================== */
+
+#footer.nb-footer .nb-footer-links a[href$=".pdf"] {
+  color: var(--nb-footer-blue);
+
+  font-weight: 500;
+}
+
+#footer.nb-footer .nb-footer-links a[href$=".pdf"]::after {
+  content: "\2197";
+
+  display: inline-block;
+
+  margin-left: 5px;
+
+  font-size: 11px;
+
+  color: var(--nb-footer-muted);
+}
+
+#footer.nb-footer .nb-footer-links a[href$=".pdf"]:hover {
+  color: #b3e5ff;
+}
+
+
+/* ==========================================================
+   CONTACT INFORMATION
+   ========================================================== */
+
+#footer.nb-footer .nb-footer-contact {
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 10px;
+
+  min-width: 0;
+
+  color: var(--nb-footer-text);
+
+  font-size: 13px;
+  line-height: 1.75;
+
+  margin: 0 0 15px;
+}
+
+#footer.nb-footer .nb-footer-contact i {
   flex-shrink: 0;
-  color: #67d970;
+
+  width: 17px;
+
+  color: var(--nb-footer-green);
+
   font-size: 16px;
   line-height: 1.5;
+
+  text-align: center;
 }
 
-#footer .nb-footer-contact a {
-  color: #aeb9c8;
-  text-decoration: none;
+#footer.nb-footer .nb-footer-contact span {
+  min-width: 0;
+
   overflow-wrap: anywhere;
 }
 
-#footer .nb-footer-contact a:hover {
-  color: #ffffff;
+#footer.nb-footer .nb-footer-contact a {
+  min-width: 0;
+
+  color: var(--nb-footer-text);
+
+  text-decoration: none;
+
+  overflow-wrap: anywhere;
+
+  transition: color .18s ease;
 }
 
-/* SOCIAL LINKS */
+#footer.nb-footer .nb-footer-contact a:hover {
+  color: var(--nb-footer-white);
 
-.nb-footer-social {
+  text-decoration: underline;
+
+  text-underline-offset: 4px;
+}
+
+
+/* ==========================================================
+   SOCIAL MEDIA AND EMAIL LINKS
+   ========================================================== */
+
+#footer.nb-footer .nb-footer-social {
   display: flex;
+
   align-items: center;
+
+  flex-wrap: wrap;
+
   gap: 10px;
+
   margin-top: 20px;
 }
 
-#footer .nb-footer-social a {
-  width: 37px;
-  height: 37px;
+#footer.nb-footer .nb-footer-social a {
   display: inline-flex;
+
   align-items: center;
   justify-content: center;
-  border-radius: 8px;
-  border: 1px solid rgba(255,255,255,.12);
-  background: rgba(255,255,255,.05);
-  color: #cbd5e1;
+
+  width: 42px;
+  height: 42px;
+
+  flex-shrink: 0;
+
+  color: #d6e2ec;
+
+  background: rgba(255, 255, 255, .055);
+
+  border: 1px solid var(--nb-footer-border);
+  border-radius: 9px;
+
   text-decoration: none;
+
   transition:
     background .2s ease,
     color .2s ease,
     border-color .2s ease;
 }
 
-#footer .nb-footer-social a:hover {
-  background: #238b38;
-  border-color: #238b38;
+#footer.nb-footer .nb-footer-social a i {
+  font-size: 16px;
+  line-height: 1;
+}
+
+#footer.nb-footer .nb-footer-social a:hover {
+  background: #196b31;
+
+  border-color: #248f3d;
+
   color: #ffffff;
 }
 
-/* WHATSAPP */
 
-#footer .nb-footer-whatsapp {
+/* ==========================================================
+   WHATSAPP BUSINESS CONTACT
+   ========================================================== */
+
+#footer.nb-footer .nb-footer-whatsapp {
   display: inline-flex;
+
   align-items: center;
   justify-content: center;
-  gap: 8px;
-  padding: 9px 14px;
-  border-radius: 8px;
-  border: 1px solid rgba(103,217,112,.3);
-  background: rgba(103,217,112,.08);
-  color: #67d970;
+
+  gap: 9px;
+
+  min-height: 44px;
+  max-width: 100%;
+
+  padding: 11px 14px;
+
+  margin-top: 6px;
+
+  background: rgba(103, 217, 112, .08);
+
+  color: var(--nb-footer-green);
+
+  border: 1px solid rgba(103, 217, 112, .32);
+  border-radius: 9px;
+
+  font-family: var(--nb-footer-font);
   font-size: 13px;
   font-weight: 650;
+
+  line-height: 1.5;
+
   text-decoration: none;
-  transition: background .2s ease, color .2s ease;
+
+  transition:
+    background .2s ease,
+    color .2s ease,
+    border-color .2s ease;
 }
 
-#footer .nb-footer-whatsapp:hover {
-  background: #238b38;
+#footer.nb-footer .nb-footer-whatsapp i {
+  flex-shrink: 0;
+
+  font-size: 17px;
+
+  line-height: 1;
+}
+
+#footer.nb-footer .nb-footer-whatsapp span {
+  min-width: 0;
+
+  overflow-wrap: break-word;
+}
+
+#footer.nb-footer .nb-footer-whatsapp:hover {
+  background: #196b31;
+
   color: #ffffff;
+
+  border-color: #248f3d;
+
+  text-decoration: none;
 }
 
-/* COPYRIGHT AND LEGAL LINKS */
 
-#footer .nb-footer-bottom {
+/* ==========================================================
+   COPYRIGHT AND LEGAL INFORMATION
+   ========================================================== */
+
+#footer.nb-footer .nb-footer-bottom {
   display: flex;
+
   justify-content: space-between;
   align-items: center;
+
   flex-wrap: wrap;
+
   gap: 16px;
-  padding-top: 20px;
-  margin-top: 40px;
-  border-top: 1px solid rgba(255,255,255,.09);
-  color: #94a3b8;
+
+  padding-top: 23px;
+
+  margin-top: 42px;
+
+  border-top: 1px solid var(--nb-footer-border);
+
+  color: var(--nb-footer-muted);
+
   font-size: 12px;
+  line-height: 1.7;
 }
 
-.nb-footer-legal {
+#footer.nb-footer .nb-footer-legal {
   display: flex;
-  flex-wrap: wrap;
+
   align-items: center;
-  gap: 20px;
+
+  flex-wrap: wrap;
+
+  gap: 14px 22px;
 }
 
-#footer .nb-footer-legal a {
-  color: #94a3b8;
-  text-decoration: none;
+#footer.nb-footer .nb-footer-legal a {
+  color: var(--nb-footer-muted);
+
+  font-family: var(--nb-footer-font);
   font-size: 12px;
+
+  line-height: 1.6;
+
+  text-decoration: none;
+
+  transition: color .18s ease;
 }
 
-#footer .nb-footer-legal a:hover {
-  color: #ffffff;
+#footer.nb-footer .nb-footer-legal a:hover {
+  color: var(--nb-footer-white);
+
+  text-decoration: underline;
+
+  text-underline-offset: 4px;
 }
 
-/* KEYBOARD ACCESSIBILITY */
+
+/* ==========================================================
+   KEYBOARD ACCESSIBILITY
+   ========================================================== */
 
 #footer.nb-footer a:focus-visible {
-  outline: 2px solid #67d970;
+  outline: 2px solid var(--nb-footer-green);
+
   outline-offset: 4px;
+
   border-radius: 4px;
 }
 
-/* TABLET */
 
-@media (max-width: 1199px) {
+/* ==========================================================
+   LARGE DESKTOP
+   ========================================================== */
 
-  .nb-footer-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 32px;
+@media (min-width: 1440px) {
+
+  #footer.nb-footer .nb-footer-grid {
+    gap: 38px;
   }
 
-  .nb-footer-brand-column {
-    grid-column: 1 / -1;
-  }
-
-  #footer .nb-footer-description {
-    max-width: 580px;
+  #footer.nb-footer .nb-footer-container {
+    padding: 0 48px;
   }
 
 }
 
-/* MOBILE */
+
+/* ==========================================================
+   COMPACT DESKTOP
+   ========================================================== */
+
+@media (min-width: 1200px) and (max-width: 1350px) {
+
+  #footer.nb-footer .nb-footer-container {
+    padding: 0 26px;
+  }
+
+  #footer.nb-footer .nb-footer-grid {
+    grid-template-columns:
+      minmax(195px, 1.35fr)
+      minmax(145px, 1fr)
+      minmax(135px, 1fr)
+      minmax(135px, 1fr)
+      minmax(175px, 1.15fr);
+
+    gap: 22px;
+  }
+
+  #footer.nb-footer .nb-footer-brand-name {
+    font-size: 22px;
+  }
+
+  #footer.nb-footer .nb-footer-brand span {
+    font-size: 22px;
+  }
+
+  #footer.nb-footer .nb-footer-brand-column {
+    padding-right: 0;
+  }
+
+}
+
+
+/* ==========================================================
+   TABLET AND SMALL DESKTOP
+
+   Brand occupies the top row.
+   Services, products and company occupy the middle row.
+   Contact occupies the bottom row.
+   ========================================================== */
+
+@media (max-width: 1199px) {
+
+  #footer.nb-footer {
+    padding: 48px 0 22px;
+  }
+
+  #footer.nb-footer .nb-footer-container {
+    padding: 0 30px;
+  }
+
+  #footer.nb-footer .nb-footer-grid {
+    grid-template-columns:
+      repeat(3, minmax(0, 1fr));
+
+    gap: 32px;
+  }
+
+  #footer.nb-footer .nb-footer-brand-column {
+    grid-column: 1 / -1;
+
+    padding-right: 0;
+    padding-bottom: 24px;
+
+    border-bottom: 1px solid var(--nb-footer-border);
+  }
+
+  #footer.nb-footer .nb-footer-description {
+    max-width: 680px;
+  }
+
+  #footer.nb-footer .nb-footer-tagline {
+    max-width: 680px;
+  }
+
+  #footer.nb-footer .nb-footer-contact-column {
+    grid-column: 1 / -1;
+
+    padding-top: 24px;
+
+    border-top: 1px solid var(--nb-footer-border);
+  }
+
+  #footer.nb-footer .nb-footer-bottom {
+    margin-top: 32px;
+  }
+
+}
+
+
+/* ==========================================================
+   MOBILE LAYOUT
+   ========================================================== */
 
 @media (max-width: 767px) {
 
   #footer.nb-footer {
-    padding: 38px 0 20px;
+    padding: 38px 0 22px;
   }
 
-  .nb-footer-container {
+  #footer.nb-footer .nb-footer-container {
     padding: 0 20px;
   }
 
-  .nb-footer-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 25px 20px;
+  #footer.nb-footer .nb-footer-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 28px 20px;
   }
 
-  .nb-footer-brand-column,
-  .nb-footer-contact-column {
+  #footer.nb-footer .nb-footer-brand-column {
     grid-column: 1 / -1;
+
+    padding-bottom: 22px;
   }
 
-  #footer .nb-footer-heading {
-    margin-top: 0;
-    margin-bottom: 15px;
+  #footer.nb-footer .nb-footer-contact-column {
+    grid-column: auto;
+
+    padding-top: 0;
+
+    border-top: 0;
+  }
+
+  #footer.nb-footer .nb-footer-brand span {
+    font-size: 23px;
+  }
+
+  #footer.nb-footer .nb-footer-heading {
+    margin: 0 0 16px;
+
+    padding-bottom: 10px;
+
     font-size: 14px;
   }
 
-  #footer .nb-footer-bottom {
-    margin-top: 28px;
+  #footer.nb-footer .nb-footer-links {
+    gap: 8px;
+  }
+
+  #footer.nb-footer .nb-footer-links a {
+    font-size: 13px;
+
+    line-height: 1.7;
+
+    padding: 2px 0;
+  }
+
+  #footer.nb-footer .nb-footer-contact {
+    font-size: 12.5px;
+
+    gap: 8px;
+  }
+
+  #footer.nb-footer .nb-footer-whatsapp {
+    font-size: 12px;
+
+    padding: 10px 11px;
+  }
+
+  #footer.nb-footer .nb-footer-bottom {
     flex-direction: column;
+
     align-items: flex-start;
+
+    gap: 12px;
+
+    margin-top: 30px;
+
+    padding-top: 18px;
   }
 
 }
+
+
+/* ==========================================================
+   SMALL MOBILE DEVICES
+   ========================================================== */
+
+@media (max-width: 480px) {
+
+  #footer.nb-footer .nb-footer-container {
+    padding: 0 17px;
+  }
+
+  #footer.nb-footer .nb-footer-grid {
+    gap: 26px 17px;
+  }
+
+  #footer.nb-footer .nb-footer-brand img {
+    width: 46px;
+    height: 42px;
+  }
+
+  #footer.nb-footer .nb-footer-brand span {
+    font-size: 22px;
+  }
+
+  #footer.nb-footer .nb-footer-contact-column {
+    grid-column: 1 / -1;
+
+    padding-top: 22px;
+
+    border-top: 1px solid var(--nb-footer-border);
+  }
+
+  #footer.nb-footer .nb-footer-contact {
+    font-size: 13px;
+  }
+
+  #footer.nb-footer .nb-footer-whatsapp {
+    font-size: 13px;
+
+    padding: 11px 14px;
+  }
+
+  #footer.nb-footer .nb-footer-social a {
+    width: 44px;
+    height: 44px;
+  }
+
+  #footer.nb-footer .nb-footer-legal {
+    gap: 12px 18px;
+  }
+
+}
+
+
+/* ==========================================================
+   EXTRA SMALL MOBILE DEVICES
+   ========================================================== */
 
 @media (max-width: 350px) {
 
-  .nb-footer-grid {
+  #footer.nb-footer .nb-footer-grid {
     grid-template-columns: minmax(0, 1fr);
   }
 
-}
-
-/* REDUCED MOTION */
-
-@media (prefers-reduced-motion: reduce) {
-
-  .nb-footer * {
-    transition: none !important;
+  #footer.nb-footer .nb-footer-container {
+    padding: 0 15px;
   }
 
 }
+
+
+/* ==========================================================
+   REDUCED MOTION ACCESSIBILITY
+   ========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  #footer.nb-footer *,
+  #footer.nb-footer *::before,
+  #footer.nb-footer *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+
+}
+
+
+/* ==========================================================
+   END OF NANOBRICKS SHARED CORPORATE FOOTER
+   Version: 1.1.0
+   ========================================================== */
