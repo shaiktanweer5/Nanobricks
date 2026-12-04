@@ -1,2333 +1,1454 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="index, follow">
-
-  <title>
-    Cloud Security Services | AWS, Azure & Google Cloud | Nanobricks
-  </title>
-
-  <meta name="description"
-        content="Nanobricks provides cloud security assessments, IAM and CIEM reviews, CNAPP and CSPM support, cloud hardening, Kubernetes security, vulnerability management and remediation guidance across AWS, Azure and Google Cloud.">
-
-  <link rel="canonical"
-        href="https://www.nanobricks.in/services/cloud-security/">
-
-  <meta property="og:title"
-        content="Cloud Security Services | Nanobricks">
-
-  <meta property="og:description"
-        content="Cloud security assessments, IAM reviews, CNAPP/CSPM analysis, Kubernetes security, cloud hardening and remediation support across AWS, Azure and Google Cloud.">
-
-  <meta property="og:type"
-        content="website">
-
-  <meta property="og:url"
-        content="https://www.nanobricks.in/services/cloud-security/">
-
-  <link href="/assets/img/nano-log.png"
-        rel="icon">
-
-  <link href="/assets/img/nano-log.png"
-        rel="apple-touch-icon">
-
-  <link
-    href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,600,600i,700,700i"
-    rel="stylesheet">
-
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-    rel="stylesheet">
-
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
-    rel="stylesheet">
-
-  <link
-    href="/assets/css/style.css"
-    rel="stylesheet">
-
-  <style>
-
-    .service-hero {
-      margin-top: 72px;
-      padding: 100px 0 80px;
-      background: linear-gradient(135deg,#f8fbf8,#f3f8ff);
-      border-bottom: 1px solid #e7ece9;
-    }
-
-    .service-hero h1 {
-      font-size: 48px;
-      font-weight: 700;
-      color: #25372b;
-      margin-bottom: 18px;
-    }
-
-    .service-hero p {
-      font-size: 20px;
-      color: #647168;
-      line-height: 1.7;
-      max-width: 820px;
-    }
-
-    .service-label {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      color: #2fa93a;
-      font-weight: 700;
-      text-transform: uppercase;
-      font-size: 14px;
-      margin-bottom: 18px;
-    }
-
-    .hero-icon {
-      width: 180px;
-      height: 180px;
-      margin: auto;
-      background: #ffffff;
-      border-radius: 30px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 18px 60px rgba(0,0,0,.08);
-    }
-
-    .hero-icon i {
-      font-size: 75px;
-      color: #33bc3b;
-    }
-
-    .service-section {
-      padding: 80px 0;
-    }
-
-    .service-section.alt {
-      background: #f8faf9;
-    }
-
-    .service-card {
-      background: #ffffff;
-      border: 1px solid #e6ece7;
-      border-radius: 14px;
-      padding: 30px;
-      height: 100%;
-      box-shadow: 0 8px 28px rgba(0,0,0,.04);
-      transition: .25s ease;
-    }
-
-    .service-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 16px 35px rgba(0,0,0,.07);
-    }
-
-    .service-icon {
-      width: 52px;
-      height: 52px;
-      border-radius: 12px;
-      background: #eff9f0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 20px;
-    }
-
-    .service-icon i {
-      color: #2fa93a;
-      font-size: 26px;
-    }
-
-    .service-card h3 {
-      font-size: 20px;
-      font-weight: 700;
-      color: #25372b;
-      margin-bottom: 12px;
-    }
-
-    .service-card p {
-      color: #647168;
-      line-height: 1.7;
-      margin-bottom: 0;
-    }
-
-    .platform-card {
-      background: #ffffff;
-      border: 1px solid #e6ece7;
-      border-radius: 14px;
-      padding: 32px;
-      height: 100%;
-      text-align: center;
-      box-shadow: 0 8px 28px rgba(0,0,0,.04);
-      transition: .25s ease;
-    }
-
-    .platform-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 16px 35px rgba(0,0,0,.07);
-    }
-
-    .platform-card i {
-      font-size: 42px;
-      color: #2fa93a;
-      margin-bottom: 18px;
-      display: inline-block;
-    }
-
-    .platform-card h3 {
-      font-size: 21px;
-      font-weight: 700;
-      color: #25372b;
-      margin-bottom: 12px;
-    }
-
-    .platform-card p {
-      color: #647168;
-      line-height: 1.7;
-      margin-bottom: 0;
-    }
-
-    .check-list {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-    }
-
-    .check-list li {
-      position: relative;
-      padding-left: 30px;
-      margin-bottom: 14px;
-      color: #647168;
-      line-height: 1.6;
-    }
-
-    .check-list li:last-child {
-      margin-bottom: 0;
-    }
-
-    .check-list li::before {
-      content: "✓";
-      position: absolute;
-      left: 0;
-      color: #2fa93a;
-      font-weight: 700;
-    }
-
-    .process-card {
-      background: #ffffff;
-      border: 1px solid #e6ece7;
-      border-radius: 14px;
-      padding: 28px;
-      height: 100%;
-      text-align: center;
-    }
-
-    .process-card span {
-      color: #33bc3b;
-      font-weight: 700;
-      font-size: 14px;
-    }
-
-    .process-card h3 {
-      margin-top: 10px;
-      font-size: 20px;
-      font-weight: 700;
-      color: #25372b;
-    }
-
-    .process-card p {
-      color: #647168;
-      line-height: 1.7;
-      margin-bottom: 0;
-    }
-
-    .security-focus-box {
-      background: #ffffff;
-      border: 1px solid #e6ece7;
-      border-radius: 18px;
-      padding: 38px;
-      box-shadow: 0 12px 36px rgba(0,0,0,.05);
-    }
-
-    .security-focus-label {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      color: #2fa93a;
-      font-size: 13px;
-      text-transform: uppercase;
-      font-weight: 700;
-      letter-spacing: .4px;
-      margin-bottom: 14px;
-    }
-
-    .security-focus-box h2 {
-      color: #25372b;
-      font-weight: 700;
-      margin-bottom: 16px;
-    }
-
-    .security-focus-box p {
-      color: #647168;
-      line-height: 1.75;
-    }
-
-    .security-highlight {
-      background: #f8faf9;
-      border: 1px solid #e6ece7;
-      border-radius: 14px;
-      padding: 26px;
-      height: 100%;
-    }
-
-    .security-highlight h4 {
-      color: #25372b;
-      font-weight: 700;
-      font-size: 18px;
-      margin-bottom: 18px;
-    }
-
-    .security-highlight p {
-      color: #5e6d63;
-      margin-bottom: 11px;
-    }
-
-    .security-highlight p:last-child {
-      margin-bottom: 0;
-    }
-
-    .security-highlight i {
-      color: #33bc3b;
-      margin-right: 8px;
-    }
-
-    .tool-box {
-      background: #ffffff;
-      border: 1px solid #e6ece7;
-      border-radius: 16px;
-      padding: 34px;
-      height: 100%;
-    }
-
-    .tool-box h3 {
-      color: #25372b;
-      font-weight: 700;
-      margin-bottom: 14px;
-    }
-
-    .tool-box p {
-      color: #647168;
-      line-height: 1.7;
-    }
-
-    .faq-section .service-card {
-      height: auto;
-      min-height: 0;
-      margin-bottom: 16px;
-    }
-
-    .faq-section .service-card:hover {
-      transform: none;
-    }
-
-    .service-cta {
-      background: #1f6f2b;
-      color: #ffffff;
-      padding: 80px 0;
-    }
-
-    .service-cta h2 {
-      color: #ffffff;
-      font-weight: 700;
-    }
-
-    .service-cta p {
-      color: rgba(255,255,255,.88);
-      font-size: 18px;
-    }
-
-
-    /* PREMIUM COMPACT FOOTER */
-
-    .footer-premium {
-      background: #0d1726;
-      color: #cbd5e1;
-      padding: 46px 0 18px;
-    }
-
-    .footer-brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-      color: #ffffff;
-      text-decoration: none;
-      margin-bottom: 16px;
-    }
-
-    .footer-brand:hover {
-      color: #ffffff;
-    }
-
-    .footer-logo {
-      width: 42px;
-      height: 42px;
-      object-fit: contain;
-      background: #ffffff;
-      border-radius: 10px;
-      padding: 5px;
-    }
-
-    .footer-brand span {
-      font-family: "Raleway", sans-serif;
-      font-size: 23px;
-      font-weight: 700;
-    }
-
-    .footer-description {
-      max-width: 340px;
-      color: #94a3b8;
-      line-height: 1.7;
-      font-size: 14px;
-      margin-bottom: 18px;
-    }
-
-    .footer-social a {
-      width: 36px;
-      height: 36px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      border: 1px solid rgba(255,255,255,.10);
-      background: rgba(255,255,255,.04);
-      color: #e2e8f0;
-      border-radius: 9px;
-      text-decoration: none;
-      transition: .2s ease;
-    }
-
-    .footer-social a:hover {
-      background: #1f6f2b;
-      border-color: #1f6f2b;
-      color: #ffffff;
-    }
-
-    .footer-heading {
-      color: #ffffff;
-      font-size: 15px;
-      font-weight: 700;
-      margin: 4px 0 17px;
-    }
-
-    .footer-links-grid {
-      display: grid;
-      grid-template-columns: repeat(2,minmax(0,1fr));
-      gap: 10px 24px;
-    }
-
-    .footer-links-grid a {
-      color: #aeb9c8;
-      text-decoration: none;
-      font-size: 14px;
-    }
-
-    .footer-links-grid a:hover {
-      color: #ffffff;
-    }
-
-    .footer-contact-item {
-      display: flex;
-      align-items: flex-start;
-      gap: 10px;
-      color: #aeb9c8;
-      font-size: 14px;
-      margin-bottom: 12px;
-    }
-
-    .footer-contact-item i {
-      color: #49c354;
-      margin-top: 2px;
-    }
-
-    .footer-contact-item a {
-      color: #aeb9c8;
-      text-decoration: none;
-    }
-
-    .footer-contact-item a:hover {
-      color: #ffffff;
-    }
-
-    .footer-whatsapp {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      margin-top: 5px;
-      padding: 8px 13px;
-      border-radius: 9px;
-      border: 1px solid rgba(73,195,84,.35);
-      background: rgba(73,195,84,.08);
-      color: #67d970;
-      text-decoration: none;
-      font-size: 13px;
-      font-weight: 600;
-    }
-
-    .footer-whatsapp:hover {
-      background: #25D366;
-      border-color: #25D366;
-      color: #ffffff;
-    }
-
-    .footer-bottom {
-      margin-top: 34px;
-      padding-top: 17px;
-      border-top: 1px solid rgba(255,255,255,.08);
-      display: flex;
-      justify-content: space-between;
-      gap: 16px;
-      color: #718096;
-      font-size: 12.5px;
-    }
-
-    @media (max-width: 768px) {
-
-      .service-hero h1 {
-        font-size: 34px;
-      }
-
-      .service-hero p {
-        font-size: 17px;
-      }
-
-      .hero-icon {
-        width: 140px;
-        height: 140px;
-      }
-
-      .security-focus-box {
-        padding: 26px;
-      }
-
-      .footer-links-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-
-      .footer-bottom {
-        flex-direction: column;
-        gap: 6px;
-      }
-
-    }
-
-  </style>
-
+  <meta name="theme-color" content="#102638">
+
+  <title>Cloud Security, CNAPP & CSPM Services in Hyderabad | Nanobricks</title>
+  <meta name="description" content="Nanobricks provides multi-cloud security services across AWS, Azure and Google Cloud, including CNAPP, CSPM, IAM, attack path analysis, Kubernetes security, vulnerability management and cloud security remediation.">
+  <link rel="canonical" href="https://nanobricks.in/services/cloud-security/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Cloud Security & CNAPP Services | Nanobricks">
+  <meta property="og:description" content="Understand cloud security risks, prioritize meaningful findings and strengthen your multi-cloud environment with Nanobricks.">
+  <meta property="og:url" content="https://nanobricks.in/services/cloud-security/">
+  <meta property="og:image" content="https://nanobricks.in/assets/img/nano-log.png">
+
+  <link rel="icon" href="/assets/img/nano-log.png">
+  <link rel="apple-touch-icon" href="/assets/img/nano-log.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="/assets/css/style.css" rel="stylesheet">
+  <link href="/assets/css/services.css?v=1.0.0" rel="stylesheet">
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-MSKW1ESHK7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-MSKW1ESHK7');
+  </script>
 </head>
 
-
-<body>
-
-
-<!-- HEADER -->
-
-<header id="header"
-        class="fixed-top d-flex align-items-center">
-
-  <div class="container d-flex align-items-center justify-content-between">
-
-    <div class="logo">
-
-      <a href="/">
-
-        <img
-          src="/assets/img/nano-log.png"
-          alt="Nanobricks"
-          height="40">
-
-      </a>
-
-    </div>
-
-
-    <nav id="navbar"
-         class="navbar">
-
-      <ul>
-
-        <li>
-          <a href="/">
-            Home
-          </a>
-        </li>
-
-
-        <li class="dropdown">
-
-          <a class="active"
-             href="/#services">
-
-            <span>
-              Services
-            </span>
-
-            <i class="bi bi-chevron-down"></i>
-
-          </a>
-
-          <ul>
-
-            <li>
-              <a href="/services/managed-it/">
-                Managed IT & AMC
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/business-it-setup/">
-                Business IT Setup
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/cloud-services/">
-                Cloud Services
-              </a>
-            </li>
-
-            <li>
-              <a class="active"
-                 href="/services/cloud-security/">
-                Cloud Security
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/devops-automation/">
-                DevOps & Automation
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/cybersecurity/">
-                Cybersecurity
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/web-software/">
-                Web & Software
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/backup-continuity/">
-                Backup & Continuity
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/it-consulting/">
-                IT Consulting
-              </a>
-            </li>
-
-          </ul>
-
-        </li>
-
-
-        <li class="dropdown">
-
-          <a href="/tools/">
-
-            <span>
-              Tools
-            </span>
-
-            <i class="bi bi-chevron-down"></i>
-
-          </a>
-
-          <ul>
-
-            <li>
-              <a href="/tools/">
-                All Tools
-              </a>
-            </li>
-
-            <li>
-              <a href="/tools/endpoint-assessment/">
-                Endpoint Assessment
-              </a>
-            </li>
-
-            <li>
-              <a href="/tools/pdf/">
-                PDF Tools
-              </a>
-            </li>
-
-          </ul>
-
-        </li>
-
-
-        <li class="dropdown">
-
-          <a href="/case-studies/">
-
-            <span>
-              Case Studies
-            </span>
-
-            <i class="bi bi-chevron-down"></i>
-
-          </a>
-
-          <ul>
-
-            <li>
-              <a href="/case-studies/">
-                All Case Studies
-              </a>
-            </li>
-
-            <li>
-              <a href="/case-studies/small-business-it-standardization/">
-                Small Business IT Standardization
-              </a>
-            </li>
-
-            <li>
-              <a href="/case-studies/mid-size-business-it-standardization/">
-                Growing Business IT Modernization
-              </a>
-            </li>
-
-          </ul>
-
-        </li>
-
-
-        <li>
-          <a href="/#about">
-            About
-          </a>
-        </li>
-
-
-        <li>
-          <a href="/company-story/">
-            Company Story
-          </a>
-        </li>
-
-
-        <li>
-          <a href="/academy/">
-            Academy
-          </a>
-        </li>
-
-
-        <li>
-          <a href="/#contact">
-            Contact
-          </a>
-        </li>
-
-
-        <li>
-
-          <a class="getstarted"
-             href="/#it-assessment">
-
-            Request IT Assessment
-
-          </a>
-
-        </li>
-
-      </ul>
-
-
-      <i class="bi bi-list mobile-nav-toggle"></i>
-
+<body class="nb-service-page">
+
+<!-- Shared header fallback -->
+<header id="header" class="fixed-top">
+  <div class="container d-flex flex-wrap align-items-center justify-content-between py-2">
+    <a href="/" class="d-flex align-items-center gap-2">
+      <img src="/assets/img/nano-log.png" alt="Nanobricks" width="46">
+      <strong>Nanobricks</strong>
+    </a>
+    <nav aria-label="Main navigation" class="d-flex flex-wrap gap-3">
+      <a href="/">Home</a>
+      <a href="/#services">Services</a>
+      <a href="/tools/">Tools</a>
+      <a href="/case-studies/">Case Studies</a>
+      <a href="/academy/">Academy</a>
+      <a href="/#contact">Contact</a>
     </nav>
-
   </div>
-
 </header>
 
+<main id="nb-main">
 
 <!-- HERO -->
-
-<section class="service-hero">
-
+<section class="nb-hero">
   <div class="container">
+    <nav class="nb-breadcrumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      <i class="bi bi-chevron-right"></i>
+      <a href="/#services">Services</a>
+      <i class="bi bi-chevron-right"></i>
+      <span aria-current="page">Cloud Security</span>
+    </nav>
 
-    <div class="row align-items-center gy-4">
-
-
-      <div class="col-lg-8">
-
-        <div class="service-label">
-
-          <i class="bi bi-cloud-lock"></i>
-
-          Nanobricks Technology Services
-
+    <div class="row gy-4 gx-lg-5 align-items-center">
+      <div class="col-lg-6 nb-hero-content">
+        <div class="nb-label">
+          <i class="bi bi-cloud-lock"></i> Nanobricks Cloud Security
         </div>
 
+        <h1>See the risk.<span>Secure your cloud.</span></h1>
 
-        <h1>
-          Cloud Security Services
-        </h1>
-
-
-        <p>
-
-          Identify cloud security risks, improve visibility and strengthen
-          identity, configuration, workload and data security across
-          AWS, Microsoft Azure and Google Cloud.
-
+        <p class="nb-hero-description">
+          Gain better visibility into your cloud security environment.
+          Nanobricks helps businesses identify configuration weaknesses,
+          prioritize meaningful security findings and strengthen cloud
+          identities, workloads, infrastructure and business data.
         </p>
 
-
-        <div class="d-flex flex-wrap gap-3 mt-4">
-
-          <a href="/#it-assessment"
-             class="btn btn-success btn-lg">
-
-            Request Security Assessment
-
+        <div class="nb-hero-buttons">
+          <a href="/it-assessment/" class="btn btn-success" onclick="gtag('event','cloud_security_assessment_click');">
+            Request Cloud Security Assessment <i class="bi bi-arrow-right"></i>
           </a>
-
-
-          <a href="#security-services"
-             class="btn btn-outline-dark btn-lg">
-
-            Explore Security Services
-
+          <a href="#cloud-security-services" class="btn btn-outline-dark">
+            Explore Our Services
           </a>
-
         </div>
 
-      </div>
-
-
-      <div class="col-lg-4 text-center">
-
-        <div class="hero-icon">
-
-          <i class="bi bi-cloud-lock"></i>
-
+        <div class="nb-hero-notes">
+          <span><i class="bi bi-check-circle"></i> Multi-Cloud Security</span>
+          <span><i class="bi bi-check-circle"></i> Risk-Based Prioritization</span>
+          <span><i class="bi bi-check-circle"></i> Practical Remediation</span>
         </div>
-
       </div>
 
+      <div class="col-lg-6 nb-hero-visual-column">
+        <div class="nb-hero-visual">
+          <div class="nb-visual-brand">
+            <img src="/assets/img/nano-log.png" alt="Nanobricks logo">
+            <div>
+              <strong>NANOBRICKS</strong>
+              <span>Cloud Security Services</span>
+            </div>
+          </div>
 
+          <div class="nb-visual-grid">
+            <div class="nb-visual-tile nb-blue">
+              <i class="bi bi-cloud-check"></i>
+              <h3>Cloud Security Posture</h3>
+              <p>Visibility into configurations, exposure and security controls.</p>
+            </div>
+
+            <div class="nb-visual-tile nb-green">
+              <i class="bi bi-person-lock"></i>
+              <h3>Cloud Identity Security</h3>
+              <p>Least-privilege access and entitlement reviews.</p>
+            </div>
+
+            <div class="nb-visual-tile nb-teal">
+              <i class="bi bi-diagram-3"></i>
+              <h3>Connected Risk Analysis</h3>
+              <p>Understand relationships between cloud security findings.</p>
+            </div>
+
+            <div class="nb-visual-tile nb-navy">
+              <i class="bi bi-shield-check"></i>
+              <h3>Workload Protection</h3>
+              <p>Security reviews across applications, containers and infrastructure.</p>
+            </div>
+          </div>
+
+          <div class="nb-visual-caption">
+            Discover. Analyze. Prioritize. Remediate. Improve.
+          </div>
+        </div>
+      </div>
     </div>
-
   </div>
-
 </section>
 
-
-<main>
-
-
-<!-- CLOUD PLATFORMS -->
-
-<section class="service-section">
-
+<!-- MULTI-CLOUD PLATFORMS -->
+<section class="nb-section alt">
   <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        Security Across Major Cloud Platforms
-      </h2>
-
+    <div class="nb-section-heading">
+      <h2>Security Across Major Cloud Platforms</h2>
       <p>
-        Cloud security reviews across AWS, Microsoft Azure and Google Cloud.
+        Practical cloud security assessments and implementation assistance
+        across AWS, Microsoft Azure and Google Cloud environments.
       </p>
-
     </div>
-
 
     <div class="row gy-4">
-
-
-      <div class="col-lg-4">
-
-        <div class="platform-card">
-
-          <i class="bi bi-cloud"></i>
-
-          <h3>
-            AWS Security
-          </h3>
-
-          <p>
-
-            Review IAM, public exposure, storage permissions,
-            logging, networking, backups and security configuration
-            across AWS environments.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4">
-
-        <div class="platform-card">
-
-          <i class="bi bi-cloud-check"></i>
-
-          <h3>
-            Microsoft Azure Security
-          </h3>
-
-          <p>
-
-            Review identities, access, networking, resources,
-            logging and security configurations across
-            Microsoft Azure environments.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4">
-
-        <div class="platform-card">
-
-          <i class="bi bi-cloud-arrow-up"></i>
-
-          <h3>
-            Google Cloud Security
-          </h3>
-
-          <p>
-
-            Review IAM, service accounts, exposure,
-            networking, logging and security posture
-            across Google Cloud environments.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<!-- SECURITY SERVICES -->
-
-<section id="security-services"
-         class="service-section alt">
-
-  <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        Cloud Security Services
-      </h2>
-
-      <p>
-        Practical assessment, posture management, risk prioritization and remediation support.
-      </p>
-
-    </div>
-
-
-    <div class="row gy-4">
-
-
       <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-shield-check"></i>
+        <article class="nb-card">
+          <div class="nb-product-banner endpoint">
+            <div class="nb-product-type">Cloud Infrastructure Security</div>
+            <div class="nb-product-name">
+              <i class="bi bi-cloud-fill"></i>AWS
+            </div>
+            <div class="nb-product-caption">Amazon Web Services</div>
           </div>
-
-          <h3>
-            Cloud Security Assessment
-          </h3>
-
-          <p>
-
-            Structured review of cloud security configuration,
-            identity, access, exposure, logging, backup,
-            encryption and security controls.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-person-lock"></i>
-          </div>
-
-          <h3>
-            IAM & CIEM Review
-          </h3>
-
-          <p>
-
-            Review identities, roles, excessive privileges,
-            service accounts, access keys and least-privilege opportunities.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-search"></i>
-          </div>
-
-          <h3>
-            Misconfiguration Review
-          </h3>
-
-          <p>
-
-            Identify risky cloud configurations,
-            unnecessary public exposure and insecure resource settings.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-diagram-3"></i>
-          </div>
-
-          <h3>
-            CNAPP / CSPM Review
-          </h3>
-
-          <p>
-
-            Review and prioritize findings from cloud-native security
-            and posture-management platforms using risk and context.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-exclamation-triangle"></i>
-          </div>
-
-          <h3>
-            Risk Prioritization
-          </h3>
-
-          <p>
-
-            Focus remediation on findings with meaningful
-            exposure, severity, identity context and business impact.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-tools"></i>
-          </div>
-
-          <h3>
-            Cloud Hardening
-          </h3>
-
-          <p>
-
-            Improve IAM, networking, storage,
-            logging, encryption and other security configurations.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-bug"></i>
-          </div>
-
-          <h3>
-            Vulnerability Management
-          </h3>
-
-          <p>
-
-            Review workload vulnerabilities and prioritize
-            remediation using severity, exposure and business context.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-box"></i>
-          </div>
-
-          <h3>
-            Container & Kubernetes Security
-          </h3>
-
-          <p>
-
-            Review container workloads, registries,
-            Kubernetes environments and related cloud security controls.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-file-earmark-code"></i>
-          </div>
-
-          <h3>
-            Infrastructure as Code Security
-          </h3>
-
-          <p>
-
-            Review Terraform and other infrastructure configurations
-            to identify security issues before deployment.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<!-- CLOUD SECURITY FOCUS -->
-
-<section class="service-section">
-
-  <div class="container">
-
-    <div class="security-focus-box">
-
-      <div class="row align-items-center gy-4">
-
-
-        <div class="col-lg-7">
-
-          <div class="security-focus-label">
-
-            <i class="bi bi-shield-lock"></i>
-
-            Risk-Based Cloud Security
-
-          </div>
-
-
-          <h2>
-            Prioritize the Risks That Matter
-          </h2>
-
-
-          <p>
-
-            Cloud security platforms can generate large numbers of
-            findings. Not every alert represents the same level of risk.
-
-          </p>
-
-
-          <p>
-
-            Nanobricks can help review findings in context by considering
-            exposure, permissions, workload importance, vulnerabilities,
-            identities and other factors that influence practical risk.
-
-          </p>
-
-
-          <p>
-
-            The goal is to move from a long list of alerts toward
-            clear remediation priorities that teams can act on.
-
-          </p>
-
-
-          <div class="d-flex flex-wrap gap-3 mt-4">
-
-            <a
-              href="/#it-assessment"
-              class="btn btn-success">
-
-              Request Cloud Security Assessment
-
-            </a>
-
-
-            <a
-              href="#engagement-models"
-              class="btn btn-outline-success">
-
-              View Engagement Options
-
-            </a>
-
-          </div>
-
-        </div>
-
-
-        <div class="col-lg-5">
-
-          <div class="security-highlight">
-
-            <h4>
-              Security Areas We Can Review
-            </h4>
-
-
-            <p>
-              <i class="bi bi-check-circle-fill"></i>
-              Identity & permissions
-            </p>
-
-            <p>
-              <i class="bi bi-check-circle-fill"></i>
-              Public exposure
-            </p>
-
-            <p>
-              <i class="bi bi-check-circle-fill"></i>
-              Misconfigurations
-            </p>
-
-            <p>
-              <i class="bi bi-check-circle-fill"></i>
-              Vulnerabilities
-            </p>
-
-            <p>
-              <i class="bi bi-check-circle-fill"></i>
-              Containers & Kubernetes
-            </p>
-
-            <p>
-              <i class="bi bi-check-circle-fill"></i>
-              Infrastructure as Code
-            </p>
-
-            <p>
-              <i class="bi bi-check-circle-fill"></i>
-              Logging & monitoring
-            </p>
-
-          </div>
-
-        </div>
-
-
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<!-- WHAT WE REVIEW -->
-
-<section class="service-section alt">
-
-  <div class="container">
-
-    <div class="row gy-5 align-items-start">
-
-
-      <div class="col-lg-6">
-
-        <div class="section-title text-start">
-
-          <h2>
-            What We Can Review
-          </h2>
-
-          <p>
-            Scope can be tailored to your cloud platform and environment.
-          </p>
-
-        </div>
-
-
-        <ul class="check-list">
-
-          <li>
-            Users, roles and permissions
-          </li>
-
-          <li>
-            Privileged access
-          </li>
-
-          <li>
-            MFA and identity security
-          </li>
-
-          <li>
-            Service accounts and access keys
-          </li>
-
-          <li>
-            Publicly exposed resources
-          </li>
-
-          <li>
-            Network security controls
-          </li>
-
-          <li>
-            Storage permissions
-          </li>
-
-          <li>
-            Encryption configuration
-          </li>
-
-          <li>
-            Backup and recovery settings
-          </li>
-
-          <li>
-            Audit logging and monitoring
-          </li>
-
-          <li>
-            CNAPP / CSPM findings
-          </li>
-
-          <li>
-            Vulnerabilities and posture risks
-          </li>
-
-        </ul>
-
-      </div>
-
-
-      <div class="col-lg-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-
-            <i class="bi bi-building-check"></i>
-
-          </div>
-
-
-          <h3>
-            Ideal For
-          </h3>
-
-
-          <ul class="check-list mt-4">
-
-            <li>
-              Businesses already running workloads in the cloud
-            </li>
-
-            <li>
-              Organizations preparing for security assessments
-            </li>
-
-            <li>
-              Teams managing large CNAPP or CSPM finding volumes
-            </li>
-
-            <li>
-              Businesses with growing multi-account or multi-cloud environments
-            </li>
-
-            <li>
-              Organizations requiring IAM cleanup
-            </li>
-
-            <li>
-              Teams improving cloud security posture
-            </li>
-
+          <h3>AWS Security</h3>
+          <p>Review identity, infrastructure, networking, data protection and workload security across supported AWS environments.</p>
+          <ul class="nb-checklist">
+            <li>AWS IAM users, roles and policies</li>
+            <li>EC2 and security group exposure</li>
+            <li>Amazon S3 and RDS security</li>
+            <li>CloudTrail and security logging</li>
+            <li>Security Hub and GuardDuty reviews</li>
           </ul>
-
-        </div>
-
+        </article>
       </div>
 
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-product-banner endpoint">
+            <div class="nb-product-type">Cloud &amp; Identity Security</div>
+            <div class="nb-product-name">
+              <i class="bi bi-microsoft"></i>Azure
+            </div>
+            <div class="nb-product-caption">Microsoft Azure</div>
+          </div>
+          <h3>Microsoft Azure Security</h3>
+          <p>Evaluate cloud resource configurations, identity permissions, network controls and supported security services.</p>
+          <ul class="nb-checklist">
+            <li>Microsoft Entra ID and Azure RBAC</li>
+            <li>Virtual machine and NSG reviews</li>
+            <li>Azure Storage security</li>
+            <li>Key Vault and secrets configuration</li>
+            <li>Microsoft Defender for Cloud reviews</li>
+          </ul>
+        </article>
+      </div>
 
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-product-banner threat">
+            <div class="nb-product-type">Cloud &amp; Workload Security</div>
+            <div class="nb-product-name">
+              <i class="bi bi-cloud"></i>Google Cloud
+            </div>
+            <div class="nb-product-caption">Google Cloud Platform</div>
+          </div>
+          <h3>Google Cloud Security</h3>
+          <p>Review cloud projects, identity permissions, network exposure, storage configurations and workload protection.</p>
+          <ul class="nb-checklist">
+            <li>Cloud IAM and service accounts</li>
+            <li>Compute Engine security</li>
+            <li>VPC firewall configuration</li>
+            <li>Cloud Storage access controls</li>
+            <li>Security Command Center and Cloud Armor</li>
+          </ul>
+        </article>
+      </div>
     </div>
 
+    <p class="nb-center-note">
+      Platform names identify technical service areas. Actual coverage depends
+      on available permissions, subscriptions, technical requirements and agreed scope.
+    </p>
   </div>
-
 </section>
 
+<!-- CLOUD SECURITY SERVICES -->
+<section id="cloud-security-services" class="nb-section">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Our Cloud Security Services</h2>
+      <p>
+        Specialized security solutions covering cloud infrastructure,
+        identities, workloads, data, applications and operational security.
+      </p>
+    </div>
+
+    <div class="row gy-4">
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-cloud-check"></i></div>
+          <h3>Cloud Security Assessment</h3>
+          <p>Understand existing cloud security controls, configurations and meaningful risk areas.</p>
+          <ul class="nb-checklist">
+            <li>Multi-cloud security assessments</li>
+            <li>Cloud resource configuration reviews</li>
+            <li>Security control gap identification</li>
+            <li>Prioritized remediation recommendations</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-shield-check"></i></div>
+          <h3>CNAPP &amp; CSPM Services</h3>
+          <p>Improve visibility into cloud security posture and connected risks using suitable cloud security platforms.</p>
+          <ul class="nb-checklist">
+            <li>CNAPP onboarding assistance</li>
+            <li>Cloud security posture reviews</li>
+            <li>Policy and finding analysis</li>
+            <li>Security remediation coordination</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-teal"><i class="bi bi-person-lock"></i></div>
+          <h3>Cloud IAM &amp; CIEM</h3>
+          <p>Identify excessive cloud permissions and improve identity security across users, roles and service identities.</p>
+          <ul class="nb-checklist">
+            <li>Cloud entitlement reviews</li>
+            <li>Privileged access assessment</li>
+            <li>Service account and access key reviews</li>
+            <li>Least-privilege recommendations</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-navy"><i class="bi bi-diagram-3"></i></div>
+          <h3>Cloud Attack Path Analysis</h3>
+          <p>Understand how multiple security weaknesses may combine into meaningful cloud security risks.</p>
+          <ul class="nb-checklist">
+            <li>Connected security finding analysis</li>
+            <li>Identity and resource relationships</li>
+            <li>Exposure and vulnerability context</li>
+            <li>Risk-based remediation prioritization</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-server"></i></div>
+          <h3>Cloud Workload Security</h3>
+          <p>Review security configurations and vulnerability exposure across supported cloud workloads.</p>
+          <ul class="nb-checklist">
+            <li>Virtual machine security reviews</li>
+            <li>CWPP configuration assistance</li>
+            <li>Workload vulnerability assessment</li>
+            <li>Operating system hardening guidance</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-box-seam"></i></div>
+          <h3>Kubernetes &amp; Container Security</h3>
+          <p>Evaluate security across supported container workloads, orchestration platforms and cloud integrations.</p>
+          <ul class="nb-checklist">
+            <li>Kubernetes configuration reviews</li>
+            <li>Container image vulnerability findings</li>
+            <li>RBAC and workload identity reviews</li>
+            <li>Secrets and workload security controls</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-teal"><i class="bi bi-hdd-network"></i></div>
+          <h3>Cloud Network Security &amp; WAF</h3>
+          <p>Review cloud connectivity, network exposure and application protection configurations.</p>
+          <ul class="nb-checklist">
+            <li>Security groups and firewall rules</li>
+            <li>Public exposure assessments</li>
+            <li>Network segmentation reviews</li>
+            <li>Web application firewall configuration</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-navy"><i class="bi bi-bug"></i></div>
+          <h3>Cloud Vulnerability Management</h3>
+          <p>Prioritize cloud vulnerability findings based on severity, exposure and workload context.</p>
+          <ul class="nb-checklist">
+            <li>Cloud vulnerability finding reviews</li>
+            <li>CVE and exploitability context</li>
+            <li>Risk-based remediation planning</li>
+            <li>Resolution tracking and verification</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-database-check"></i></div>
+          <h3>Cloud Data Security</h3>
+          <p>Strengthen protection for supported cloud storage, databases and sensitive information.</p>
+          <ul class="nb-checklist">
+            <li>Storage and database exposure reviews</li>
+            <li>Data access permission reviews</li>
+            <li>Encryption configuration assessment</li>
+            <li>Backup and data protection controls</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-code-square"></i></div>
+          <h3>IaC Security &amp; DevSecOps</h3>
+          <p>Introduce security considerations into infrastructure definitions and cloud deployment workflows.</p>
+          <ul class="nb-checklist">
+            <li>Terraform security configuration reviews</li>
+            <li>Infrastructure as Code scanning</li>
+            <li>CI/CD security integration</li>
+            <li>Secrets and deployment access controls</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-teal"><i class="bi bi-journal-check"></i></div>
+          <h3>Cloud Compliance Readiness</h3>
+          <p>Evaluate selected cloud security controls against agreed technical and governance requirements.</p>
+          <ul class="nb-checklist">
+            <li>CIS Benchmark-aligned assessments</li>
+            <li>NIST-aligned control reviews</li>
+            <li>ISO 27001 readiness assistance</li>
+            <li>Cloud security evidence and gap reviews</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-arrow-repeat"></i></div>
+          <h3>Managed Cloud Security</h3>
+          <p>Review changing cloud security environments through agreed recurring security support arrangements.</p>
+          <ul class="nb-checklist">
+            <li>Periodic cloud posture reviews</li>
+            <li>Security finding prioritization</li>
+            <li>Remediation coordination</li>
+            <li>Security reporting and improvement reviews</li>
+          </ul>
+        </article>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CLOUD SECURITY MODEL -->
+<section class="nb-section alt">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Understand Cloud Security Beyond Individual Findings</h2>
+      <p>
+        Cloud risk often involves relationships between identities,
+        vulnerabilities, exposed resources, workloads and business data.
+      </p>
+    </div>
+
+    <div class="row gy-4 align-items-center">
+      <div class="col-lg-6">
+        <div class="nb-panel gradient">
+          <h2>Focus on meaningful cloud security risks.</h2>
+          <p>
+            Thousands of individual security findings can make it difficult
+            to understand which issues require immediate attention.
+            Security context helps establish practical remediation priorities.
+          </p>
+
+          <div class="nb-panel-item">
+            <i class="bi bi-cloud"></i>
+            <div>
+              <strong>Understand Resource Exposure</strong>
+              <p>Identify cloud resources with unintended or unnecessary exposure.</p>
+            </div>
+          </div>
+
+          <div class="nb-panel-item">
+            <i class="bi bi-person-lock"></i>
+            <div>
+              <strong>Evaluate Identity Context</strong>
+              <p>Understand permissions, privileged identities and access relationships.</p>
+            </div>
+          </div>
+
+          <div class="nb-panel-item">
+            <i class="bi bi-diagram-3"></i>
+            <div>
+              <strong>Connect Security Findings</strong>
+              <p>Review relationships between vulnerabilities, configurations and business assets.</p>
+            </div>
+          </div>
+
+          <div class="nb-panel-item">
+            <i class="bi bi-list-check"></i>
+            <div>
+              <strong>Prioritize Practical Remediation</strong>
+              <p>Focus on approved improvements that address meaningful business risks.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="nb-showcase">
+          <div class="nb-showcase-header">
+            <div class="nb-showcase-brand">
+              <img src="/assets/img/nano-log.png" alt=""> Nanobricks
+            </div>
+            <span>Cloud Security Risk Model</span>
+          </div>
+
+          <div class="nb-showcase-body">
+            <div class="nb-showcase-title">Connected Cloud Security Context</div>
+
+            <div class="nb-two-grid">
+              <div class="nb-module">
+                <i class="bi bi-globe2"></i>
+                <strong>Resource Exposure</strong>
+                <span>Internet accessibility and network configuration</span>
+              </div>
+
+              <div class="nb-module">
+                <i class="bi bi-bug"></i>
+                <strong>Vulnerabilities</strong>
+                <span>Known weaknesses and affected workloads</span>
+              </div>
+
+              <div class="nb-module">
+                <i class="bi bi-person-lock"></i>
+                <strong>Identity Permissions</strong>
+                <span>Privileges, roles and service identities</span>
+              </div>
+
+              <div class="nb-module">
+                <i class="bi bi-server"></i>
+                <strong>Cloud Workloads</strong>
+                <span>Applications, virtual machines and containers</span>
+              </div>
+
+              <div class="nb-module">
+                <i class="bi bi-database-lock"></i>
+                <strong>Business Data</strong>
+                <span>Sensitive information and storage resources</span>
+              </div>
+
+              <div class="nb-module">
+                <i class="bi bi-shield-check"></i>
+                <strong>Security Controls</strong>
+                <span>Existing safeguards and remediation opportunities</span>
+              </div>
+            </div>
+
+            <div class="nb-workflow">
+              <span>Discover</span><i class="bi bi-arrow-right"></i>
+              <span>Correlate</span><i class="bi bi-arrow-right"></i>
+              <span>Prioritize</span><i class="bi bi-arrow-right"></i>
+              <span>Remediate</span>
+            </div>
+          </div>
+
+          <div class="nb-showcase-caption">
+            Illustrative cloud risk analysis model, not a live assessment
+            or customer security finding.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-4">
+      <a href="/it-assessment/" class="btn btn-success" onclick="gtag('event','cloud_risk_assessment_enquiry');">
+        Understand Your Cloud Security Risks <i class="bi bi-arrow-right"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CNAPP CAPABILITIES -->
+<section id="cnapp-services" class="nb-section">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Cloud-Native Application Protection Platform Services</h2>
+      <p>
+        Bring cloud security posture, identity, workload and development
+        security findings together through suitable CNAPP capabilities.
+      </p>
+    </div>
+
+    <div class="row gy-4">
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-cloud-check"></i></div>
+          <h3>CSPM</h3>
+          <p><strong>Cloud Security Posture Management</strong></p>
+          <p>Review cloud configurations, public exposure, security policies and posture findings.</p>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-server"></i></div>
+          <h3>CWPP</h3>
+          <p><strong>Cloud Workload Protection Platform</strong></p>
+          <p>Evaluate workload vulnerabilities, protection configurations and supported runtime security requirements.</p>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-teal"><i class="bi bi-person-lock"></i></div>
+          <h3>CIEM</h3>
+          <p><strong>Cloud Infrastructure Entitlement Management</strong></p>
+          <p>Understand cloud identity permissions, excessive privileges and least-privilege opportunities.</p>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-navy"><i class="bi bi-box-seam"></i></div>
+          <h3>KSPM</h3>
+          <p><strong>Kubernetes Security Posture Management</strong></p>
+          <p>Review cluster configurations, workload security settings and Kubernetes access controls.</p>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-database-lock"></i></div>
+          <h3>DSPM</h3>
+          <p><strong>Data Security Posture Management</strong></p>
+          <p>Evaluate supported data security findings, sensitive data exposure and access relationships.</p>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-code-square"></i></div>
+          <h3>Code &amp; IaC Security</h3>
+          <p><strong>Security Within Development Workflows</strong></p>
+          <p>Identify configuration risks earlier through suitable code, infrastructure and deployment security checks.</p>
+        </article>
+      </div>
+    </div>
+
+    <p class="nb-center-note">
+      Available CNAPP capabilities vary by platform, license, integrations
+      and supported cloud environment.
+    </p>
+  </div>
+</section>
+
+<!-- CLOUD SECURITY TECHNOLOGIES -->
+<section class="nb-section alt">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Cloud Security Platforms &amp; Technologies</h2>
+      <p>
+        Work with suitable third-party and cloud-native security tools
+        based on your existing technology environment.
+      </p>
+    </div>
+
+    <div class="row gy-4">
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-product-banner endpoint">
+            <div class="nb-product-type">Cloud Security Platform</div>
+            <div class="nb-product-name"><i class="bi bi-cloud-check"></i>Wiz</div>
+            <div class="nb-product-caption">CNAPP &bull; Cloud Security Context</div>
+          </div>
+
+          <h3>Wiz Security Platform</h3>
+          <p>Support suitable Wiz security operations, posture analysis and finding remediation workflows.</p>
+          <ul class="nb-checklist">
+            <li>Cloud onboarding assistance</li>
+            <li>Security finding analysis</li>
+            <li>Attack path and risk context reviews</li>
+            <li>Cloud IAM finding prioritization</li>
+            <li>Remediation and reporting coordination</li>
+          </ul>
+          <a href="/#enquiry" class="nb-card-link mt-4" onclick="gtag('event','wiz_services_enquiry');">
+            Discuss Wiz Requirements <i class="bi bi-arrow-right"></i>
+          </a>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-product-banner threat">
+            <div class="nb-product-type">Cloud Security Platform</div>
+            <div class="nb-product-name"><i class="bi bi-shield-check"></i>Prisma Cloud</div>
+            <div class="nb-product-caption">Cloud Posture &bull; Workload Security</div>
+          </div>
+
+          <h3>Prisma Cloud</h3>
+          <p>Assist with supported Prisma Cloud security posture, policy findings and cloud security improvement requirements.</p>
+          <ul class="nb-checklist">
+            <li>Cloud security configuration reviews</li>
+            <li>Policy and alert analysis</li>
+            <li>Cloud posture finding reviews</li>
+            <li>Workload security considerations</li>
+            <li>Remediation coordination</li>
+          </ul>
+          <a href="/#enquiry" class="nb-card-link mt-4" onclick="gtag('event','prisma_cloud_enquiry');">
+            Discuss Prisma Cloud Requirements <i class="bi bi-arrow-right"></i>
+          </a>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-product-banner utilities">
+            <div class="nb-product-type">Cloud-Native Security</div>
+            <div class="nb-product-name"><i class="bi bi-clouds"></i>Native Security</div>
+            <div class="nb-product-caption">AWS &bull; Azure &bull; Google Cloud</div>
+          </div>
+
+          <h3>Cloud-Native Security Services</h3>
+          <p>Evaluate and configure appropriate security services provided within supported cloud platforms.</p>
+          <ul class="nb-checklist">
+            <li>AWS Security Hub and GuardDuty</li>
+            <li>Microsoft Defender for Cloud</li>
+            <li>Google Security Command Center</li>
+            <li>Cloud-native logging and monitoring</li>
+            <li>Cloud identity and access controls</li>
+          </ul>
+          <a href="/#enquiry" class="nb-card-link mt-4" onclick="gtag('event','native_cloud_security_enquiry');">
+            Discuss Cloud-Native Security <i class="bi bi-arrow-right"></i>
+          </a>
+        </article>
+      </div>
+    </div>
+
+    <p class="nb-center-note">
+      Product names belong to their respective owners and identify
+      technical service areas. Nanobricks does not claim official vendor
+      partnership, reseller authorization or vendor-certified implementation
+      status. Licensing and delivery capability are confirmed during scoping.
+    </p>
+  </div>
+</section>
+
+<!-- RISK PRIORITIZATION -->
+<section id="cloud-risk-prioritization" class="nb-section">
+  <div class="container">
+    <div class="nb-panel soft">
+      <div class="row gy-4 gx-lg-5 align-items-center">
+        <div class="col-lg-6">
+          <div class="nb-label">
+            <i class="bi bi-list-check"></i> Risk-Based Cloud Security
+          </div>
+
+          <h2>Move from security alerts to meaningful action.</h2>
+
+          <p>
+            A large finding volume does not necessarily mean every finding
+            requires the same level of attention. Cloud security findings
+            need to be evaluated within their business and technical context.
+          </p>
+
+          <p>
+            Nanobricks helps organize findings, identify relevant risk factors
+            and coordinate practical remediation with authorized resource owners.
+          </p>
+
+          <a href="/#enquiry" class="btn btn-success" onclick="gtag('event','cloud_finding_remediation_enquiry');">
+            Discuss Finding Remediation <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="nb-two-grid nb-feature-grid">
+            <div class="nb-feature-item"><i class="bi bi-exclamation-circle"></i>Finding Severity</div>
+            <div class="nb-feature-item"><i class="bi bi-globe2"></i>Internet Exposure</div>
+            <div class="nb-feature-item"><i class="bi bi-person-lock"></i>Identity Context</div>
+            <div class="nb-feature-item"><i class="bi bi-bug"></i>Vulnerability Context</div>
+            <div class="nb-feature-item"><i class="bi bi-server"></i>Workload Importance</div>
+            <div class="nb-feature-item"><i class="bi bi-database-lock"></i>Data Sensitivity</div>
+            <div class="nb-feature-item"><i class="bi bi-diagram-3"></i>Connected Risk</div>
+            <div class="nb-feature-item"><i class="bi bi-tools"></i>Remediation Impact</div>
+          </div>
+
+          <p class="nb-scope-note">
+            Final risk ratings and remediation decisions consider available
+            evidence, business requirements, existing controls and customer approval.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLOUD IAM AND KUBERNETES -->
+<section class="nb-section alt">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Secure Cloud Identities and Modern Workloads</h2>
+      <p>
+        Address two important cloud security areas: excessive permissions
+        and the security of containerized application environments.
+      </p>
+    </div>
+
+    <div class="row gy-4">
+      <div class="col-lg-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-person-lock"></i></div>
+          <h3>Cloud Identity &amp; Least-Privilege Security</h3>
+          <p>Review how people, applications and service identities access cloud resources.</p>
+          <ul class="nb-checklist">
+            <li>Users, roles and cloud permissions</li>
+            <li>Privileged identity configuration</li>
+            <li>Unused and excessive permissions</li>
+            <li>Service accounts and service principals</li>
+            <li>Access keys and long-lived credentials</li>
+            <li>Multi-factor authentication</li>
+            <li>Cross-account access relationships</li>
+            <li>Least-privilege remediation planning</li>
+          </ul>
+          <a href="/#enquiry" class="nb-card-link mt-4" onclick="gtag('event','cloud_iam_security_enquiry');">
+            Discuss Cloud IAM Security <i class="bi bi-arrow-right"></i>
+          </a>
+        </article>
+      </div>
+
+      <div class="col-lg-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-box-seam"></i></div>
+          <h3>Kubernetes &amp; Container Security</h3>
+          <p>Evaluate security across supported clusters, container workloads and cloud resource integrations.</p>
+          <ul class="nb-checklist">
+            <li>Kubernetes RBAC configuration</li>
+            <li>Pod and workload security settings</li>
+            <li>Container image vulnerability reviews</li>
+            <li>Secrets management configuration</li>
+            <li>Workload and cloud identity relationships</li>
+            <li>Network policy and exposure reviews</li>
+            <li>Container registry security</li>
+            <li>EKS, AKS and GKE assessment assistance</li>
+          </ul>
+          <a href="/#enquiry" class="nb-card-link mt-4" onclick="gtag('event','kubernetes_security_enquiry');">
+            Discuss Kubernetes Security <i class="bi bi-arrow-right"></i>
+          </a>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- ENGAGEMENT MODELS -->
-
-<section id="engagement-models"
-         class="service-section">
-
+<section id="engagement-models" class="nb-section">
   <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        Ways to Engage Nanobricks
-      </h2>
-
+    <div class="nb-section-heading">
+      <h2>Flexible Cloud Security Engagement Models</h2>
       <p>
-        Choose an assessment, remediation project or recurring security review.
+        Choose a focused security assessment, an implementation and
+        remediation project or an ongoing cloud security arrangement.
       </p>
-
     </div>
-
 
     <div class="row gy-4">
-
-
-      <div class="col-lg-4">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-clipboard-check"></i>
-          </div>
-
-          <h3>
-            Security Assessment
-          </h3>
-
-          <p>
-
-            A focused cloud security review with prioritized findings
-            and practical remediation recommendations.
-
-          </p>
-
-        </div>
-
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card nb-plan">
+          <div class="nb-plan-type">Assessment &amp; Consulting</div>
+          <div class="nb-card-icon nb-blue"><i class="bi bi-clipboard-data"></i></div>
+          <h3>Cloud Security Assessment</h3>
+          <p>Understand your existing cloud security posture and identify practical improvement priorities.</p>
+          <ul class="nb-checklist">
+            <li>Cloud environment discovery</li>
+            <li>Identity and configuration reviews</li>
+            <li>Cloud exposure and posture assessment</li>
+            <li>Existing security finding analysis</li>
+            <li>Prioritized recommendations and reporting</li>
+          </ul>
+          <a href="/it-assessment/" class="btn btn-outline-success mt-auto" onclick="gtag('event','cloud_security_assessment_enquiry');">
+            Request an Assessment
+          </a>
+        </article>
       </div>
 
-
-      <div class="col-lg-4">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-wrench-adjustable"></i>
-          </div>
-
-          <h3>
-            Remediation Support
-          </h3>
-
-          <p>
-
-            Implementation assistance for agreed security findings,
-            IAM improvements and cloud hardening activities.
-
-          </p>
-
-        </div>
-
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card nb-plan green">
+          <div class="nb-plan-type">Project-Based Engagement</div>
+          <div class="nb-card-icon nb-green"><i class="bi bi-shield-check"></i></div>
+          <h3>Security Implementation &amp; Remediation</h3>
+          <p>Improve cloud security controls and resolve agreed security findings through a defined project.</p>
+          <ul class="nb-checklist">
+            <li>Cloud security platform assistance</li>
+            <li>IAM and configuration improvements</li>
+            <li>Cloud infrastructure hardening</li>
+            <li>Approved vulnerability remediation</li>
+            <li>Verification and project documentation</li>
+          </ul>
+          <a href="/#enquiry" class="btn btn-success mt-auto" onclick="gtag('event','cloud_security_implementation_enquiry');">
+            Discuss Your Security Project
+          </a>
+        </article>
       </div>
 
-
-      <div class="col-lg-4">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-arrow-repeat"></i>
-          </div>
-
-          <h3>
-            Periodic Security Review
-          </h3>
-
-          <p>
-
-            Recurring review of cloud posture,
-            findings and security improvement priorities.
-
-          </p>
-
-        </div>
-
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card nb-plan teal">
+          <div class="nb-plan-type">Ongoing Security Arrangement</div>
+          <div class="nb-card-icon nb-teal"><i class="bi bi-calendar-check"></i></div>
+          <h3>Managed Cloud Security Support</h3>
+          <p>Review cloud posture and security findings through agreed monthly or annual support arrangements.</p>
+          <ul class="nb-checklist">
+            <li>Periodic cloud posture assessments</li>
+            <li>CNAPP and CSPM finding reviews</li>
+            <li>Risk prioritization and reporting</li>
+            <li>Remediation progress coordination</li>
+            <li>Security improvement recommendations</li>
+          </ul>
+          <a href="/#enquiry" class="btn btn-outline-success mt-auto" onclick="gtag('event','managed_cloud_security_enquiry');">
+            Discuss Ongoing Security Support
+          </a>
+        </article>
       </div>
-
-
     </div>
 
+    <p class="nb-center-note">
+      Supported cloud accounts, resources, assessment depth, service hours,
+      deliverables, responsibilities and pricing are agreed individually.
+    </p>
   </div>
-
 </section>
 
-
-<!-- PROCESS -->
-
-<section class="service-section alt">
-
+<!-- SECURITY DELIVERY PROCESS -->
+<section id="cloud-security-process" class="nb-section alt">
   <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        How We Work
-      </h2>
-
+    <div class="nb-section-heading">
+      <h2>Our Cloud Security Approach</h2>
       <p>
-        A structured process from discovery through remediation.
+        A structured process from cloud environment discovery
+        through risk analysis, remediation and ongoing improvement.
       </p>
-
     </div>
 
+    <div class="row gy-4 nb-process-row">
+      <div class="col-lg-2 col-md-4 col-6">
+        <div class="nb-process-card">
+          <span class="nb-step-number">STEP 01</span>
+          <i class="bi bi-cloud"></i>
+          <h3>Discover</h3>
+          <p>Understand cloud accounts, workloads and existing security tools.</p>
+        </div>
+      </div>
+
+      <div class="col-lg-2 col-md-4 col-6">
+        <div class="nb-process-card">
+          <span class="nb-step-number">STEP 02</span>
+          <i class="bi bi-search"></i>
+          <h3>Assess</h3>
+          <p>Review authorized resources, identities and security configurations.</p>
+        </div>
+      </div>
+
+      <div class="col-lg-2 col-md-4 col-6">
+        <div class="nb-process-card">
+          <span class="nb-step-number">STEP 03</span>
+          <i class="bi bi-list-check"></i>
+          <h3>Prioritize</h3>
+          <p>Evaluate findings based on exposure, context and business impact.</p>
+        </div>
+      </div>
+
+      <div class="col-lg-2 col-md-4 col-6">
+        <div class="nb-process-card">
+          <span class="nb-step-number">STEP 04</span>
+          <i class="bi bi-tools"></i>
+          <h3>Remediate</h3>
+          <p>Implement or coordinate approved cloud security improvements.</p>
+        </div>
+      </div>
+
+      <div class="col-lg-2 col-md-4 col-6">
+        <div class="nb-process-card">
+          <span class="nb-step-number">STEP 05</span>
+          <i class="bi bi-clipboard-check"></i>
+          <h3>Verify</h3>
+          <p>Review remediation evidence and remaining security findings.</p>
+        </div>
+      </div>
+
+      <div class="col-lg-2 col-md-4 col-6">
+        <div class="nb-process-card">
+          <span class="nb-step-number">STEP 06</span>
+          <i class="bi bi-arrow-repeat"></i>
+          <h3>Improve</h3>
+          <p>Document residual risks and identify future improvement priorities.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SECURITY DELIVERABLES -->
+<section class="nb-section">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Clear Findings. Actionable Recommendations.</h2>
+      <p>
+        Cloud security assessments should provide practical information
+        that technical teams and business stakeholders can act upon.
+      </p>
+    </div>
 
     <div class="row gy-4">
-
-
-      <div class="col-lg-3 col-md-6">
-
-        <div class="process-card">
-
-          <span>
-            01
-          </span>
-
-          <h3>
-            Discover
-          </h3>
-
-          <p>
-
-            Understand cloud platforms,
-            accounts, workloads and existing security tools.
-
-          </p>
-
-        </div>
-
+      <div class="col-lg-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-file-earmark-text"></i></div>
+          <h3>Security Assessment Deliverables</h3>
+          <p>Depending on the agreed assessment scope, reporting can include:</p>
+          <ul class="nb-checklist">
+            <li>Executive summary of observed cloud risks</li>
+            <li>Cloud environment and assessment scope</li>
+            <li>Security configuration findings</li>
+            <li>Affected resources and identity context</li>
+            <li>Available evidence and risk classifications</li>
+            <li>Prioritized remediation recommendations</li>
+            <li>Assessment limitations and exclusions</li>
+          </ul>
+        </article>
       </div>
 
-
-      <div class="col-lg-3 col-md-6">
-
-        <div class="process-card">
-
-          <span>
-            02
-          </span>
-
-          <h3>
-            Assess
-          </h3>
-
-          <p>
-
-            Review identities,
-            configurations, workloads and security findings.
-
-          </p>
-
-        </div>
-
+      <div class="col-lg-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-clipboard-check"></i></div>
+          <h3>Remediation &amp; Improvement Deliverables</h3>
+          <p>Approved improvement engagements can include:</p>
+          <ul class="nb-checklist">
+            <li>Remediation action plan</li>
+            <li>Resource ownership and responsibility tracking</li>
+            <li>Approved configuration changes</li>
+            <li>Identity and access improvement records</li>
+            <li>Remediation verification evidence</li>
+            <li>Remaining risk and exception documentation</li>
+            <li>Future security improvement recommendations</li>
+          </ul>
+        </article>
       </div>
-
-
-      <div class="col-lg-3 col-md-6">
-
-        <div class="process-card">
-
-          <span>
-            03
-          </span>
-
-          <h3>
-            Prioritize
-          </h3>
-
-          <p>
-
-            Focus on issues with meaningful
-            exposure and business impact.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-3 col-md-6">
-
-        <div class="process-card">
-
-          <span>
-            04
-          </span>
-
-          <h3>
-            Remediate
-          </h3>
-
-          <p>
-
-            Implement or coordinate
-            security improvements and track progress.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
     </div>
 
+    <p class="nb-center-note">
+      Assessment access should be limited to authorized requirements.
+      Changes to customer environments require appropriate approval
+      and agreed change-management procedures.
+    </p>
   </div>
-
 </section>
 
+<!-- ONGOING SECURITY -->
+<section id="ongoing-cloud-security" class="nb-section alt">
+  <div class="container">
+    <div class="nb-panel gradient">
+      <div class="row gy-4 gx-lg-5 align-items-center">
+        <div class="col-lg-6">
+          <div class="nb-label">
+            <i class="bi bi-calendar-check"></i> Recurring Cloud Security Support
+          </div>
+
+          <h2>Cloud environments change. Security needs to keep up.</h2>
+
+          <p>
+            New workloads, permission changes, infrastructure deployments
+            and emerging vulnerabilities can introduce new cloud security risks.
+          </p>
+
+          <p>
+            Nanobricks can assist with periodic posture assessments,
+            finding reviews and remediation coordination through
+            separately agreed ongoing cloud security arrangements.
+          </p>
+
+          <a href="/#enquiry" class="btn btn-success" onclick="gtag('event','cloud_security_maintenance_enquiry');">
+            Discuss Managed Cloud Security <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="nb-two-grid nb-feature-grid">
+            <div class="nb-feature-item"><i class="bi bi-cloud-check"></i>Cloud Posture Reviews</div>
+            <div class="nb-feature-item"><i class="bi bi-bug"></i>Vulnerability Reviews</div>
+            <div class="nb-feature-item"><i class="bi bi-person-lock"></i>IAM Reviews</div>
+            <div class="nb-feature-item"><i class="bi bi-diagram-3"></i>Risk Analysis</div>
+            <div class="nb-feature-item"><i class="bi bi-hdd-network"></i>Exposure Reviews</div>
+            <div class="nb-feature-item"><i class="bi bi-tools"></i>Remediation Tracking</div>
+            <div class="nb-feature-item"><i class="bi bi-journal-check"></i>Control Reviews</div>
+            <div class="nb-feature-item"><i class="bi bi-bar-chart-line"></i>Security Reporting</div>
+          </div>
+
+          <p class="nb-scope-note">
+            Periodic support does not imply continuous SOC monitoring,
+            guaranteed detection, automated remediation or 24/7 incident
+            response. Coverage and response expectations are defined in
+            the service agreement.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLOUD SECURITY TOOLS -->
+<section class="nb-section">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Explore Nanobricks Security Tools</h2>
+      <p>
+        Practical software products and browser-based utilities
+        that support technology assessment and security research.
+      </p>
+    </div>
+
+    <div class="row gy-4">
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-product-banner utilities">
+            <div class="nb-product-type">Browser-Based Utilities</div>
+            <div class="nb-product-name"><i class="bi bi-cloud-lock"></i>Cloud Tools</div>
+            <div class="nb-product-caption">Cloud &bull; Security &bull; Technical Utilities</div>
+          </div>
+          <h3>Cloud Security Utilities</h3>
+          <p>Explore practical browser-based utilities designed to assist with selected cloud security and technology activities.</p>
+          <a href="/tools/cloud-security/" class="nb-card-link" onclick="gtag('event','cloud_security_tools_click');">
+            Explore Cloud Security Tools <i class="bi bi-arrow-right"></i>
+          </a>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-product-banner threat">
+            <div class="nb-product-type">Online Security Tool</div>
+            <div class="nb-product-name"><i class="bi bi-shield-check"></i>Threat360</div>
+            <div class="nb-product-caption">Vulnerabilities &bull; CVE Lookup</div>
+          </div>
+          <h3>Nanobricks Threat360</h3>
+          <p>Explore publicly available vulnerability information and CVE records to support cloud vulnerability research.</p>
+          <a href="/tools/threat360/" class="nb-card-link" onclick="gtag('event','cloud_security_threat360_click');">
+            Explore Threat360 <i class="bi bi-arrow-right"></i>
+          </a>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-product-banner endpoint">
+            <div class="nb-product-type">Windows Assessment Software</div>
+            <div class="nb-product-name"><i class="bi bi-pc-display"></i>Endpoint360</div>
+            <div class="nb-product-caption">Device Health &bull; Security &bull; Compliance</div>
+          </div>
+          <h3>Nanobricks Endpoint360</h3>
+          <p>Read-only Windows endpoint assessment software for device inventory, security configuration and local reporting.</p>
+          <a href="/tools/endpoint360/" class="nb-card-link">
+            Explore Endpoint360 <i class="bi bi-arrow-right"></i>
+          </a>
+          <a href="/tools/endpoint-assessment/" class="nb-card-link mt-2">
+            Open Endpoint Assessment <i class="bi bi-arrow-right"></i>
+          </a>
+        </article>
+      </div>
+    </div>
+
+    <p class="nb-center-note">
+      These tools support selected assessment and research activities.
+      They are not replacements for comprehensive CNAPP platforms,
+      formal certification audits or continuous cloud security monitoring.
+    </p>
+  </div>
+</section>
+
+<!-- IDEAL CUSTOMERS -->
+<section class="nb-section alt">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Who Can Benefit From Cloud Security Services?</h2>
+      <p>
+        Specialized assistance for businesses operating cloud
+        infrastructure, applications and modern technology environments.
+      </p>
+    </div>
+
+    <div class="row gy-4">
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-rocket-takeoff"></i></div>
+          <h3>Cloud-First Startups</h3>
+          <p>Establish practical cloud security controls while building applications and infrastructure.</p>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-window-stack"></i></div>
+          <h3>Software &amp; SaaS Businesses</h3>
+          <p>Review cloud workloads, application infrastructure, customer data protection and identity security.</p>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-teal"><i class="bi bi-clouds"></i></div>
+          <h3>Multi-Cloud Organizations</h3>
+          <p>Improve visibility into cloud configurations and security findings across multiple environments.</p>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-navy"><i class="bi bi-shield-check"></i></div>
+          <h3>Cloud Security Teams</h3>
+          <p>Support CNAPP finding analysis, security posture reviews and remediation coordination.</p>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-code-slash"></i></div>
+          <h3>Cloud &amp; DevOps Teams</h3>
+          <p>Integrate security reviews into infrastructure, container and deployment workflows.</p>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-journal-check"></i></div>
+          <h3>Businesses Preparing for Security Reviews</h3>
+          <p>Identify cloud control gaps, organize security evidence and plan approved improvements.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- RELATED SERVICES -->
-
-<section class="service-section">
-
+<section class="nb-section">
   <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        Related Nanobricks Services
-      </h2>
-
+    <div class="nb-section-heading">
+      <h2>Connect Cloud Security With Your Technology Strategy</h2>
       <p>
-        Cloud security often works alongside cloud operations, DevOps and broader cybersecurity.
+        Extend cloud security improvements across infrastructure,
+        software delivery and business technology operations.
       </p>
-
     </div>
-
 
     <div class="row gy-4">
-
-
-      <div class="col-lg-4">
-
-        <div class="tool-box">
-
-          <div class="service-icon">
-            <i class="bi bi-cloud"></i>
-          </div>
-
-          <h3>
-            Cloud Services
-          </h3>
-
-          <p>
-
-            Cloud architecture, migration, administration
-            and infrastructure support across AWS, Azure and Google Cloud.
-
-          </p>
-
-          <a
-            href="/services/cloud-services/"
-            class="btn btn-outline-success mt-2">
-
-            Explore Cloud Services
-
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-cloud"></i></div>
+          <h3>Cloud Services</h3>
+          <p>Plan, deploy, migrate and manage cloud infrastructure across AWS, Azure and Google Cloud.</p>
+          <a href="/services/cloud-services/" class="nb-card-link">
+            Explore Cloud Services <i class="bi bi-arrow-right"></i>
           </a>
-
-        </div>
-
+        </article>
       </div>
 
-
-      <div class="col-lg-4">
-
-        <div class="tool-box">
-
-          <div class="service-icon">
-            <i class="bi bi-git"></i>
-          </div>
-
-          <h3>
-            DevOps & Automation
-          </h3>
-
-          <p>
-
-            CI/CD pipelines, Terraform,
-            Infrastructure as Code and deployment automation
-            with security integrated into delivery workflows.
-
-          </p>
-
-          <a
-            href="/services/devops-automation/"
-            class="btn btn-outline-success mt-2">
-
-            Explore DevOps
-
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-teal"><i class="bi bi-git"></i></div>
+          <h3>DevOps &amp; Automation</h3>
+          <p>Introduce secure and repeatable infrastructure and software deployment workflows.</p>
+          <a href="/services/devops-automation/" class="nb-card-link">
+            Explore DevOps <i class="bi bi-arrow-right"></i>
           </a>
-
-        </div>
-
+        </article>
       </div>
 
-
-      <div class="col-lg-4">
-
-        <div class="tool-box">
-
-          <div class="service-icon">
-            <i class="bi bi-shield-lock"></i>
-          </div>
-
-          <h3>
-            Cybersecurity
-          </h3>
-
-          <p>
-
-            Broader security assessment, endpoint,
-            vulnerability and security improvement
-            services for business environments.
-
-          </p>
-
-          <a
-            href="/services/cybersecurity/"
-            class="btn btn-outline-success mt-2">
-
-            Explore Cybersecurity
-
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-shield-check"></i></div>
+          <h3>Cybersecurity Services</h3>
+          <p>Extend security improvements across users, endpoints, office networks and business systems.</p>
+          <a href="/services/cybersecurity/" class="nb-card-link">
+            Explore Cybersecurity <i class="bi bi-arrow-right"></i>
           </a>
-
-        </div>
-
+        </article>
       </div>
 
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-headset"></i></div>
+          <h3>Managed IT Services</h3>
+          <p>Connect cloud security with ongoing infrastructure administration and business IT support.</p>
+          <a href="/services/managed-it/" class="nb-card-link">
+            Explore Managed IT <i class="bi bi-arrow-right"></i>
+          </a>
+        </article>
+      </div>
 
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-teal"><i class="bi bi-database-check"></i></div>
+          <h3>Backup &amp; Business Continuity</h3>
+          <p>Improve data protection, cloud backup arrangements and recovery readiness.</p>
+          <a href="/services/backup-continuity/" class="nb-card-link">
+            Explore Backup &amp; Continuity <i class="bi bi-arrow-right"></i>
+          </a>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-lightbulb"></i></div>
+          <h3>IT Consulting</h3>
+          <p>Plan security investments, technology modernization and future cloud requirements.</p>
+          <a href="/services/it-consulting/" class="nb-card-link">
+            Explore IT Consulting <i class="bi bi-arrow-right"></i>
+          </a>
+        </article>
+      </div>
     </div>
-
   </div>
-
 </section>
-
-
-<!-- TOOLS -->
-
-<section class="service-section alt">
-
-  <div class="container">
-
-    <div class="row align-items-center gy-4">
-
-
-      <div class="col-lg-7">
-
-        <div class="tool-box">
-
-          <div class="service-label">
-
-            <i class="bi bi-wrench"></i>
-
-            Nanobricks Tools
-
-          </div>
-
-
-          <h3>
-            Explore Practical Technology Tools
-          </h3>
-
-
-          <p>
-
-            Nanobricks also publishes browser-based and assessment tools
-            that support practical technology workflows.
-
-          </p>
-
-
-          <a
-            href="/tools/"
-            class="btn btn-success">
-
-            Explore Nanobricks Tools
-
-            <i class="bi bi-arrow-right ms-2"></i>
-
-          </a>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-5">
-
-        <div class="tool-box">
-
-          <div class="service-icon">
-
-            <i class="bi bi-pc-display-horizontal"></i>
-
-          </div>
-
-
-          <h3>
-            Endpoint Assessment
-          </h3>
-
-          <p>
-
-            Use the Nanobricks Endpoint Assessment tool
-            for a structured review of Windows endpoint readiness
-            and configuration.
-
-          </p>
-
-
-          <a
-            href="/tools/endpoint-assessment/"
-            class="btn btn-outline-success">
-
-            Open Endpoint Assessment
-
-          </a>
-
-        </div>
-
-      </div>
-
-
-    </div>
-
-  </div>
-
-</section>
-
 
 <!-- FAQ -->
-
-<section class="service-section faq-section">
-
+<section id="faq" class="nb-section alt">
   <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        Frequently Asked Questions
-      </h2>
-
+    <div class="nb-section-heading">
+      <h2>Frequently Asked Questions</h2>
       <p>
-        Common questions about Nanobricks Cloud Security Services.
+        Common questions about cloud security, CNAPP,
+        vulnerability remediation and ongoing support.
       </p>
-
     </div>
 
-
-    <div class="row justify-content-center">
-
-      <div class="col-lg-9">
-
-
-        <div class="service-card">
-
-          <h3>
-            What is a cloud security assessment?
-          </h3>
-
-          <p>
-
-            It is a structured review of cloud identity,
-            access, configurations, exposure, logging,
-            backup and other security controls.
-
-          </p>
-
+    <div class="nb-faq">
+      <details>
+        <summary>What does a cloud security assessment include?</summary>
+        <div class="nb-faq-answer">
+          <p>An assessment can include cloud identities, permissions, configurations, network exposure, workload vulnerabilities, data protection, logging and existing security findings according to the agreed scope.</p>
         </div>
+      </details>
 
-
-        <div class="service-card">
-
-          <h3>
-            Which cloud platforms do you support?
-          </h3>
-
-          <p>
-
-            Nanobricks supports cloud security requirements
-            across AWS, Microsoft Azure and Google Cloud.
-
-          </p>
-
+      <details>
+        <summary>Which cloud platforms does Nanobricks support?</summary>
+        <div class="nb-faq-answer">
+          <p>We support agreed cloud security requirements across Amazon Web Services, Microsoft Azure and Google Cloud, including suitable multi-account and multi-cloud environments.</p>
         </div>
+      </details>
 
-
-        <div class="service-card">
-
-          <h3>
-            Can you review CNAPP or CSPM findings?
-          </h3>
-
-          <p>
-
-            Yes. Findings can be reviewed, prioritized
-            and translated into practical remediation actions
-            based on the agreed engagement scope.
-
-          </p>
-
+      <details>
+        <summary>What is the difference between CNAPP and CSPM?</summary>
+        <div class="nb-faq-answer">
+          <p>CSPM focuses primarily on cloud security configurations and posture. CNAPP brings together broader cloud-native security capabilities, which can include CSPM, workload protection, identity entitlement management and development security.</p>
         </div>
+      </details>
 
-
-        <div class="service-card">
-
-          <h3>
-            Can you review IAM and excessive permissions?
-          </h3>
-
-          <p>
-
-            Yes. IAM reviews can cover users, roles,
-            service accounts, access keys, privileged access
-            and least-privilege opportunities.
-
-          </p>
-
+      <details>
+        <summary>Can you help with Wiz or Prisma Cloud security platforms?</summary>
+        <div class="nb-faq-answer">
+          <p>We can evaluate requirements for supported onboarding, configuration reviews, security finding analysis and remediation workflows. Platform licensing, access and implementation scope are confirmed before engagement.</p>
         </div>
+      </details>
 
-
-        <div class="service-card">
-
-          <h3>
-            Can you review Kubernetes and containers?
-          </h3>
-
-          <p>
-
-            Yes. Scope can include container workloads,
-            registries, Kubernetes configurations and
-            their relationship with cloud identities and resources.
-
-          </p>
-
+      <details>
+        <summary>Can you help prioritize large volumes of cloud security findings?</summary>
+        <div class="nb-faq-answer">
+          <p>Yes. Findings can be evaluated using available severity, exposure, vulnerability, identity, workload and business context to identify meaningful remediation priorities.</p>
         </div>
+      </details>
 
-
-        <div class="service-card">
-
-          <h3>
-            Do you provide remediation support?
-          </h3>
-
-          <p>
-
-            Yes. Nanobricks can assist with agreed
-            configuration changes, IAM improvements
-            and cloud hardening activities.
-
-          </p>
-
+      <details>
+        <summary>Can you review cloud IAM and excessive permissions?</summary>
+        <div class="nb-faq-answer">
+          <p>Yes. Reviews can cover users, roles, service identities, access keys, privileged permissions and opportunities to implement least-privilege access.</p>
         </div>
+      </details>
 
-
-        <div class="service-card">
-
-          <h3>
-            Can you help with large volumes of cloud findings?
-          </h3>
-
-          <p>
-
-            Yes. Findings can be prioritized using factors such as
-            exposure, severity, identity context, workload importance
-            and practical remediation impact.
-
-          </p>
-
+      <details>
+        <summary>Do you provide cloud attack path analysis?</summary>
+        <div class="nb-faq-answer">
+          <p>We can review supported security findings and resource relationships to understand connected risks involving exposure, vulnerabilities, identities and sensitive resources.</p>
         </div>
+      </details>
 
-
-        <div class="service-card">
-
-          <h3>
-            Does an assessment guarantee that an environment is secure?
-          </h3>
-
-          <p>
-
-            No. An assessment identifies risks observed during
-            the engagement. Cloud environments continuously change,
-            so security should be reviewed periodically.
-
-          </p>
-
+      <details>
+        <summary>Can you review Kubernetes and container security?</summary>
+        <div class="nb-faq-answer">
+          <p>Yes. Agreed assessments can include cluster configurations, RBAC, container images, workload identities, secrets handling and supported cloud integrations.</p>
         </div>
+      </details>
 
+      <details>
+        <summary>Can you remediate cloud security findings?</summary>
+        <div class="nb-faq-answer">
+          <p>We can assist with approved cloud configuration changes, identity improvements, workload hardening and remediation coordination. Changes are subject to customer authorization and agreed implementation scope.</p>
+        </div>
+      </details>
 
-      </div>
+      <details>
+        <summary>Do you provide ongoing cloud security support?</summary>
+        <div class="nb-faq-answer">
+          <p>Monthly or annual arrangements can include periodic posture assessments, finding prioritization, remediation tracking and security reporting. Service hours and coverage are agreed individually.</p>
+        </div>
+      </details>
 
+      <details>
+        <summary>Does a cloud security assessment guarantee complete security?</summary>
+        <div class="nb-faq-answer">
+          <p>No. Assessments identify observed risks within the agreed scope and available evidence. Cloud environments continuously change, so security needs ongoing review and improvement.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>How much do cloud security services cost?</summary>
+        <div class="nb-faq-answer">
+          <p>Pricing depends on cloud accounts, resource count, workload complexity, existing security platforms, assessment depth and remediation requirements. A customized quotation is prepared after scoping.</p>
+        </div>
+      </details>
     </div>
-
   </div>
-
 </section>
 
-
-<!-- CTA -->
-
-<section class="service-cta">
-
+<!-- FINAL CTA -->
+<section class="nb-final-cta">
   <div class="container text-center">
-
-    <h2>
-      Need Better Visibility Into Cloud Security Risk?
-    </h2>
-
+    <h2>Build a More Secure Cloud Environment With Nanobricks.</h2>
     <p>
-
-      Tell us about your cloud platform,
-      environment and current security challenges.
-
+      Need better visibility into cloud risks, help with CNAPP findings,
+      identity security improvements or ongoing cloud security support?
+      Tell us about your environment.
     </p>
 
-
     <div class="d-flex justify-content-center flex-wrap gap-3 mt-4">
-
-      <a href="/#it-assessment"
-         class="btn btn-light btn-lg">
-
-        Request Security Assessment
-
+      <a href="/it-assessment/" class="btn btn-light" onclick="gtag('event','cloud_security_final_assessment');">
+        Request Cloud Security Assessment <i class="bi bi-arrow-right"></i>
       </a>
 
-
-      <a href="/#enquiry"
-         class="btn btn-outline-light btn-lg">
-
-        Submit Enquiry
-
+      <a href="/#enquiry" class="btn btn-outline-light" onclick="gtag('event','cloud_security_final_enquiry');">
+        <i class="bi bi-send"></i>Discuss Your Requirements
       </a>
 
+      <a href="https://wa.me/917995720507?text=Hi%20Nanobricks%2C%20I%20would%20like%20to%20discuss%20Cloud%20Security%20Services." class="btn btn-outline-light" target="_blank" rel="noopener" onclick="gtag('event','whatsapp_click',{service:'cloud_security'});">
+        <i class="bi bi-whatsapp"></i>Chat on WhatsApp
+      </a>
     </div>
-
   </div>
-
 </section>
-
 
 </main>
 
-
-<!-- FOOTER -->
-
-<footer id="footer"
-        class="footer-premium">
-
+<!-- Shared footer fallback -->
+<footer id="footer" class="bg-dark text-white py-4">
   <div class="container">
-
-    <div class="row gy-4 align-items-start">
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <a href="/"
-           class="footer-brand">
-
-          <img
-            src="/assets/img/nano-log.png"
-            alt="Nanobricks"
-            class="footer-logo">
-
-          <span>
-            Nanobricks
-          </span>
-
-        </a>
-
-
-        <p class="footer-description">
-
-          Practical technology services for growing businesses across
-          Managed IT, Cloud, Cybersecurity, DevOps and Software Solutions.
-
-        </p>
-
-
-        <div class="footer-social">
-
-          <a
-            href="https://www.linkedin.com/company/nanobricks"
-            target="_blank"
-            rel="noopener"
-            aria-label="Nanobricks LinkedIn">
-
-            <i class="bi bi-linkedin"></i>
-
-          </a>
-
-        </div>
-
+    <div class="row gy-3">
+      <div class="col-md-6">
+        <strong>Nanobricks</strong>
+        <div>Software &amp; Technology Solutions</div>
+        <div>Hyderabad, Telangana, India</div>
+        <div>We pay attention to every minute detail to solve the problem.</div>
       </div>
 
-
-      <div class="col-lg-5 col-md-6">
-
-        <h4 class="footer-heading">
-          Explore
-        </h4>
-
-
-        <div class="footer-links-grid">
-
-          <a href="/#services">
-            Services
-          </a>
-
-          <a href="/case-studies/">
-            Case Studies
-          </a>
-
-          <a href="/tools/">
-            Tools
-          </a>
-
-          <a href="/academy/">
-            Academy
-          </a>
-
-          <a href="/company-story/">
-            Company Story
-          </a>
-
-          <a href="/media/">
-            Media & Press
-          </a>
-
-          <a href="/#it-assessment">
-            IT Assessment
-          </a>
-
-          <a href="/#contact">
-            Contact
-          </a>
-
-          <a href="/privacy-policy/">
-            Privacy Policy
-          </a>
-
-          <a href="/terms/">
-            Terms of Use
-          </a>
-
-        </div>
-
+      <div class="col-md-6">
+        <a class="text-white" href="mailto:info@nanobricks.in">info@nanobricks.in</a><br>
+        <a class="text-white" href="tel:+917995720507">+91 79957 20507</a><br>
+        <a class="text-white" href="/privacy-policy/">Privacy Policy</a> |
+        <a class="text-white" href="/terms/">Terms of Use</a>
       </div>
-
-
-      <div class="col-lg-3 col-md-12">
-
-        <h4 class="footer-heading">
-          Contact
-        </h4>
-
-
-        <div class="footer-contact-item">
-
-          <i class="bi bi-geo-alt"></i>
-
-          <span>
-            Hyderabad, Telangana, India
-          </span>
-
-        </div>
-
-
-        <div class="footer-contact-item">
-
-          <i class="bi bi-telephone"></i>
-
-          <a href="tel:+917995720507">
-            +91 79957 20507
-          </a>
-
-        </div>
-
-
-        <div class="footer-contact-item">
-
-          <i class="bi bi-envelope"></i>
-
-          <a href="mailto:info@nanobricks.in">
-            info@nanobricks.in
-          </a>
-
-        </div>
-
-
-        <a
-          href="https://wa.me/917995720507?text=Hi%20I%20would%20like%20to%20discuss%20Cloud%20Security%20Services"
-          class="footer-whatsapp"
-          target="_blank"
-          rel="noopener">
-
-          <i class="bi bi-whatsapp"></i>
-
-          WhatsApp
-
-        </a>
-
-      </div>
-
-
     </div>
 
-
-    <div class="footer-bottom">
-
-      <span>
-        © 2026 Nanobricks. All Rights Reserved.
-      </span>
-
-      <span>
-        Cloud Security Services • Hyderabad, India
-      </span>
-
-    </div>
-
+    <hr>
+    <small>&copy; Nanobricks. All Rights Reserved.</small>
   </div>
-
 </footer>
 
+<!-- Floating contact controls -->
+<div class="nb-floating-contact">
+  <a href="tel:+917995720507" class="nb-call">
+    <i class="bi bi-telephone"></i>Call
+  </a>
+  <a href="https://wa.me/917995720507?text=Hi%20Nanobricks%2C%20I%20would%20like%20to%20discuss%20Cloud%20Security%20Services." class="nb-whatsapp" target="_blank" rel="noopener" onclick="gtag('event','whatsapp_click',{service:'cloud_security'});">
+    <i class="bi bi-whatsapp"></i>WhatsApp
+  </a>
+</div>
 
-<!-- WHATSAPP -->
-
-<a
-  href="https://wa.me/917995720507?text=Hi%20I%20would%20like%20to%20discuss%20Cloud%20Security%20Services"
-  class="whatsapp-float"
-  target="_blank"
-  rel="noopener">
-
-  <i class="bi bi-whatsapp"></i>
-
-</a>
-
-
-<!-- BACK TO TOP -->
-
-<a href="#"
-   class="back-to-top d-flex align-items-center justify-content-center">
-
+<a href="#" class="back-to-top d-flex align-items-center justify-content-center" aria-label="Back to top">
   <i class="bi bi-arrow-up-short"></i>
-
 </a>
 
-
-<script
-  src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
-</script>
-
-<script
-  src="/assets/js/main.js">
-</script>
-
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="/assets/js/main.js"></script>
 
 </body>
-
 </html>
