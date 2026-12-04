@@ -1,1857 +1,961 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#102638">
 
-  <title>Cloud Services | AWS, Azure & Google Cloud | Nanobricks</title>
+  <title>Cloud Services, Migration & Consulting in Hyderabad | Nanobricks</title>
+  <meta name="description" content="Nanobricks provides AWS, Microsoft Azure and Google Cloud services including cloud consulting, infrastructure deployment, migration, hosting, automation, cost optimization and ongoing cloud support.">
+  <link rel="canonical" href="https://nanobricks.in/services/cloud-services/">
 
-  <meta name="description"
-        content="Nanobricks provides cloud assessment, migration, architecture, operations, optimization, IAM, networking, backup and infrastructure automation across AWS, Microsoft Azure and Google Cloud.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Cloud Services & Consulting | Nanobricks">
+  <meta property="og:description" content="Build, migrate, operate and optimize your cloud environment with practical technology solutions from Nanobricks.">
+  <meta property="og:url" content="https://nanobricks.in/services/cloud-services/">
+  <meta property="og:image" content="https://nanobricks.in/assets/img/nano-log.png">
 
-  <link rel="canonical"
-        href="https://www.nanobricks.in/services/cloud-services/">
+  <link rel="icon" href="/assets/img/nano-log.png">
+  <link rel="apple-touch-icon" href="/assets/img/nano-log.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <meta property="og:title"
-        content="Cloud Services | AWS, Azure & Google Cloud | Nanobricks">
-
-  <meta property="og:description"
-        content="Cloud assessment, migration, architecture, operations and optimization services across AWS, Microsoft Azure and Google Cloud.">
-
-  <meta property="og:type"
-        content="website">
-
-  <meta property="og:url"
-        content="https://www.nanobricks.in/services/cloud-services/">
-
-  <link href="/assets/img/nano-log.png" rel="icon">
-  <link href="/assets/img/nano-log.png" rel="apple-touch-icon">
-
-  <link
-    href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,600,600i,700,700i"
-    rel="stylesheet">
-
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-    rel="stylesheet">
-
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
-    rel="stylesheet">
-
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
   <link href="/assets/css/style.css" rel="stylesheet">
+  <link href="/assets/css/services.css?v=1.0.0" rel="stylesheet">
 
-  <style>
-
-    .service-hero {
-      margin-top: 72px;
-      padding: 100px 0 80px;
-      background: linear-gradient(135deg,#f8fbf8,#f3f8ff);
-      border-bottom: 1px solid #e7ece9;
-    }
-
-    .service-hero h1 {
-      font-size: 48px;
-      font-weight: 700;
-      color: #25372b;
-      margin-bottom: 18px;
-    }
-
-    .service-hero p {
-      font-size: 20px;
-      color: #647168;
-      line-height: 1.7;
-      max-width: 800px;
-    }
-
-    .service-label {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      color: #2fa93a;
-      font-weight: 700;
-      text-transform: uppercase;
-      font-size: 14px;
-      margin-bottom: 18px;
-    }
-
-    .hero-icon {
-      width: 180px;
-      height: 180px;
-      margin: auto;
-      background: #fff;
-      border-radius: 30px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 18px 60px rgba(0,0,0,.08);
-    }
-
-    .hero-icon i {
-      font-size: 75px;
-      color: #33bc3b;
-    }
-
-    .service-section {
-      padding: 80px 0;
-    }
-
-    .service-section.alt {
-      background: #f8faf9;
-    }
-
-    .service-card,
-    .platform-card,
-    .related-card {
-      background: #fff;
-      border: 1px solid #e6ece7;
-      border-radius: 14px;
-      padding: 30px;
-      height: 100%;
-      box-shadow: 0 8px 28px rgba(0,0,0,.04);
-      transition: .25s ease;
-    }
-
-    .service-card:hover,
-    .platform-card:hover,
-    .related-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 16px 35px rgba(0,0,0,.07);
-    }
-
-    .platform-card {
-      text-align: center;
-    }
-
-    .platform-card > i {
-      font-size: 42px;
-      color: #2fa93a;
-      margin-bottom: 18px;
-      display: inline-block;
-    }
-
-    .platform-card h3,
-    .service-card h3,
-    .related-card h3 {
-      color: #25372b;
-      font-weight: 700;
-      font-size: 20px;
-      margin-bottom: 12px;
-    }
-
-    .platform-card p,
-    .service-card p,
-    .related-card p {
-      color: #647168;
-      line-height: 1.7;
-      margin-bottom: 0;
-    }
-
-    .service-icon {
-      width: 52px;
-      height: 52px;
-      border-radius: 12px;
-      background: #eff9f0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 20px;
-    }
-
-    .service-icon i {
-      color: #2fa93a;
-      font-size: 26px;
-    }
-
-    .check-list {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-    }
-
-    .check-list li {
-      position: relative;
-      padding-left: 30px;
-      margin-bottom: 14px;
-      color: #647168;
-      line-height: 1.6;
-    }
-
-    .check-list li::before {
-      content: "✓";
-      position: absolute;
-      left: 0;
-      color: #2fa93a;
-      font-weight: 700;
-    }
-
-    .process-card {
-      background: #fff;
-      border: 1px solid #e6ece7;
-      border-radius: 14px;
-      padding: 28px;
-      height: 100%;
-      text-align: center;
-    }
-
-    .process-card span {
-      color: #33bc3b;
-      font-weight: 700;
-    }
-
-    .process-card h3 {
-      color: #25372b;
-      margin-top: 10px;
-      font-size: 20px;
-      font-weight: 700;
-    }
-
-    .process-card p {
-      color: #647168;
-      line-height: 1.7;
-      margin-bottom: 0;
-    }
-
-    .cloud-focus-box {
-      background: #fff;
-      border: 1px solid #e6ece7;
-      border-radius: 18px;
-      padding: 38px;
-      box-shadow: 0 12px 36px rgba(0,0,0,.05);
-    }
-
-    .cloud-focus-box h2 {
-      color: #25372b;
-      font-weight: 700;
-    }
-
-    .cloud-focus-box p {
-      color: #647168;
-      line-height: 1.75;
-    }
-
-    .cloud-highlight {
-      background: #f8faf9;
-      border: 1px solid #e6ece7;
-      border-radius: 14px;
-      padding: 26px;
-    }
-
-    .cloud-highlight h4 {
-      color: #25372b;
-      font-weight: 700;
-      font-size: 18px;
-      margin-bottom: 18px;
-    }
-
-    .cloud-highlight p {
-      color: #5e6d63;
-      margin-bottom: 11px;
-    }
-
-    .cloud-highlight i {
-      color: #33bc3b;
-      margin-right: 8px;
-    }
-
-    .faq-section .service-card {
-      height: auto;
-      margin-bottom: 16px;
-    }
-
-    .faq-section .service-card:hover {
-      transform: none;
-    }
-
-    .service-cta {
-      background: #1f6f2b;
-      color: #fff;
-      padding: 80px 0;
-    }
-
-    .service-cta h2 {
-      color: #fff;
-      font-weight: 700;
-    }
-
-    .service-cta p {
-      color: rgba(255,255,255,.88);
-      font-size: 18px;
-    }
-
-    /* PREMIUM FOOTER */
-
-    .footer-premium {
-      background: #0d1726;
-      color: #cbd5e1;
-      padding: 46px 0 18px;
-    }
-
-    .footer-brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-      color: #fff;
-      text-decoration: none;
-      margin-bottom: 16px;
-    }
-
-    .footer-logo {
-      width: 42px;
-      height: 42px;
-      object-fit: contain;
-      background: #fff;
-      border-radius: 10px;
-      padding: 5px;
-    }
-
-    .footer-brand span {
-      font-family: "Raleway", sans-serif;
-      font-size: 23px;
-      font-weight: 700;
-    }
-
-    .footer-description {
-      max-width: 340px;
-      color: #94a3b8;
-      line-height: 1.7;
-      font-size: 14px;
-      margin-bottom: 18px;
-    }
-
-    .footer-social a {
-      width: 36px;
-      height: 36px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      border: 1px solid rgba(255,255,255,.10);
-      background: rgba(255,255,255,.04);
-      color: #e2e8f0;
-      border-radius: 9px;
-      text-decoration: none;
-    }
-
-    .footer-social a:hover {
-      background: #1f6f2b;
-      border-color: #1f6f2b;
-      color: #fff;
-    }
-
-    .footer-heading {
-      color: #fff;
-      font-size: 15px;
-      font-weight: 700;
-      margin: 4px 0 17px;
-    }
-
-    .footer-links-grid {
-      display: grid;
-      grid-template-columns: repeat(2,minmax(0,1fr));
-      gap: 10px 24px;
-    }
-
-    .footer-links-grid a,
-    .footer-contact-item a {
-      color: #aeb9c8;
-      text-decoration: none;
-      font-size: 14px;
-    }
-
-    .footer-links-grid a:hover,
-    .footer-contact-item a:hover {
-      color: #fff;
-    }
-
-    .footer-contact-item {
-      display: flex;
-      gap: 10px;
-      color: #aeb9c8;
-      font-size: 14px;
-      margin-bottom: 12px;
-    }
-
-    .footer-contact-item i {
-      color: #49c354;
-    }
-
-    .footer-whatsapp {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      margin-top: 5px;
-      padding: 8px 13px;
-      border-radius: 9px;
-      border: 1px solid rgba(73,195,84,.35);
-      background: rgba(73,195,84,.08);
-      color: #67d970;
-      text-decoration: none;
-      font-size: 13px;
-      font-weight: 600;
-    }
-
-    .footer-whatsapp:hover {
-      background: #25D366;
-      color: #fff;
-    }
-
-    .footer-bottom {
-      margin-top: 34px;
-      padding-top: 17px;
-      border-top: 1px solid rgba(255,255,255,.08);
-      display: flex;
-      justify-content: space-between;
-      gap: 16px;
-      color: #718096;
-      font-size: 12.5px;
-    }
-
-    @media(max-width:768px) {
-
-      .service-hero h1 {
-        font-size: 34px;
-      }
-
-      .service-hero p {
-        font-size: 17px;
-      }
-
-      .hero-icon {
-        width: 140px;
-        height: 140px;
-      }
-
-      .footer-links-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-
-      .footer-bottom {
-        flex-direction: column;
-      }
-
-    }
-
-  </style>
-
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-MSKW1ESHK7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-MSKW1ESHK7');
+  </script>
 </head>
 
-<body>
+<body class="nb-service-page">
 
-
-<header id="header" class="fixed-top d-flex align-items-center">
-
-  <div class="container d-flex align-items-center justify-content-between">
-
-    <div class="logo">
-
-      <a href="/">
-        <img src="/assets/img/nano-log.png"
-             alt="Nanobricks"
-             height="40">
-      </a>
-
-    </div>
-
-
-    <nav id="navbar" class="navbar">
-
-      <ul>
-
-        <li>
-          <a href="/">Home</a>
-        </li>
-
-
-        <li class="dropdown">
-
-          <a class="active" href="/#services">
-
-            <span>Services</span>
-            <i class="bi bi-chevron-down"></i>
-
-          </a>
-
-          <ul>
-
-            <li>
-              <a href="/services/managed-it/">
-                Managed IT & AMC
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/business-it-setup/">
-                Business IT Setup
-              </a>
-            </li>
-
-            <li>
-              <a class="active"
-                 href="/services/cloud-services/">
-                Cloud Services
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/cloud-security/">
-                Cloud Security
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/devops-automation/">
-                DevOps & Automation
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/cybersecurity/">
-                Cybersecurity
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/web-software/">
-                Web & Software
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/backup-continuity/">
-                Backup & Continuity
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/it-consulting/">
-                IT Consulting
-              </a>
-            </li>
-
-          </ul>
-
-        </li>
-
-
-        <li class="dropdown">
-
-          <a href="/tools/">
-
-            <span>Tools</span>
-            <i class="bi bi-chevron-down"></i>
-
-          </a>
-
-          <ul>
-
-            <li>
-              <a href="/tools/">
-                All Tools
-              </a>
-            </li>
-
-            <li>
-              <a href="/tools/endpoint-assessment/">
-                Endpoint Assessment
-              </a>
-            </li>
-
-            <li>
-              <a href="/tools/pdf/">
-                PDF Tools
-              </a>
-            </li>
-
-          </ul>
-
-        </li>
-
-
-        <li class="dropdown">
-
-          <a href="/case-studies/">
-
-            <span>Case Studies</span>
-            <i class="bi bi-chevron-down"></i>
-
-          </a>
-
-          <ul>
-
-            <li>
-              <a href="/case-studies/">
-                All Case Studies
-              </a>
-            </li>
-
-            <li>
-              <a href="/case-studies/small-business-it-standardization/">
-                Small Business IT Standardization
-              </a>
-            </li>
-
-            <li>
-              <a href="/case-studies/mid-size-business-it-standardization/">
-                Growing Business IT Modernization
-              </a>
-            </li>
-
-          </ul>
-
-        </li>
-
-
-        <li>
-          <a href="/#about">About</a>
-        </li>
-
-        <li>
-          <a href="/company-story/">Company Story</a>
-        </li>
-
-        <li>
-          <a href="/academy/">Academy</a>
-        </li>
-
-        <li>
-          <a href="/#contact">Contact</a>
-        </li>
-
-        <li>
-
-          <a class="getstarted"
-             href="/#it-assessment">
-
-            Request IT Assessment
-
-          </a>
-
-        </li>
-
-      </ul>
-
-      <i class="bi bi-list mobile-nav-toggle"></i>
-
+<!-- Shared header fallback -->
+<header id="header" class="fixed-top">
+  <div class="container d-flex flex-wrap align-items-center justify-content-between py-2">
+    <a href="/" class="d-flex align-items-center gap-2">
+      <img src="/assets/img/nano-log.png" alt="Nanobricks" width="46">
+      <strong>Nanobricks</strong>
+    </a>
+    <nav aria-label="Main navigation" class="d-flex flex-wrap gap-3">
+      <a href="/">Home</a>
+      <a href="/#services">Services</a>
+      <a href="/tools/">Tools</a>
+      <a href="/case-studies/">Case Studies</a>
+      <a href="/academy/">Academy</a>
+      <a href="/#contact">Contact</a>
     </nav>
-
   </div>
-
 </header>
 
+<main id="nb-main">
 
-<section class="service-hero">
-
+<!-- HERO -->
+<section class="nb-hero">
   <div class="container">
+    <nav class="nb-breadcrumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      <i class="bi bi-chevron-right"></i>
+      <a href="/#services">Services</a>
+      <i class="bi bi-chevron-right"></i>
+      <span aria-current="page">Cloud Services</span>
+    </nav>
 
-    <div class="row align-items-center gy-4">
-
-      <div class="col-lg-8">
-
-        <div class="service-label">
-
-          <i class="bi bi-cloud"></i>
-          Nanobricks Technology Services
-
+    <div class="row gy-4 gx-lg-5 align-items-center">
+      <div class="col-lg-6 nb-hero-content">
+        <div class="nb-label">
+          <i class="bi bi-cloud-check"></i> Nanobricks Cloud Services
         </div>
 
-        <h1>
-          Cloud Services
-        </h1>
+        <h1>Build in the cloud.<span>Grow with confidence.</span></h1>
 
-        <p>
-
-          Assess, migrate, modernize and operate cloud environments
-          across AWS, Microsoft Azure and Google Cloud with practical
-          architecture, security and operational support.
-
+        <p class="nb-hero-description">
+          From your first cloud environment to application migration,
+          infrastructure modernization and ongoing operations,
+          Nanobricks helps businesses build practical, scalable
+          and security-aware cloud solutions.
         </p>
 
-        <div class="d-flex flex-wrap gap-3 mt-4">
-
-          <a href="/#it-assessment"
-             class="btn btn-success btn-lg">
-
-            Request Cloud Assessment
-
+        <div class="nb-hero-buttons">
+          <a href="/#enquiry" class="btn btn-success" onclick="gtag('event','cloud_project_enquiry');">
+            Discuss Your Cloud Project <i class="bi bi-arrow-right"></i>
           </a>
-
-          <a href="#cloud-services"
-             class="btn btn-outline-dark btn-lg">
-
-            Explore Cloud Services
-
-          </a>
-
+          <a href="#cloud-services" class="btn btn-outline-dark">Explore Cloud Services</a>
         </div>
 
-      </div>
-
-
-      <div class="col-lg-4 text-center">
-
-        <div class="hero-icon">
-          <i class="bi bi-cloud"></i>
+        <div class="nb-hero-notes">
+          <span><i class="bi bi-check-circle"></i> Multi-Cloud Solutions</span>
+          <span><i class="bi bi-check-circle"></i> Cost-Aware Architecture</span>
+          <span><i class="bi bi-check-circle"></i> Ongoing Cloud Support</span>
         </div>
-
       </div>
 
+      <div class="col-lg-6 nb-hero-visual-column">
+        <div class="nb-hero-visual">
+          <div class="nb-visual-brand">
+            <img src="/assets/img/nano-log.png" alt="Nanobricks logo">
+            <div>
+              <strong>NANOBRICKS</strong>
+              <span>Cloud Services</span>
+            </div>
+          </div>
+
+          <div class="nb-visual-grid">
+            <div class="nb-visual-tile nb-blue">
+              <i class="bi bi-cloud"></i>
+              <h3>Cloud Infrastructure</h3>
+              <p>Compute, storage, databases and networking.</p>
+            </div>
+
+            <div class="nb-visual-tile nb-green">
+              <i class="bi bi-arrow-left-right"></i>
+              <h3>Cloud Migration</h3>
+              <p>Move workloads through a planned migration approach.</p>
+            </div>
+
+            <div class="nb-visual-tile nb-teal">
+              <i class="bi bi-diagram-3"></i>
+              <h3>Cloud Architecture</h3>
+              <p>Design solutions around your business requirements.</p>
+            </div>
+
+            <div class="nb-visual-tile nb-navy">
+              <i class="bi bi-gear"></i>
+              <h3>Cloud Operations</h3>
+              <p>Administration, optimization and ongoing support.</p>
+            </div>
+          </div>
+
+          <div class="nb-visual-caption">Assess. Design. Deploy. Operate. Optimize.</div>
+        </div>
+      </div>
     </div>
-
   </div>
-
 </section>
 
-
-<main>
-
-
-<section class="service-section">
-
+<!-- CLOUD PLATFORMS -->
+<section class="nb-section alt">
   <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        Cloud Platforms We Support
-      </h2>
-
-      <p>
-        Practical services across leading public cloud platforms.
-      </p>
-
+    <div class="nb-section-heading">
+      <h2>Cloud Platforms We Work With</h2>
+      <p>Choose a cloud platform based on your applications, operational requirements, existing technology and business objectives.</p>
     </div>
-
 
     <div class="row gy-4">
-
-      <div class="col-lg-4">
-
-        <div class="platform-card">
-
-          <i class="bi bi-cloud"></i>
-
-          <h3>
-            Amazon Web Services
-          </h3>
-
-          <p>
-
-            Cloud infrastructure, IAM, networking, compute,
-            storage, migration, operations and optimization support.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4">
-
-        <div class="platform-card">
-
-          <i class="bi bi-cloud-check"></i>
-
-          <h3>
-            Microsoft Azure
-          </h3>
-
-          <p>
-
-            Cloud infrastructure, identity, networking,
-            workload operations and configuration support.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4">
-
-        <div class="platform-card">
-
-          <i class="bi bi-cloud-arrow-up"></i>
-
-          <h3>
-            Google Cloud
-          </h3>
-
-          <p>
-
-            Infrastructure, IAM, networking, compute,
-            storage and operational support for Google Cloud.
-
-          </p>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<section id="cloud-services"
-         class="service-section alt">
-
-  <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        What We Offer
-      </h2>
-
-      <p>
-        Cloud projects and operational services based on your environment and requirements.
-      </p>
-
-    </div>
-
-
-    <div class="row gy-4">
-
       <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-search"></i>
+        <article class="nb-card">
+          <div class="nb-product-banner endpoint">
+            <div class="nb-product-type">Cloud Infrastructure <i class="bi bi-cloud"></i></div>
+            <div class="nb-product-name"><i class="bi bi-cloud-fill"></i>AWS</div>
+            <div class="nb-product-caption">Amazon Web Services</div>
           </div>
-
-          <h3>
-            Cloud Assessment
-          </h3>
-
-          <p>
-
-            Review current cloud resources, architecture,
-            identity, networking, backups and improvement opportunities.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-arrow-left-right"></i>
-          </div>
-
-          <h3>
-            Cloud Migration
-          </h3>
-
-          <p>
-
-            Assessment, planning and implementation support
-            for moving applications and workloads into the cloud.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-diagram-3"></i>
-          </div>
-
-          <h3>
-            Cloud Architecture
-          </h3>
-
-          <p>
-
-            Practical architecture guidance across compute,
-            storage, networking, identity and availability.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-person-lock"></i>
-          </div>
-
-          <h3>
-            IAM & Access Configuration
-          </h3>
-
-          <p>
-
-            Support for roles, permissions, service identities,
-            MFA and least-privilege access patterns.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-gear"></i>
-          </div>
-
-          <h3>
-            Cloud Operations
-          </h3>
-
-          <p>
-
-            Routine administration, monitoring, backup checks,
-            access changes and operational support.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-graph-down-arrow"></i>
-          </div>
-
-          <h3>
-            Cost Optimization
-          </h3>
-
-          <p>
-
-            Review usage, idle resources and oversized services
-            to identify practical cost optimization opportunities.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-hdd-network"></i>
-          </div>
-
-          <h3>
-            Networking & Connectivity
-          </h3>
-
-          <p>
-
-            Virtual networks, subnets, routing,
-            connectivity and cloud networking configuration.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-database-check"></i>
-          </div>
-
-          <h3>
-            Backup & Resilience
-          </h3>
-
-          <p>
-
-            Backup configuration, snapshots,
-            recovery planning and workload resilience reviews.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-code-slash"></i>
-          </div>
-
-          <h3>
-            Infrastructure Automation
-          </h3>
-
-          <p>
-
-            Terraform and Infrastructure as Code support
-            for repeatable and consistent deployments.
-
-          </p>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<section class="service-section">
-
-  <div class="container">
-
-    <div class="cloud-focus-box">
-
-      <div class="row gy-4 align-items-center">
-
-        <div class="col-lg-7">
-
-          <div class="service-label">
-
-            <i class="bi bi-cloud-check"></i>
-            Practical Cloud Modernization
-
-          </div>
-
-          <h2>
-            Build a Cloud Environment You Can Operate
-          </h2>
-
-          <p>
-
-            Moving to cloud is only one part of the journey.
-            Identity, networking, backups, monitoring, security,
-            cost and day-to-day operations all need to work together.
-
-          </p>
-
-          <p>
-
-            Nanobricks can help assess the existing environment,
-            plan improvements and implement practical cloud solutions
-            without introducing unnecessary complexity.
-
-          </p>
-
-          <div class="d-flex flex-wrap gap-3 mt-4">
-
-            <a href="/#it-assessment"
-               class="btn btn-success">
-
-              Request Cloud Assessment
-
-            </a>
-
-            <a href="/services/cloud-security/"
-               class="btn btn-outline-success">
-
-              Explore Cloud Security
-
-            </a>
-
-          </div>
-
-        </div>
-
-
-        <div class="col-lg-5">
-
-          <div class="cloud-highlight">
-
-            <h4>
-              Areas We Can Review
-            </h4>
-
-            <p>
-              <i class="bi bi-check-circle-fill"></i>
-              Architecture
-            </p>
-
-            <p>
-              <i class="bi bi-check-circle-fill"></i>
-              IAM & access
-            </p>
-
-            <p>
-              <i class="bi bi-check-circle-fill"></i>
-              Networking
-            </p>
-
-            <p>
-              <i class="bi bi-check-circle-fill"></i>
-              Backup & resilience
-            </p>
-
-            <p>
-              <i class="bi bi-check-circle-fill"></i>
-              Monitoring & operations
-            </p>
-
-            <p>
-              <i class="bi bi-check-circle-fill"></i>
-              Cost optimization
-            </p>
-
-            <p>
-              <i class="bi bi-check-circle-fill"></i>
-              Infrastructure automation
-            </p>
-
-          </div>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<section class="service-section alt">
-
-  <div class="container">
-
-    <div class="row gy-5 align-items-start">
-
-
-      <div class="col-lg-6">
-
-        <div class="section-title text-start">
-
-          <h2>
-            Where We Can Help
-          </h2>
-
-          <p>
-            Support across different stages of your cloud journey.
-          </p>
-
-        </div>
-
-
-        <ul class="check-list">
-
-          <li>New cloud environment setup</li>
-          <li>Existing cloud environment review</li>
-          <li>On-premises to cloud migration</li>
-          <li>AWS, Azure and Google Cloud environments</li>
-          <li>IAM and access improvements</li>
-          <li>Networking and connectivity</li>
-          <li>Cloud operations and administration</li>
-          <li>Backup and recovery readiness</li>
-          <li>Infrastructure automation</li>
-          <li>Cloud cost optimization</li>
-
-        </ul>
-
-      </div>
-
-
-      <div class="col-lg-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-building-check"></i>
-          </div>
-
-          <h3>
-            Ideal For
-          </h3>
-
-          <ul class="check-list mt-4">
-
-            <li>
-              Startups adopting cloud infrastructure
-            </li>
-
-            <li>
-              SMEs modernizing IT environments
-            </li>
-
-            <li>
-              Businesses migrating existing workloads
-            </li>
-
-            <li>
-              Teams requiring cloud operational support
-            </li>
-
-            <li>
-              Organizations using multiple cloud platforms
-            </li>
-
-            <li>
-              Companies looking to improve cloud efficiency
-            </li>
-
+          <h3>Amazon Web Services</h3>
+          <p>Cloud infrastructure, application hosting, storage, databases, networking and operational support.</p>
+          <ul class="nb-checklist">
+            <li>Amazon EC2 and compute services</li>
+            <li>Amazon S3 and cloud storage</li>
+            <li>Amazon RDS and databases</li>
+            <li>Amazon VPC and networking</li>
+            <li>IAM and cloud administration</li>
           </ul>
-
-        </div>
-
+        </article>
       </div>
 
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-product-banner endpoint">
+            <div class="nb-product-type">Cloud &amp; Enterprise IT <i class="bi bi-microsoft"></i></div>
+            <div class="nb-product-name"><i class="bi bi-microsoft"></i>Azure</div>
+            <div class="nb-product-caption">Microsoft Azure</div>
+          </div>
+          <h3>Microsoft Azure</h3>
+          <p>Cloud infrastructure and application solutions aligned with business and Microsoft technology environments.</p>
+          <ul class="nb-checklist">
+            <li>Azure Virtual Machines</li>
+            <li>Azure Storage</li>
+            <li>Azure SQL services</li>
+            <li>Azure Virtual Networks</li>
+            <li>Microsoft Entra ID and access</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-product-banner threat">
+            <div class="nb-product-type">Cloud &amp; Modern Applications <i class="bi bi-google"></i></div>
+            <div class="nb-product-name"><i class="bi bi-cloud"></i>Google Cloud</div>
+            <div class="nb-product-caption">Google Cloud Platform</div>
+          </div>
+          <h3>Google Cloud</h3>
+          <p>Infrastructure, application platforms, cloud storage and modern workload deployment solutions.</p>
+          <ul class="nb-checklist">
+            <li>Compute Engine</li>
+            <li>Cloud Storage</li>
+            <li>Cloud SQL</li>
+            <li>Virtual Private Cloud</li>
+            <li>Cloud IAM and administration</li>
+          </ul>
+        </article>
+      </div>
     </div>
 
+    <p class="nb-center-note">Platform and service names identify technologies we can work with based on agreed scope. They do not imply an official partnership or reseller authorization.</p>
   </div>
-
 </section>
 
-
-<section class="service-section">
-
+<!-- CLOUD SERVICES -->
+<section id="cloud-services" class="nb-section">
   <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        Ways to Engage Nanobricks
-      </h2>
-
-      <p>
-        Choose project-based or ongoing support based on your requirement.
-      </p>
-
+    <div class="nb-section-heading">
+      <h2>Our Cloud Services</h2>
+      <p>Practical cloud solutions covering infrastructure, applications, migration, operations and continuous improvement.</p>
     </div>
-
 
     <div class="row gy-4">
-
-      <div class="col-lg-4">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-clipboard-data"></i>
-          </div>
-
-          <h3>
-            Cloud Assessment
-          </h3>
-
-          <p>
-
-            A focused review of the existing cloud environment
-            with findings and practical recommendations.
-
-          </p>
-
-        </div>
-
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-diagram-3"></i></div>
+          <h3>Cloud Consulting &amp; Architecture</h3>
+          <p>Plan a cloud environment around your business applications, technical requirements and budget.</p>
+          <ul class="nb-checklist">
+            <li>Cloud readiness assessment</li>
+            <li>Cloud platform selection</li>
+            <li>Infrastructure architecture planning</li>
+            <li>Availability and scalability design</li>
+            <li>Technology roadmap recommendations</li>
+          </ul>
+        </article>
       </div>
 
-
-      <div class="col-lg-4">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-tools"></i>
-          </div>
-
-          <h3>
-            Project Implementation
-          </h3>
-
-          <p>
-
-            Project-based support for cloud setup,
-            migration, configuration and automation.
-
-          </p>
-
-        </div>
-
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-cloud-arrow-up"></i></div>
+          <h3>Cloud Infrastructure Deployment</h3>
+          <p>Establish cloud resources and infrastructure configurations for supported business workloads.</p>
+          <ul class="nb-checklist">
+            <li>Cloud account and project setup</li>
+            <li>Virtual machine deployment</li>
+            <li>Storage and database configuration</li>
+            <li>Network and access configuration</li>
+            <li>Infrastructure baseline setup</li>
+          </ul>
+        </article>
       </div>
 
-
-      <div class="col-lg-4">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-calendar-check"></i>
-          </div>
-
-          <h3>
-            Monthly Cloud Support
-          </h3>
-
-          <p>
-
-            Ongoing cloud administration and operational support
-            based on agreed scope and environment complexity.
-
-          </p>
-
-        </div>
-
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-teal"><i class="bi bi-arrow-left-right"></i></div>
+          <h3>Cloud Migration</h3>
+          <p>Move suitable applications, data and workloads to cloud environments through a structured migration approach.</p>
+          <ul class="nb-checklist">
+            <li>Existing environment assessment</li>
+            <li>On-premises to cloud migration</li>
+            <li>Cloud-to-cloud migration planning</li>
+            <li>Application and data migration</li>
+            <li>Cutover and rollback planning</li>
+          </ul>
+        </article>
       </div>
 
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-navy"><i class="bi bi-globe2"></i></div>
+          <h3>Application &amp; Website Hosting</h3>
+          <p>Deploy supported websites and applications to suitable cloud or managed hosting environments.</p>
+          <ul class="nb-checklist">
+            <li>Business website hosting</li>
+            <li>Web application deployment</li>
+            <li>API and backend hosting</li>
+            <li>Domain and SSL configuration</li>
+            <li>Application availability planning</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-hdd-network"></i></div>
+          <h3>Cloud Networking &amp; Connectivity</h3>
+          <p>Design and configure connectivity between cloud workloads, business systems and authorized users.</p>
+          <ul class="nb-checklist">
+            <li>Virtual networks and subnets</li>
+            <li>Routing and network segmentation</li>
+            <li>Cloud firewall configuration</li>
+            <li>VPN and hybrid connectivity planning</li>
+            <li>Load balancing configuration</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-database"></i></div>
+          <h3>Cloud Storage &amp; Databases</h3>
+          <p>Plan suitable cloud data storage and database services for business information and applications.</p>
+          <ul class="nb-checklist">
+            <li>Object and block storage</li>
+            <li>Managed database configuration</li>
+            <li>Storage access administration</li>
+            <li>Data lifecycle planning</li>
+            <li>Database backup coordination</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-teal"><i class="bi bi-person-lock"></i></div>
+          <h3>Cloud IAM &amp; Access Configuration</h3>
+          <p>Organize cloud access around approved users, service identities and business requirements.</p>
+          <ul class="nb-checklist">
+            <li>Identity and access management</li>
+            <li>Role and permission configuration</li>
+            <li>Service account management</li>
+            <li>Multi-factor authentication</li>
+            <li>Least-privilege access reviews</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-code-slash"></i></div>
+          <h3>Infrastructure as Code</h3>
+          <p>Improve consistency and repeatability through infrastructure automation and version-controlled configurations.</p>
+          <ul class="nb-checklist">
+            <li>Terraform implementation</li>
+            <li>Reusable infrastructure modules</li>
+            <li>Version-controlled infrastructure</li>
+            <li>Environment provisioning</li>
+            <li>Deployment automation</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-graph-down-arrow"></i></div>
+          <h3>Cloud Cost Optimization</h3>
+          <p>Understand cloud expenditure and identify opportunities to improve resource efficiency.</p>
+          <ul class="nb-checklist">
+            <li>Cloud billing and usage reviews</li>
+            <li>Idle resource identification</li>
+            <li>Resource sizing recommendations</li>
+            <li>Budget and billing alert setup</li>
+            <li>Cost allocation and tagging guidance</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-navy"><i class="bi bi-database-check"></i></div>
+          <h3>Cloud Backup &amp; Resilience</h3>
+          <p>Establish practical backup and recovery arrangements based on workload and business requirements.</p>
+          <ul class="nb-checklist">
+            <li>Snapshot and backup configuration</li>
+            <li>Backup retention planning</li>
+            <li>Recovery-readiness reviews</li>
+            <li>Workload availability assessment</li>
+            <li>Disaster recovery planning</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-teal"><i class="bi bi-activity"></i></div>
+          <h3>Cloud Monitoring &amp; Observability</h3>
+          <p>Improve visibility into supported infrastructure and applications through monitoring and logging configurations.</p>
+          <ul class="nb-checklist">
+            <li>Infrastructure monitoring setup</li>
+            <li>Cloud logging configuration</li>
+            <li>Resource health and usage visibility</li>
+            <li>Operational alert configuration</li>
+            <li>Monitoring and reporting reviews</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-gear"></i></div>
+          <h3>Managed Cloud Operations</h3>
+          <p>Maintain supported cloud environments through agreed administration, maintenance and operational support.</p>
+          <ul class="nb-checklist">
+            <li>Routine cloud administration</li>
+            <li>Resource and configuration reviews</li>
+            <li>Access change coordination</li>
+            <li>Backup and operational checks</li>
+            <li>Monthly and annual support options</li>
+          </ul>
+        </article>
+      </div>
     </div>
-
   </div>
-
 </section>
 
-
-<section class="service-section alt">
-
+<!-- CLOUD ARCHITECTURE -->
+<section class="nb-section alt">
   <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        How We Work
-      </h2>
-
-      <p>
-        A structured process from assessment through operational support.
-      </p>
-
+    <div class="nb-section-heading">
+      <h2>Build a Cloud Environment You Can Operate</h2>
+      <p>Cloud infrastructure should work as a coordinated environment, not simply a collection of individual resources.</p>
     </div>
 
+    <div class="row gy-4 align-items-center">
+      <div class="col-lg-6">
+        <div class="nb-panel gradient">
+          <h2>Cloud solutions built around your business.</h2>
+          <p>Moving to the cloud is only one part of the journey. Architecture, access, networking, security, resilience and cost need to work together.</p>
+
+          <div class="nb-panel-item">
+            <i class="bi bi-diagram-3"></i>
+            <div><strong>Design the Right Foundation</strong><p>Plan compute, networking, storage and services around actual workload requirements.</p></div>
+          </div>
+
+          <div class="nb-panel-item">
+            <i class="bi bi-shield-check"></i>
+            <div><strong>Build With Security in Mind</strong><p>Include identity, access, network controls and configuration reviews.</p></div>
+          </div>
+
+          <div class="nb-panel-item">
+            <i class="bi bi-wallet2"></i>
+            <div><strong>Understand Cloud Spending</strong><p>Evaluate service usage and identify opportunities for better resource efficiency.</p></div>
+          </div>
+
+          <div class="nb-panel-item">
+            <i class="bi bi-gear"></i>
+            <div><strong>Prepare for Daily Operations</strong><p>Establish monitoring, backup, documentation and ongoing support arrangements.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-6">
+        <div class="nb-showcase">
+          <div class="nb-showcase-header">
+            <div class="nb-showcase-brand">
+              <img src="/assets/img/nano-log.png" alt=""> Nanobricks
+            </div>
+            <span>Cloud Architecture Model</span>
+          </div>
+
+          <div class="nb-showcase-body">
+            <div class="nb-showcase-title">Your Business Cloud Environment</div>
+
+            <div class="nb-two-grid">
+              <div class="nb-module">
+                <i class="bi bi-cpu"></i>
+                <strong>Compute</strong>
+                <span>Virtual machines and application workloads</span>
+              </div>
+              <div class="nb-module">
+                <i class="bi bi-hdd-network"></i>
+                <strong>Networking</strong>
+                <span>Connectivity, routing and network controls</span>
+              </div>
+              <div class="nb-module">
+                <i class="bi bi-database"></i>
+                <strong>Storage &amp; Data</strong>
+                <span>Business information and managed databases</span>
+              </div>
+              <div class="nb-module">
+                <i class="bi bi-person-lock"></i>
+                <strong>Identity &amp; Access</strong>
+                <span>Users, roles, permissions and service identities</span>
+              </div>
+              <div class="nb-module">
+                <i class="bi bi-activity"></i>
+                <strong>Monitoring</strong>
+                <span>Logs, alerts and operational visibility</span>
+              </div>
+              <div class="nb-module">
+                <i class="bi bi-database-check"></i>
+                <strong>Backup &amp; Resilience</strong>
+                <span>Data protection and recovery readiness</span>
+              </div>
+            </div>
+
+            <div class="nb-workflow">
+              <span>Design</span><i class="bi bi-arrow-right"></i>
+              <span>Deploy</span><i class="bi bi-arrow-right"></i>
+              <span>Secure</span><i class="bi bi-arrow-right"></i>
+              <span>Operate</span>
+            </div>
+          </div>
+
+          <div class="nb-showcase-caption">Illustrative cloud architecture model. Actual infrastructure and services depend on approved technical and business requirements.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-4">
+      <a href="/it-assessment/" class="btn btn-success" onclick="gtag('event','cloud_assessment_click');">
+        Request Cloud Assessment <i class="bi bi-arrow-right"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CLOUD SOLUTION EXAMPLES -->
+<section class="nb-section">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Cloud Solutions for Real Business Requirements</h2>
+      <p>Different cloud environments serve different business needs. We evaluate the appropriate solution rather than recommending unnecessary infrastructure.</p>
+    </div>
 
     <div class="row gy-4">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-globe2"></i></div>
+        <h3>Business Application Hosting</h3>
+        <p>Host websites, customer portals, internal applications and APIs in suitable cloud environments.</p>
+      </article></div>
 
-      <div class="col-lg-3 col-md-6">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-server"></i></div>
+        <h3>Server Modernization</h3>
+        <p>Evaluate opportunities to move supported physical or legacy virtual servers to cloud infrastructure.</p>
+      </article></div>
 
-        <div class="process-card">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-teal"><i class="bi bi-folder2-open"></i></div>
+        <h3>Business Data &amp; Cloud Storage</h3>
+        <p>Establish suitable cloud storage arrangements for application data, business files and backups.</p>
+      </article></div>
 
-          <span>01</span>
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-navy"><i class="bi bi-code-slash"></i></div>
+        <h3>Development &amp; Test Environments</h3>
+        <p>Provide repeatable cloud infrastructure for software development, testing and deployment activities.</p>
+      </article></div>
 
-          <h3>
-            Assess
-          </h3>
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-diagram-3"></i></div>
+        <h3>Hybrid &amp; Multi-Cloud Environments</h3>
+        <p>Plan connectivity and operational approaches across existing infrastructure and multiple cloud platforms.</p>
+      </article></div>
 
-          <p>
-            Understand the environment, applications and business requirements.
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-3 col-md-6">
-
-        <div class="process-card">
-
-          <span>02</span>
-
-          <h3>
-            Design
-          </h3>
-
-          <p>
-            Define architecture, migration or improvement approach.
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-3 col-md-6">
-
-        <div class="process-card">
-
-          <span>03</span>
-
-          <h3>
-            Implement
-          </h3>
-
-          <p>
-            Configure, migrate or improve the agreed cloud environment.
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-3 col-md-6">
-
-        <div class="process-card">
-
-          <span>04</span>
-
-          <h3>
-            Operate
-          </h3>
-
-          <p>
-            Provide handover or ongoing cloud operational support.
-          </p>
-
-        </div>
-
-      </div>
-
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-arrow-repeat"></i></div>
+        <h3>Cloud Modernization</h3>
+        <p>Review existing workloads and evaluate managed services, automation and infrastructure improvements.</p>
+      </article></div>
     </div>
 
+    <p class="nb-center-note">These are illustrative solution areas. Implementation depends on application compatibility, technical feasibility, budget and agreed project scope.</p>
   </div>
-
 </section>
 
-
-<section class="service-section">
-
+<!-- COST OPTIMIZATION -->
+<section id="cloud-cost-optimization" class="nb-section alt">
   <div class="container">
+    <div class="nb-panel soft">
+      <div class="row gy-4 gx-lg-5 align-items-center">
+        <div class="col-lg-6">
+          <div class="nb-label"><i class="bi bi-wallet2"></i> Cloud Cost Management</div>
+          <h2>Make better use of your cloud investment.</h2>
+          <p>Cloud expenditure can grow as workloads, storage, services and infrastructure requirements change.</p>
+          <p>Nanobricks helps review cloud usage and identify practical opportunities to reduce unnecessary spending while considering workload performance and availability.</p>
+          <a href="/#enquiry" class="btn btn-success" onclick="gtag('event','cloud_cost_review_enquiry');">
+            Discuss Cloud Cost Optimization <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
 
-    <div class="section-title">
-
-      <h2>
-        Related Nanobricks Services
-      </h2>
-
-      <p>
-        Connect cloud infrastructure with security and automation.
-      </p>
-
+        <div class="col-lg-6">
+          <div class="nb-two-grid nb-feature-grid">
+            <div class="nb-feature-item"><i class="bi bi-receipt"></i>Billing Reviews</div>
+            <div class="nb-feature-item"><i class="bi bi-cpu"></i>Resource Right-Sizing</div>
+            <div class="nb-feature-item"><i class="bi bi-search"></i>Idle Resource Reviews</div>
+            <div class="nb-feature-item"><i class="bi bi-tags"></i>Resource Tagging</div>
+            <div class="nb-feature-item"><i class="bi bi-hdd"></i>Storage Optimization</div>
+            <div class="nb-feature-item"><i class="bi bi-bell"></i>Budget Alerts</div>
+            <div class="nb-feature-item"><i class="bi bi-bar-chart-line"></i>Usage Analysis</div>
+            <div class="nb-feature-item"><i class="bi bi-calendar-check"></i>Periodic Cost Reviews</div>
+          </div>
+          <p class="nb-scope-note">Actual savings depend on existing usage, pricing, workloads and approved changes. No fixed savings percentage is guaranteed. Changes require customer authorization.</p>
+        </div>
+      </div>
     </div>
+  </div>
+</section>
 
+<!-- ENGAGEMENT MODELS -->
+<section id="cloud-engagement-models" class="nb-section">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Flexible Cloud Engagement Models</h2>
+      <p>Choose an assessment, project implementation or ongoing cloud support arrangement based on your requirements.</p>
+    </div>
 
     <div class="row gy-4">
-
-      <div class="col-lg-4">
-
-        <div class="related-card">
-
-          <div class="service-icon">
-            <i class="bi bi-cloud-lock"></i>
-          </div>
-
-          <h3>
-            Cloud Security
-          </h3>
-
-          <p>
-
-            Review cloud posture, IAM, exposure,
-            workloads and security findings.
-
-          </p>
-
-          <a href="/services/cloud-security/"
-             class="btn btn-outline-success mt-4">
-
-            Explore Cloud Security
-
-          </a>
-
-        </div>
-
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card nb-plan">
+          <div class="nb-plan-type">Assessment &amp; Consulting</div>
+          <div class="nb-card-icon nb-blue"><i class="bi bi-clipboard-data"></i></div>
+          <h3>Cloud Assessment</h3>
+          <p>Understand your existing cloud environment and identify suitable improvement opportunities.</p>
+          <ul class="nb-checklist">
+            <li>Infrastructure and architecture review</li>
+            <li>Cloud access and network review</li>
+            <li>Cost and resource usage assessment</li>
+            <li>Backup and operational review</li>
+            <li>Findings and recommendations</li>
+          </ul>
+          <a href="/it-assessment/" class="btn btn-outline-success mt-auto" onclick="gtag('event','cloud_assessment_enquiry');">Request Cloud Assessment</a>
+        </article>
       </div>
 
-
-      <div class="col-lg-4">
-
-        <div class="related-card">
-
-          <div class="service-icon">
-            <i class="bi bi-git"></i>
-          </div>
-
-          <h3>
-            DevOps & Automation
-          </h3>
-
-          <p>
-
-            Automate infrastructure and deployments
-            using CI/CD, Terraform and containers.
-
-          </p>
-
-          <a href="/services/devops-automation/"
-             class="btn btn-outline-success mt-4">
-
-            Explore DevOps
-
-          </a>
-
-        </div>
-
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card nb-plan green">
+          <div class="nb-plan-type">Project-Based Engagement</div>
+          <div class="nb-card-icon nb-green"><i class="bi bi-cloud-arrow-up"></i></div>
+          <h3>Cloud Implementation</h3>
+          <p>Build, migrate or modernize your cloud infrastructure through a defined project scope.</p>
+          <ul class="nb-checklist">
+            <li>Cloud architecture and planning</li>
+            <li>Infrastructure configuration</li>
+            <li>Migration and workload deployment</li>
+            <li>Security and automation configuration</li>
+            <li>Verification and project handover</li>
+          </ul>
+          <a href="/#enquiry" class="btn btn-success mt-auto" onclick="gtag('event','cloud_implementation_enquiry');">Discuss Cloud Implementation</a>
+        </article>
       </div>
 
-
-      <div class="col-lg-4">
-
-        <div class="related-card">
-
-          <div class="service-icon">
-            <i class="bi bi-tools"></i>
-          </div>
-
-          <h3>
-            Managed IT & AMC
-          </h3>
-
-          <p>
-
-            Extend cloud services with ongoing infrastructure
-            and business technology support.
-
-          </p>
-
-          <a href="/services/managed-it/"
-             class="btn btn-outline-success mt-4">
-
-            Explore Managed IT
-
-          </a>
-
-        </div>
-
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card nb-plan teal">
+          <div class="nb-plan-type">Ongoing Service Arrangement</div>
+          <div class="nb-card-icon nb-teal"><i class="bi bi-calendar-check"></i></div>
+          <h3>Managed Cloud Support</h3>
+          <p>Maintain supported cloud workloads through monthly or annual administration and operational support.</p>
+          <ul class="nb-checklist">
+            <li>Routine cloud administration</li>
+            <li>Monitoring and configuration reviews</li>
+            <li>Backup and maintenance coordination</li>
+            <li>Cost optimization recommendations</li>
+            <li>Agreed support and reporting</li>
+          </ul>
+          <a href="/#enquiry" class="btn btn-outline-success mt-auto" onclick="gtag('event','managed_cloud_enquiry');">Discuss Monthly Cloud Support</a>
+        </article>
       </div>
-
     </div>
 
+    <p class="nb-center-note">Engagement models are indicative. Supported accounts, workloads, service hours, responsibilities, deliverables and pricing are defined individually.</p>
   </div>
-
 </section>
 
-
-<section class="service-section alt faq-section">
-
+<!-- CLOUD DELIVERY PROCESS -->
+<section id="cloud-process" class="nb-section alt">
   <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        Frequently Asked Questions
-      </h2>
-
-      <p>
-        Common questions about Nanobricks Cloud Services.
-      </p>
-
+    <div class="nb-section-heading">
+      <h2>How We Deliver Cloud Solutions</h2>
+      <p>A structured approach from understanding your existing environment through deployment, verification and ongoing operations.</p>
     </div>
 
+    <div class="row gy-4 nb-process-row">
+      <div class="col-lg-2 col-md-4 col-6"><div class="nb-process-card">
+        <span class="nb-step-number">STEP 01</span><i class="bi bi-clipboard-data"></i>
+        <h3>Assess</h3><p>Understand workloads, infrastructure and business requirements.</p>
+      </div></div>
 
-    <div class="row justify-content-center">
+      <div class="col-lg-2 col-md-4 col-6"><div class="nb-process-card">
+        <span class="nb-step-number">STEP 02</span><i class="bi bi-diagram-3"></i>
+        <h3>Design</h3><p>Define architecture, resources, cost and security requirements.</p>
+      </div></div>
 
-      <div class="col-lg-9">
+      <div class="col-lg-2 col-md-4 col-6"><div class="nb-process-card">
+        <span class="nb-step-number">STEP 03</span><i class="bi bi-list-check"></i>
+        <h3>Plan</h3><p>Agree implementation activities, migration approach and deliverables.</p>
+      </div></div>
 
-        <div class="service-card">
+      <div class="col-lg-2 col-md-4 col-6"><div class="nb-process-card">
+        <span class="nb-step-number">STEP 04</span><i class="bi bi-cloud-arrow-up"></i>
+        <h3>Implement</h3><p>Configure, deploy or migrate the agreed cloud resources.</p>
+      </div></div>
 
-          <h3>
-            Which cloud platforms do you support?
-          </h3>
+      <div class="col-lg-2 col-md-4 col-6"><div class="nb-process-card">
+        <span class="nb-step-number">STEP 05</span><i class="bi bi-clipboard-check"></i>
+        <h3>Verify</h3><p>Review functionality, access, configurations and deliverables.</p>
+      </div></div>
 
-          <p>
-            Nanobricks supports AWS, Microsoft Azure and Google Cloud based on the agreed project scope.
-          </p>
-
-        </div>
-
-
-        <div class="service-card">
-
-          <h3>
-            Can you help migrate workloads to the cloud?
-          </h3>
-
-          <p>
-            Yes. We can support assessment, migration planning, environment preparation and implementation activities.
-          </p>
-
-        </div>
-
-
-        <div class="service-card">
-
-          <h3>
-            Do you support existing cloud environments?
-          </h3>
-
-          <p>
-            Yes. Existing environments can be reviewed for architecture, IAM, networking, operations, backup and optimization opportunities.
-          </p>
-
-        </div>
-
-
-        <div class="service-card">
-
-          <h3>
-            Can you provide ongoing cloud support?
-          </h3>
-
-          <p>
-            Yes. Ongoing cloud administration and operational support can be defined according to accounts, workloads and support scope.
-          </p>
-
-        </div>
-
-
-        <div class="service-card">
-
-          <h3>
-            How is pricing calculated?
-          </h3>
-
-          <p>
-            Pricing depends on the cloud platform, environment size, project complexity, implementation requirements and ongoing support scope.
-          </p>
-
-        </div>
-
-      </div>
-
+      <div class="col-lg-2 col-md-4 col-6"><div class="nb-process-card">
+        <span class="nb-step-number">STEP 06</span><i class="bi bi-gear"></i>
+        <h3>Operate</h3><p>Complete handover or begin agreed ongoing cloud support.</p>
+      </div></div>
     </div>
-
   </div>
-
 </section>
 
+<!-- ONGOING CLOUD SUPPORT -->
+<section id="managed-cloud-support" class="nb-section">
+  <div class="container">
+    <div class="nb-panel gradient">
+      <div class="row gy-4 gx-lg-5 align-items-center">
+        <div class="col-lg-6">
+          <div class="nb-label"><i class="bi bi-headset"></i> Monthly &amp; Annual Cloud Support</div>
+          <h2>Cloud operations beyond the initial deployment.</h2>
+          <p>Cloud environments require ongoing attention as workloads evolve, resource usage changes and new operational requirements emerge.</p>
+          <p>Nanobricks provides agreed cloud administration and maintenance arrangements for businesses that need continued technical assistance.</p>
+          <div class="d-flex flex-wrap gap-3 mt-4">
+            <a href="/#enquiry" class="btn btn-success" onclick="gtag('event','cloud_amc_enquiry');">Discuss Cloud Support <i class="bi bi-arrow-right"></i></a>
+            <a href="/services/managed-it/" class="btn btn-outline-success">Explore Managed IT</a>
+          </div>
+        </div>
 
-<section class="service-cta">
+        <div class="col-lg-6">
+          <div class="nb-two-grid nb-feature-grid">
+            <div class="nb-feature-item"><i class="bi bi-cloud-check"></i>Cloud Administration</div>
+            <div class="nb-feature-item"><i class="bi bi-activity"></i>Resource Health Reviews</div>
+            <div class="nb-feature-item"><i class="bi bi-person-lock"></i>Access Administration</div>
+            <div class="nb-feature-item"><i class="bi bi-database-check"></i>Backup Checks</div>
+            <div class="nb-feature-item"><i class="bi bi-shield-check"></i>Configuration Reviews</div>
+            <div class="nb-feature-item"><i class="bi bi-wallet2"></i>Cost Reviews</div>
+            <div class="nb-feature-item"><i class="bi bi-headset"></i>Technical Assistance</div>
+            <div class="nb-feature-item"><i class="bi bi-file-earmark-text"></i>Agreed Reporting</div>
+          </div>
+          <p class="nb-scope-note">Cloud consumption charges, software subscriptions and third-party services are separate unless included in the agreement. Monitoring frequency, support availability and response expectations are agreed in advance.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
+<!-- BUSINESS BENEFITS -->
+<section class="nb-section alt">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Why Choose Cloud Services With Nanobricks?</h2>
+      <p>Business-focused cloud implementation with attention to practical operations, security and long-term maintainability.</p>
+    </div>
+
+    <div class="row gy-4">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-clouds"></i></div>
+        <h3>Multi-Cloud Approach</h3>
+        <p>Evaluate AWS, Azure and Google Cloud according to your business needs and existing technology.</p>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-wallet2"></i></div>
+        <h3>Cost-Aware Solutions</h3>
+        <p>Consider workload requirements, resource sizing and recurring cloud expenditure during planning.</p>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-teal"><i class="bi bi-shield-check"></i></div>
+        <h3>Security-Aware Architecture</h3>
+        <p>Include appropriate identity, access, networking and security controls in the cloud design.</p>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-navy"><i class="bi bi-code-slash"></i></div>
+        <h3>Repeatable Infrastructure</h3>
+        <p>Use suitable automation and Infrastructure as Code practices to improve deployment consistency.</p>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-file-earmark-check"></i></div>
+        <h3>Clear Project Handover</h3>
+        <p>Define implementation deliverables, configuration documentation and operational responsibilities.</p>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-graph-up-arrow"></i></div>
+        <h3>Designed for Growth</h3>
+        <p>Plan infrastructure with future workload growth and business technology improvements in mind.</p>
+      </article></div>
+    </div>
+  </div>
+</section>
+
+<!-- RELATED SERVICES -->
+<section class="nb-section">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Connect Cloud With Your Complete IT Strategy</h2>
+      <p>Extend cloud infrastructure with software development, security, automation and ongoing technology support.</p>
+    </div>
+
+    <div class="row gy-4">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-cloud-lock"></i></div>
+        <h3>Cloud Security</h3>
+        <p>Review cloud security posture, identity permissions, resource exposure and workload security.</p>
+        <a href="/services/cloud-security/" class="nb-card-link">Explore Cloud Security <i class="bi bi-arrow-right"></i></a>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-teal"><i class="bi bi-git"></i></div>
+        <h3>DevOps &amp; Automation</h3>
+        <p>Improve infrastructure and software delivery through CI/CD, Terraform and deployment automation.</p>
+        <a href="/services/devops-automation/" class="nb-card-link">Explore DevOps <i class="bi bi-arrow-right"></i></a>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-headset"></i></div>
+        <h3>Managed IT Services</h3>
+        <p>Connect cloud operations with ongoing business IT administration and technical support.</p>
+        <a href="/services/managed-it/" class="nb-card-link">Explore Managed IT <i class="bi bi-arrow-right"></i></a>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-code-slash"></i></div>
+        <h3>Software Development</h3>
+        <p>Build business applications, websites, customer portals and cloud-hosted software solutions.</p>
+        <a href="/services/web-software/" class="nb-card-link">Explore Software Development <i class="bi bi-arrow-right"></i></a>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-teal"><i class="bi bi-database-check"></i></div>
+        <h3>Backup &amp; Business Continuity</h3>
+        <p>Improve business data protection and evaluate suitable backup and disaster recovery arrangements.</p>
+        <a href="/services/backup-continuity/" class="nb-card-link">Explore Backup &amp; Continuity <i class="bi bi-arrow-right"></i></a>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-lightbulb"></i></div>
+        <h3>IT Consulting</h3>
+        <p>Plan technology investments, cloud adoption, infrastructure modernization and future requirements.</p>
+        <a href="/services/it-consulting/" class="nb-card-link">Explore IT Consulting <i class="bi bi-arrow-right"></i></a>
+      </article></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="nb-section alt">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Frequently Asked Questions</h2>
+      <p>Common questions about cloud infrastructure, migration, pricing and ongoing support.</p>
+    </div>
+
+    <div class="nb-faq">
+      <details>
+        <summary>Which cloud platforms does Nanobricks support?</summary>
+        <div class="nb-faq-answer"><p>We work with Amazon Web Services, Microsoft Azure and Google Cloud based on the agreed technical requirements and project scope.</p></div>
+      </details>
+
+      <details>
+        <summary>Can you help us choose the right cloud platform?</summary>
+        <div class="nb-faq-answer"><p>Yes. We evaluate your applications, infrastructure, technology preferences, operational requirements and budget to recommend an appropriate approach.</p></div>
+      </details>
+
+      <details>
+        <summary>Can you migrate our existing servers and applications to the cloud?</summary>
+        <div class="nb-faq-answer"><p>Yes. We can assist with workload assessment, migration planning, environment preparation, implementation and verification, subject to compatibility and agreed scope.</p></div>
+      </details>
+
+      <details>
+        <summary>Can you review our existing cloud environment?</summary>
+        <div class="nb-faq-answer"><p>Yes. Cloud assessments can cover architecture, IAM, networking, resource usage, backup, operations, cost and configuration improvement opportunities.</p></div>
+      </details>
+
+      <details>
+        <summary>Do you provide cloud hosting for websites and applications?</summary>
+        <div class="nb-faq-answer"><p>Yes. We can plan and configure suitable hosting infrastructure for supported websites, applications and APIs. Hosting charges and maintenance responsibilities are defined separately.</p></div>
+      </details>
+
+      <details>
+        <summary>Can you help reduce our monthly cloud bill?</summary>
+        <div class="nb-faq-answer"><p>We can review usage, idle resources, storage and workload sizing to identify cost optimization opportunities. Actual savings depend on current usage and approved changes.</p></div>
+      </details>
+
+      <details>
+        <summary>Do you use Terraform and Infrastructure as Code?</summary>
+        <div class="nb-faq-answer"><p>Yes. Terraform and other suitable automation approaches can be included for repeatable deployments, infrastructure documentation and version-controlled configurations.</p></div>
+      </details>
+
+      <details>
+        <summary>Can you support hybrid or multi-cloud environments?</summary>
+        <div class="nb-faq-answer"><p>We can evaluate requirements across existing infrastructure and multiple cloud platforms, including networking, access, workload placement and operational support.</p></div>
+      </details>
+
+      <details>
+        <summary>Do you provide ongoing cloud administration and support?</summary>
+        <div class="nb-faq-answer"><p>Yes. Monthly or annual cloud support arrangements can include agreed administration, resource reviews, access changes, maintenance and technical assistance.</p></div>
+      </details>
+
+      <details>
+        <summary>Who owns the cloud account and infrastructure?</summary>
+        <div class="nb-faq-answer"><p>Account ownership and administrative responsibilities are defined in the agreement. Wherever practical, we recommend customer-owned cloud accounts with controlled access for authorized support activities.</p></div>
+      </details>
+
+      <details>
+        <summary>Are cloud provider charges included in your service pricing?</summary>
+        <div class="nb-faq-answer"><p>Cloud consumption, commercial subscriptions, licenses and third-party services are generally separate from Nanobricks implementation and support fees unless explicitly included in the agreement.</p></div>
+      </details>
+
+      <details>
+        <summary>How much does a cloud project cost?</summary>
+        <div class="nb-faq-answer"><p>Pricing depends on workload complexity, infrastructure requirements, migration activities, implementation scope and ongoing support needs. We prepare a customized proposal after assessment.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="nb-final-cta">
   <div class="container text-center">
-
-    <h2>
-      Planning a Cloud Project?
-    </h2>
-
-    <p>
-      Tell us about your current environment, cloud platform and business requirement.
-    </p>
+    <h2>Build Your Next Cloud Solution With Nanobricks.</h2>
+    <p>Planning a cloud migration, deploying a new application, reviewing existing infrastructure or looking for ongoing cloud support? Tell us about your requirements.</p>
 
     <div class="d-flex justify-content-center flex-wrap gap-3 mt-4">
-
-      <a href="/#it-assessment"
-         class="btn btn-light btn-lg">
-
-        Request Cloud Assessment
-
-      </a>
-
-      <a href="/#enquiry"
-         class="btn btn-outline-light btn-lg">
-
-        Submit Enquiry
-
-      </a>
-
+      <a href="/#enquiry" class="btn btn-light" onclick="gtag('event','cloud_final_enquiry');">Discuss Your Cloud Project <i class="bi bi-arrow-right"></i></a>
+      <a href="/it-assessment/" class="btn btn-outline-light" onclick="gtag('event','cloud_final_assessment');"><i class="bi bi-clipboard-check"></i>Request Cloud Assessment</a>
+      <a href="https://wa.me/917995720507?text=Hi%20Nanobricks%2C%20I%20would%20like%20to%20discuss%20Cloud%20Services%20for%20my%20business." class="btn btn-outline-light" target="_blank" rel="noopener" onclick="gtag('event','whatsapp_click',{service:'cloud_services'});"><i class="bi bi-whatsapp"></i>Chat on WhatsApp</a>
     </div>
-
   </div>
-
 </section>
-
 
 </main>
 
-
-<footer id="footer"
-        class="footer-premium">
-
+<!-- Shared footer fallback -->
+<footer id="footer" class="bg-dark text-white py-4">
   <div class="container">
-
-    <div class="row gy-4 align-items-start">
-
-      <div class="col-lg-4 col-md-6">
-
-        <a href="/"
-           class="footer-brand">
-
-          <img src="/assets/img/nano-log.png"
-               alt="Nanobricks"
-               class="footer-logo">
-
-          <span>
-            Nanobricks
-          </span>
-
-        </a>
-
-        <p class="footer-description">
-
-          Practical technology services for growing businesses across
-          Managed IT, Cloud, Cybersecurity, DevOps and Software Solutions.
-
-        </p>
-
-        <div class="footer-social">
-
-          <a href="https://www.linkedin.com/company/nanobricks"
-             target="_blank"
-             rel="noopener"
-             aria-label="Nanobricks LinkedIn">
-
-            <i class="bi bi-linkedin"></i>
-
-          </a>
-
-        </div>
-
+    <div class="row gy-3">
+      <div class="col-md-6">
+        <strong>Nanobricks</strong>
+        <div>Software &amp; Technology Solutions</div>
+        <div>Hyderabad, Telangana, India</div>
+        <div>We pay attention to every minute detail to solve the problem.</div>
       </div>
-
-
-      <div class="col-lg-5 col-md-6">
-
-        <h4 class="footer-heading">
-          Explore
-        </h4>
-
-        <div class="footer-links-grid">
-
-          <a href="/#services">Services</a>
-          <a href="/case-studies/">Case Studies</a>
-          <a href="/tools/">Tools</a>
-          <a href="/academy/">Academy</a>
-          <a href="/company-story/">Company Story</a>
-          <a href="/media/">Media & Press</a>
-          <a href="/#it-assessment">IT Assessment</a>
-          <a href="/#contact">Contact</a>
-          <a href="/privacy-policy/">Privacy Policy</a>
-          <a href="/terms/">Terms of Use</a>
-
-        </div>
-
+      <div class="col-md-6">
+        <a class="text-white" href="mailto:info@nanobricks.in">info@nanobricks.in</a><br>
+        <a class="text-white" href="tel:+917995720507">+91 79957 20507</a><br>
+        <a class="text-white" href="/privacy-policy/">Privacy Policy</a> |
+        <a class="text-white" href="/terms/">Terms of Use</a>
       </div>
-
-
-      <div class="col-lg-3 col-md-12">
-
-        <h4 class="footer-heading">
-          Contact
-        </h4>
-
-        <div class="footer-contact-item">
-
-          <i class="bi bi-geo-alt"></i>
-
-          <span>
-            Hyderabad, Telangana, India
-          </span>
-
-        </div>
-
-        <div class="footer-contact-item">
-
-          <i class="bi bi-telephone"></i>
-
-          <a href="tel:+917995720507">
-            +91 79957 20507
-          </a>
-
-        </div>
-
-        <div class="footer-contact-item">
-
-          <i class="bi bi-envelope"></i>
-
-          <a href="mailto:info@nanobricks.in">
-            info@nanobricks.in
-          </a>
-
-        </div>
-
-        <a href="https://wa.me/917995720507?text=Hi%20I%20would%20like%20to%20discuss%20Cloud%20Services"
-           class="footer-whatsapp"
-           target="_blank"
-           rel="noopener">
-
-          <i class="bi bi-whatsapp"></i>
-          WhatsApp
-
-        </a>
-
-      </div>
-
     </div>
-
-
-    <div class="footer-bottom">
-
-      <span>
-        © 2026 Nanobricks. All Rights Reserved.
-      </span>
-
-      <span>
-        Cloud Services • Hyderabad, India
-      </span>
-
-    </div>
-
+    <hr>
+    <small>&copy; 2027 Nanobricks. All Rights Reserved.</small>
   </div>
-
 </footer>
 
+<!-- Floating contact controls -->
+<div class="nb-floating-contact">
+  <a href="tel:+917995720507" class="nb-call"><i class="bi bi-telephone"></i>Call</a>
+  <a href="https://wa.me/917995720507?text=Hi%20Nanobricks%2C%20I%20would%20like%20to%20discuss%20Cloud%20Services." class="nb-whatsapp" target="_blank" rel="noopener" onclick="gtag('event','whatsapp_click',{service:'cloud_services'});"><i class="bi bi-whatsapp"></i>WhatsApp</a>
+</div>
 
-<a href="https://wa.me/917995720507?text=Hi%20I%20would%20like%20to%20discuss%20Cloud%20Services"
-   class="whatsapp-float"
-   target="_blank"
-   rel="noopener">
-
-  <i class="bi bi-whatsapp"></i>
-
-</a>
-
-
-<a href="#"
-   class="back-to-top d-flex align-items-center justify-content-center">
-
+<a href="#" class="back-to-top d-flex align-items-center justify-content-center" aria-label="Back to top">
   <i class="bi bi-arrow-up-short"></i>
-
 </a>
-
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script src="/assets/js/main.js"></script>
 
 </body>
-
 </html>
