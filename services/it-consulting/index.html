@@ -1,1354 +1,1259 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#102638">
 
-  <title>IT Consulting Services | Nanobricks</title>
+  <title>IT Consulting & Technology Advisory Services in Hyderabad | Nanobricks</title>
+  <meta name="description" content="Nanobricks provides IT consulting, technology assessments, infrastructure planning, cloud advisory, software consulting, procurement guidance, cybersecurity advisory and business technology modernization services.">
+  <link rel="canonical" href="https://nanobricks.in/services/it-consulting/">
 
-  <meta name="description"
-        content="Nanobricks provides practical IT consulting for cloud adoption, infrastructure, managed IT, cybersecurity, backup, software, automation and technology modernization.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="IT Consulting & Technology Advisory | Nanobricks">
+  <meta property="og:description" content="Make better technology decisions through practical IT assessments, technology planning and business-focused consulting from Nanobricks.">
+  <meta property="og:url" content="https://nanobricks.in/services/it-consulting/">
+  <meta property="og:image" content="https://nanobricks.in/assets/img/nano-log.png">
 
-  <link rel="canonical"
-        href="https://www.nanobricks.in/services/it-consulting/">
+  <link rel="icon" href="/assets/img/nano-log.png">
+  <link rel="apple-touch-icon" href="/assets/img/nano-log.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <meta property="og:title"
-        content="IT Consulting Services | Nanobricks">
-
-  <meta property="og:description"
-        content="Practical technology consulting for cloud, infrastructure, managed IT, security, software, automation and modernization.">
-
-  <meta property="og:type"
-        content="website">
-
-  <meta property="og:url"
-        content="https://www.nanobricks.in/services/it-consulting/">
-
-  <link href="/assets/img/nano-log.png" rel="icon">
-  <link href="/assets/img/nano-log.png" rel="apple-touch-icon">
-
-  <link
-    href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,600,600i,700,700i"
-    rel="stylesheet">
-
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-    rel="stylesheet">
-
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
-    rel="stylesheet">
-
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
   <link href="/assets/css/style.css" rel="stylesheet">
+  <link href="/assets/css/services.css?v=1.0.0" rel="stylesheet">
 
-  <style>
-
-    .service-hero {
-      margin-top: 72px;
-      padding: 100px 0 80px;
-      background: linear-gradient(135deg,#f8fbf8,#f3f8ff);
-      border-bottom: 1px solid #e7ece9;
-    }
-
-    .service-hero h1 {
-      font-size: 48px;
-      font-weight: 700;
-      color: #25372b;
-      margin-bottom: 18px;
-    }
-
-    .service-hero p {
-      font-size: 20px;
-      color: #647168;
-      line-height: 1.7;
-      max-width: 820px;
-    }
-
-    .service-label {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      color: #2fa93a;
-      font-weight: 700;
-      text-transform: uppercase;
-      font-size: 14px;
-      margin-bottom: 18px;
-    }
-
-    .hero-icon {
-      width: 180px;
-      height: 180px;
-      margin: auto;
-      background: #fff;
-      border-radius: 30px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 18px 60px rgba(0,0,0,.08);
-    }
-
-    .hero-icon i {
-      font-size: 75px;
-      color: #33bc3b;
-    }
-
-    .service-section {
-      padding: 80px 0;
-    }
-
-    .service-section.alt {
-      background: #f8faf9;
-    }
-
-    .service-card,
-    .related-card {
-      background: #fff;
-      border: 1px solid #e6ece7;
-      border-radius: 14px;
-      padding: 30px;
-      height: 100%;
-      box-shadow: 0 8px 28px rgba(0,0,0,.04);
-      transition: .25s ease;
-    }
-
-    .service-card:hover,
-    .related-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 16px 35px rgba(0,0,0,.07);
-    }
-
-    .service-icon {
-      width: 52px;
-      height: 52px;
-      border-radius: 12px;
-      background: #eff9f0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 20px;
-    }
-
-    .service-icon i {
-      color: #2fa93a;
-      font-size: 26px;
-    }
-
-    .service-card h3,
-    .related-card h3 {
-      font-size: 20px;
-      font-weight: 700;
-      color: #25372b;
-      margin-bottom: 12px;
-    }
-
-    .service-card p,
-    .related-card p {
-      color: #647168;
-      line-height: 1.7;
-      margin-bottom: 0;
-    }
-
-    .check-list {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-    }
-
-    .check-list li {
-      position: relative;
-      padding-left: 30px;
-      margin-bottom: 14px;
-      color: #647168;
-      line-height: 1.6;
-    }
-
-    .check-list li::before {
-      content: "✓";
-      position: absolute;
-      left: 0;
-      color: #2fa93a;
-      font-weight: 700;
-    }
-
-    .process-card {
-      background: #fff;
-      border: 1px solid #e6ece7;
-      border-radius: 14px;
-      padding: 28px;
-      height: 100%;
-      text-align: center;
-    }
-
-    .process-card span {
-      color: #33bc3b;
-      font-weight: 700;
-    }
-
-    .process-card h3 {
-      margin-top: 10px;
-      font-size: 20px;
-      font-weight: 700;
-      color: #25372b;
-    }
-
-    .process-card p {
-      color: #647168;
-      line-height: 1.7;
-      margin-bottom: 0;
-    }
-
-    .consulting-focus-box {
-      background: #fff;
-      border: 1px solid #e6ece7;
-      border-radius: 18px;
-      padding: 38px;
-      box-shadow: 0 12px 36px rgba(0,0,0,.05);
-    }
-
-    .consulting-focus-box h2 {
-      color: #25372b;
-      font-weight: 700;
-    }
-
-    .consulting-focus-box p {
-      color: #647168;
-      line-height: 1.75;
-    }
-
-    .consulting-highlight {
-      background: #f8faf9;
-      border: 1px solid #e6ece7;
-      border-radius: 14px;
-      padding: 26px;
-    }
-
-    .consulting-highlight h4 {
-      color: #25372b;
-      font-weight: 700;
-      font-size: 18px;
-      margin-bottom: 18px;
-    }
-
-    .consulting-highlight p {
-      color: #5e6d63;
-      margin-bottom: 11px;
-    }
-
-    .consulting-highlight i {
-      color: #33bc3b;
-      margin-right: 8px;
-    }
-
-    .service-cta {
-      background: #1f6f2b;
-      color: #fff;
-      padding: 80px 0;
-    }
-
-    .service-cta h2 {
-      color: #fff;
-      font-weight: 700;
-    }
-
-    .service-cta p {
-      color: rgba(255,255,255,.88);
-      font-size: 18px;
-    }
-
-    /* PREMIUM FOOTER */
-
-    .footer-premium {
-      background: #0d1726;
-      color: #cbd5e1;
-      padding: 46px 0 18px;
-    }
-
-    .footer-brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-      color: #fff;
-      text-decoration: none;
-      margin-bottom: 16px;
-    }
-
-    .footer-logo {
-      width: 42px;
-      height: 42px;
-      object-fit: contain;
-      background: #fff;
-      border-radius: 10px;
-      padding: 5px;
-    }
-
-    .footer-brand span {
-      font-family: "Raleway", sans-serif;
-      font-size: 23px;
-      font-weight: 700;
-    }
-
-    .footer-description {
-      max-width: 340px;
-      color: #94a3b8;
-      line-height: 1.7;
-      font-size: 14px;
-      margin-bottom: 18px;
-    }
-
-    .footer-social a {
-      width: 36px;
-      height: 36px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      border: 1px solid rgba(255,255,255,.10);
-      background: rgba(255,255,255,.04);
-      color: #e2e8f0;
-      border-radius: 9px;
-      text-decoration: none;
-    }
-
-    .footer-social a:hover {
-      background: #1f6f2b;
-      border-color: #1f6f2b;
-      color: #fff;
-    }
-
-    .footer-heading {
-      color: #fff;
-      font-size: 15px;
-      font-weight: 700;
-      margin: 4px 0 17px;
-    }
-
-    .footer-links-grid {
-      display: grid;
-      grid-template-columns: repeat(2,minmax(0,1fr));
-      gap: 10px 24px;
-    }
-
-    .footer-links-grid a,
-    .footer-contact-item a {
-      color: #aeb9c8;
-      text-decoration: none;
-      font-size: 14px;
-    }
-
-    .footer-links-grid a:hover,
-    .footer-contact-item a:hover {
-      color: #fff;
-    }
-
-    .footer-contact-item {
-      display: flex;
-      gap: 10px;
-      color: #aeb9c8;
-      font-size: 14px;
-      margin-bottom: 12px;
-    }
-
-    .footer-contact-item i {
-      color: #49c354;
-    }
-
-    .footer-whatsapp {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      margin-top: 5px;
-      padding: 8px 13px;
-      border-radius: 9px;
-      border: 1px solid rgba(73,195,84,.35);
-      background: rgba(73,195,84,.08);
-      color: #67d970;
-      text-decoration: none;
-      font-size: 13px;
-      font-weight: 600;
-    }
-
-    .footer-whatsapp:hover {
-      background: #25D366;
-      color: #fff;
-    }
-
-    .footer-bottom {
-      margin-top: 34px;
-      padding-top: 17px;
-      border-top: 1px solid rgba(255,255,255,.08);
-      display: flex;
-      justify-content: space-between;
-      gap: 16px;
-      color: #718096;
-      font-size: 12.5px;
-    }
-
-    @media(max-width:768px) {
-
-      .service-hero h1 {
-        font-size: 34px;
-      }
-
-      .service-hero p {
-        font-size: 17px;
-      }
-
-      .hero-icon {
-        width: 140px;
-        height: 140px;
-      }
-
-      .footer-links-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-
-      .footer-bottom {
-        flex-direction: column;
-      }
-
-    }
-
-  </style>
-
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-MSKW1ESHK7"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-MSKW1ESHK7');
+  </script>
 </head>
 
-<body>
+<body class="nb-service-page">
 
-
-<header id="header"
-        class="fixed-top d-flex align-items-center">
-
-  <div class="container d-flex align-items-center justify-content-between">
-
-    <div class="logo">
-
-      <a href="/">
-        <img src="/assets/img/nano-log.png"
-             alt="Nanobricks"
-             height="40">
-      </a>
-
-    </div>
-
-
-    <nav id="navbar" class="navbar">
-
-      <ul>
-
-        <li>
-          <a href="/">Home</a>
-        </li>
-
-
-        <li class="dropdown">
-
-          <a class="active" href="/#services">
-
-            <span>Services</span>
-            <i class="bi bi-chevron-down"></i>
-
-          </a>
-
-          <ul>
-
-            <li>
-              <a href="/services/managed-it/">
-                Managed IT & AMC
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/business-it-setup/">
-                Business IT Setup
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/cloud-services/">
-                Cloud Services
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/cloud-security/">
-                Cloud Security
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/devops-automation/">
-                DevOps & Automation
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/cybersecurity/">
-                Cybersecurity
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/web-software/">
-                Web & Software
-              </a>
-            </li>
-
-            <li>
-              <a href="/services/backup-continuity/">
-                Backup & Continuity
-              </a>
-            </li>
-
-            <li>
-              <a class="active"
-                 href="/services/it-consulting/">
-                IT Consulting
-              </a>
-            </li>
-
-          </ul>
-
-        </li>
-
-
-        <li class="dropdown">
-
-          <a href="/tools/">
-
-            <span>Tools</span>
-            <i class="bi bi-chevron-down"></i>
-
-          </a>
-
-          <ul>
-
-            <li>
-              <a href="/tools/">All Tools</a>
-            </li>
-
-            <li>
-              <a href="/tools/endpoint-assessment/">
-                Endpoint Assessment
-              </a>
-            </li>
-
-            <li>
-              <a href="/tools/pdf/">
-                PDF Tools
-              </a>
-            </li>
-
-          </ul>
-
-        </li>
-
-
-        <li class="dropdown">
-
-          <a href="/case-studies/">
-
-            <span>Case Studies</span>
-            <i class="bi bi-chevron-down"></i>
-
-          </a>
-
-          <ul>
-
-            <li>
-              <a href="/case-studies/">
-                All Case Studies
-              </a>
-            </li>
-
-            <li>
-              <a href="/case-studies/small-business-it-standardization/">
-                Small Business IT Standardization
-              </a>
-            </li>
-
-            <li>
-              <a href="/case-studies/mid-size-business-it-standardization/">
-                Growing Business IT Modernization
-              </a>
-            </li>
-
-          </ul>
-
-        </li>
-
-
-        <li>
-          <a href="/#about">About</a>
-        </li>
-
-        <li>
-          <a href="/company-story/">Company Story</a>
-        </li>
-
-        <li>
-          <a href="/academy/">Academy</a>
-        </li>
-
-        <li>
-          <a href="/#contact">Contact</a>
-        </li>
-
-        <li>
-
-          <a class="getstarted"
-             href="/#it-assessment">
-
-            Request IT Assessment
-
-          </a>
-
-        </li>
-
-      </ul>
-
-      <i class="bi bi-list mobile-nav-toggle"></i>
-
+<!-- Shared header fallback -->
+<header id="header" class="fixed-top">
+  <div class="container d-flex flex-wrap align-items-center justify-content-between py-2">
+    <a href="/" class="d-flex align-items-center gap-2">
+      <img src="/assets/img/nano-log.png" alt="Nanobricks" width="46">
+      <strong>Nanobricks</strong>
+    </a>
+    <nav aria-label="Main navigation" class="d-flex flex-wrap gap-3">
+      <a href="/">Home</a>
+      <a href="/#services">Services</a>
+      <a href="/tools/">Tools</a>
+      <a href="/case-studies/">Case Studies</a>
+      <a href="/academy/">Academy</a>
+      <a href="/#contact">Contact</a>
     </nav>
-
   </div>
-
 </header>
 
+<main id="nb-main">
 
-<section class="service-hero">
-
+<!-- HERO -->
+<section class="nb-hero">
   <div class="container">
+    <nav class="nb-breadcrumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a>
+      <i class="bi bi-chevron-right"></i>
+      <a href="/#services">Services</a>
+      <i class="bi bi-chevron-right"></i>
+      <span aria-current="page">IT Consulting</span>
+    </nav>
 
-    <div class="row align-items-center gy-4">
-
-      <div class="col-lg-8">
-
-        <div class="service-label">
-
-          <i class="bi bi-lightbulb"></i>
-          Nanobricks Technology Services
-
+    <div class="row gy-4 gx-lg-5 align-items-center">
+      <div class="col-lg-6 nb-hero-content">
+        <div class="nb-label">
+          <i class="bi bi-lightbulb"></i> Nanobricks IT Consulting
         </div>
 
-        <h1>
-          IT Consulting
-        </h1>
+        <h1>Make better IT decisions.<span>Build a smarter business.</span></h1>
 
-        <p>
-
-          Practical technology guidance for businesses planning
-          cloud adoption, infrastructure improvements, security,
-          managed IT, software projects or technology modernization.
-
+        <p class="nb-hero-description">
+          Not sure what technology your business actually needs?
+          Nanobricks helps you understand your existing environment,
+          evaluate practical technology options and plan investments
+          across software, infrastructure, cloud, security and ongoing IT support.
         </p>
 
-        <div class="d-flex flex-wrap gap-3 mt-4">
-
-          <a href="/#it-assessment"
-             class="btn btn-success btn-lg">
-
-            Request IT Assessment
-
+        <div class="nb-hero-buttons">
+          <a href="/it-assessment/" class="btn btn-success" onclick="gtag('event','it_consulting_assessment_click');">
+            Request IT Assessment <i class="bi bi-arrow-right"></i>
           </a>
-
-          <a href="#consulting-services"
-             class="btn btn-outline-dark btn-lg">
-
-            Explore Consulting Services
-
+          <a href="#consulting-services" class="btn btn-outline-dark">
+            Explore Our Services
           </a>
-
         </div>
 
-      </div>
-
-
-      <div class="col-lg-4 text-center">
-
-        <div class="hero-icon">
-          <i class="bi bi-lightbulb"></i>
+        <div class="nb-hero-notes">
+          <span><i class="bi bi-check-circle"></i> Business-Focused Guidance</span>
+          <span><i class="bi bi-check-circle"></i> Practical Recommendations</span>
+          <span><i class="bi bi-check-circle"></i> Technology Planning</span>
         </div>
-
       </div>
 
+      <div class="col-lg-6 nb-hero-visual-column">
+        <div class="nb-hero-visual">
+          <div class="nb-visual-brand">
+            <img src="/assets/img/nano-log.png" alt="Nanobricks logo">
+            <div>
+              <strong>NANOBRICKS</strong>
+              <span>IT Consulting &amp; Advisory</span>
+            </div>
+          </div>
+
+          <div class="nb-visual-grid">
+            <div class="nb-visual-tile nb-blue">
+              <i class="bi bi-clipboard-data"></i>
+              <h3>IT Assessment</h3>
+              <p>Understand your current technology and identify gaps.</p>
+            </div>
+
+            <div class="nb-visual-tile nb-green">
+              <i class="bi bi-signpost-split"></i>
+              <h3>Technology Strategy</h3>
+              <p>Plan practical technology investments and improvements.</p>
+            </div>
+
+            <div class="nb-visual-tile nb-teal">
+              <i class="bi bi-diagram-3"></i>
+              <h3>Solution Planning</h3>
+              <p>Evaluate suitable software, cloud and infrastructure options.</p>
+            </div>
+
+            <div class="nb-visual-tile nb-navy">
+              <i class="bi bi-graph-up-arrow"></i>
+              <h3>Business Modernization</h3>
+              <p>Improve everyday operations through appropriate technology.</p>
+            </div>
+          </div>
+
+          <div class="nb-visual-caption">
+            Understand. Assess. Recommend. Plan. Improve.
+          </div>
+        </div>
+      </div>
     </div>
-
   </div>
-
 </section>
 
-
-<main>
-
-
-<section id="consulting-services"
-         class="service-section alt">
-
+<!-- CONSULTING SERVICES -->
+<section id="consulting-services" class="nb-section alt">
   <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        Technology Consulting Services
-      </h2>
-
-      <p>
-        Practical guidance aligned with business requirements and existing technology.
-      </p>
-
+    <div class="nb-section-heading">
+      <h2>Our IT Consulting &amp; Advisory Services</h2>
+      <p>Practical technology guidance aligned with your business requirements, existing environment, operational priorities and budget.</p>
     </div>
-
 
     <div class="row gy-4">
-
       <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-cloud"></i>
-          </div>
-
-          <h3>Cloud Consulting</h3>
-
-          <p>
-            Cloud adoption, architecture, migration and operational planning.
-          </p>
-
-        </div>
-
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-clipboard-data"></i></div>
+          <h3>Business IT Assessment</h3>
+          <p>Understand your existing technology environment and identify practical opportunities for improvement.</p>
+          <ul class="nb-checklist">
+            <li>Computer and infrastructure reviews</li>
+            <li>Software and application assessment</li>
+            <li>Security and operational gap reviews</li>
+            <li>Prioritized IT recommendations</li>
+          </ul>
+        </article>
       </div>
 
-
       <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-tools"></i>
-          </div>
-
-          <h3>Managed IT Planning</h3>
-
-          <p>
-            Define practical support models for users, devices and infrastructure.
-          </p>
-
-        </div>
-
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-signpost-split"></i></div>
+          <h3>Technology Strategy &amp; Roadmaps</h3>
+          <p>Establish a practical technology improvement plan aligned with your organization's current and future needs.</p>
+          <ul class="nb-checklist">
+            <li>Short-term technology priorities</li>
+            <li>Long-term IT improvement planning</li>
+            <li>Technology investment roadmaps</li>
+            <li>Implementation prioritization</li>
+          </ul>
+        </article>
       </div>
 
-
       <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-shield-check"></i>
-          </div>
-
-          <h3>Security Consulting</h3>
-
-          <p>
-            Identify practical security priorities, risks and improvement opportunities.
-          </p>
-
-        </div>
-
+        <article class="nb-card">
+          <div class="nb-card-icon nb-teal"><i class="bi bi-hdd-network"></i></div>
+          <h3>IT Infrastructure Consulting</h3>
+          <p>Plan suitable office, network, server and storage infrastructure around your business requirements.</p>
+          <ul class="nb-checklist">
+            <li>Workstation and server planning</li>
+            <li>Network and connectivity requirements</li>
+            <li>Centralized storage evaluation</li>
+            <li>Infrastructure upgrade recommendations</li>
+          </ul>
+        </article>
       </div>
 
-
       <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-diagram-3"></i>
-          </div>
-
-          <h3>Infrastructure Planning</h3>
-
-          <p>
-            Review compute, networking, storage, backup and infrastructure requirements.
-          </p>
-
-        </div>
-
+        <article class="nb-card">
+          <div class="nb-card-icon nb-navy"><i class="bi bi-cart-check"></i></div>
+          <h3>Technology Procurement Advisory</h3>
+          <p>Evaluate suitable hardware, software and technology products before making purchasing decisions.</p>
+          <ul class="nb-checklist">
+            <li>Computer and hardware selection</li>
+            <li>Software product evaluation</li>
+            <li>Technical specification recommendations</li>
+            <li>Supplier and quotation comparisons</li>
+          </ul>
+        </article>
       </div>
 
-
       <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-code-slash"></i>
-          </div>
-
-          <h3>Software Advisory</h3>
-
-          <p>
-            Review digital requirements before starting software or web projects.
-          </p>
-
-        </div>
-
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-code-slash"></i></div>
+          <h3>Software &amp; Digital Solution Consulting</h3>
+          <p>Understand business requirements before investing in custom software, websites or digital applications.</p>
+          <ul class="nb-checklist">
+            <li>Software requirement analysis</li>
+            <li>Custom versus commercial software evaluation</li>
+            <li>Application feasibility assessment</li>
+            <li>Software project planning</li>
+          </ul>
+        </article>
       </div>
 
-
       <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-arrow-repeat"></i>
-          </div>
-
-          <h3>Technology Modernization</h3>
-
-          <p>
-            Identify opportunities to improve outdated or manual technology processes.
-          </p>
-
-        </div>
-
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-cloud"></i></div>
+          <h3>Cloud Consulting &amp; Adoption Strategy</h3>
+          <p>Evaluate whether cloud infrastructure and services are suitable for your applications and business operations.</p>
+          <ul class="nb-checklist">
+            <li>Cloud readiness assessment</li>
+            <li>AWS, Azure and Google Cloud evaluation</li>
+            <li>Cloud architecture and migration planning</li>
+            <li>Cloud operating cost considerations</li>
+          </ul>
+        </article>
       </div>
 
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-teal"><i class="bi bi-shield-check"></i></div>
+          <h3>Cybersecurity &amp; Compliance Advisory</h3>
+          <p>Understand important security risks and establish practical control improvement priorities.</p>
+          <ul class="nb-checklist">
+            <li>Business security risk reviews</li>
+            <li>Security product and control planning</li>
+            <li>Compliance readiness considerations</li>
+            <li>Security improvement roadmaps</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-navy"><i class="bi bi-key"></i></div>
+          <h3>IT Asset &amp; Software Licensing Advisory</h3>
+          <p>Improve visibility into technology assets, software usage and business licensing requirements.</p>
+          <ul class="nb-checklist">
+            <li>Hardware and software inventory planning</li>
+            <li>Microsoft licensing requirement reviews</li>
+            <li>Business software subscription evaluation</li>
+            <li>Renewal and replacement planning</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-arrow-repeat"></i></div>
+          <h3>Business Process &amp; Automation Consulting</h3>
+          <p>Identify repetitive work and evaluate suitable digital solutions to improve everyday business processes.</p>
+          <ul class="nb-checklist">
+            <li>Existing workflow reviews</li>
+            <li>Manual process assessment</li>
+            <li>Automation opportunity identification</li>
+            <li>Application integration planning</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-database-check"></i></div>
+          <h3>Backup &amp; Business Continuity Consulting</h3>
+          <p>Evaluate business data protection requirements and prepare practical backup and recovery strategies.</p>
+          <ul class="nb-checklist">
+            <li>Critical business data identification</li>
+            <li>Backup solution evaluation</li>
+            <li>Recovery-readiness planning</li>
+            <li>Business continuity considerations</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-teal"><i class="bi bi-wallet2"></i></div>
+          <h3>IT Budgeting &amp; Cost Optimization</h3>
+          <p>Understand technology spending and identify opportunities to improve expenditure planning.</p>
+          <ul class="nb-checklist">
+            <li>Technology cost reviews</li>
+            <li>Hardware and software budget planning</li>
+            <li>Subscription and cloud cost evaluation</li>
+            <li>Investment prioritization</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-calendar-check"></i></div>
+          <h3>Ongoing IT Advisory &amp; Managed IT Planning</h3>
+          <p>Receive periodic technology guidance and assistance with future IT decisions and support requirements.</p>
+          <ul class="nb-checklist">
+            <li>Managed IT service planning</li>
+            <li>Periodic technology reviews</li>
+            <li>Upcoming investment guidance</li>
+            <li>Ongoing technology improvement planning</li>
+          </ul>
+        </article>
+      </div>
     </div>
-
   </div>
-
 </section>
 
-
-<section class="service-section">
-
+<!-- CONSULTING MODEL -->
+<section class="nb-section">
   <div class="container">
+    <div class="nb-section-heading">
+      <h2>Start With the Requirement, Not the Technology</h2>
+      <p>The right solution begins with understanding your business, rather than selecting a product or technology before evaluating the requirement.</p>
+    </div>
 
-    <div class="consulting-focus-box">
+    <div class="row gy-4 align-items-center">
+      <div class="col-lg-6">
+        <div class="nb-panel gradient">
+          <h2>Better decisions before bigger investments.</h2>
+          <p>Businesses often know their existing technology needs improvement but may not know which changes will provide the most practical value.</p>
 
-      <div class="row align-items-center gy-4">
-
-        <div class="col-lg-7">
-
-          <div class="service-label">
-
-            <i class="bi bi-lightbulb"></i>
-            Practical Technology Decisions
-
+          <div class="nb-panel-item">
+            <i class="bi bi-chat-dots"></i>
+            <div>
+              <strong>Understand Your Business</strong>
+              <p>Review your objectives, employees, existing technology and operational challenges.</p>
+            </div>
           </div>
 
-          <h2>
-            Start With the Requirement, Not the Technology
-          </h2>
+          <div class="nb-panel-item">
+            <i class="bi bi-search"></i>
+            <div>
+              <strong>Identify Meaningful Gaps</strong>
+              <p>Understand where technology limitations, manual processes and security risks affect operations.</p>
+            </div>
+          </div>
 
-          <p>
+          <div class="nb-panel-item">
+            <i class="bi bi-lightbulb"></i>
+            <div>
+              <strong>Evaluate Practical Solutions</strong>
+              <p>Consider suitable technology options, implementation complexity, benefits and costs.</p>
+            </div>
+          </div>
 
-            Businesses often know they need better technology,
-            but may not know whether the right next step is cloud,
-            managed IT, security, automation or a new software solution.
+          <div class="nb-panel-item">
+            <i class="bi bi-signpost-split"></i>
+            <div>
+              <strong>Create an Improvement Roadmap</strong>
+              <p>Establish technology priorities and a phased approach to approved implementation activities.</p>
+            </div>
+          </div>
+        </div>
+      </div>
 
-          </p>
+      <div class="col-lg-6">
+        <div class="nb-showcase">
+          <div class="nb-showcase-header">
+            <div class="nb-showcase-brand">
+              <img src="/assets/img/nano-log.png" alt=""> Nanobricks
+            </div>
+            <span>Business Technology Model</span>
+          </div>
 
-          <p>
+          <div class="nb-showcase-body">
+            <div class="nb-showcase-title">Your Complete IT Environment</div>
 
-            Nanobricks can review your current environment,
-            understand the business requirement and help identify
-            practical technology options before implementation begins.
+            <div class="nb-two-grid">
+              <div class="nb-module">
+                <i class="bi bi-pc-display"></i>
+                <strong>Devices &amp; Infrastructure</strong>
+                <span>Computers, networking and workplace technology</span>
+              </div>
 
-          </p>
+              <div class="nb-module">
+                <i class="bi bi-window-stack"></i>
+                <strong>Business Applications</strong>
+                <span>Software, websites and digital workflows</span>
+              </div>
+
+              <div class="nb-module">
+                <i class="bi bi-cloud"></i>
+                <strong>Cloud &amp; Collaboration</strong>
+                <span>Cloud services, business email and information sharing</span>
+              </div>
+
+              <div class="nb-module">
+                <i class="bi bi-shield-check"></i>
+                <strong>Security &amp; Access</strong>
+                <span>Security controls, identities and data protection</span>
+              </div>
+
+              <div class="nb-module">
+                <i class="bi bi-database-check"></i>
+                <strong>Backup &amp; Recovery</strong>
+                <span>Business information protection and resilience</span>
+              </div>
+
+              <div class="nb-module">
+                <i class="bi bi-gear"></i>
+                <strong>Operations &amp; Support</strong>
+                <span>Maintenance, automation and ongoing IT administration</span>
+              </div>
+            </div>
+
+            <div class="nb-workflow">
+              <span>Assess</span><i class="bi bi-arrow-right"></i>
+              <span>Recommend</span><i class="bi bi-arrow-right"></i>
+              <span>Implement</span><i class="bi bi-arrow-right"></i>
+              <span>Improve</span>
+            </div>
+          </div>
+
+          <div class="nb-showcase-caption">Illustrative business technology model. Actual consulting coverage depends on the organization, existing technology and agreed objectives.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-4">
+      <a href="/it-assessment/" class="btn btn-success" onclick="gtag('event','business_it_assessment_enquiry');">
+        Understand Your Current IT Environment <i class="bi bi-arrow-right"></i>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- BUSINESS CHALLENGES -->
+<section class="nb-section alt">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>What Technology Challenges Are You Facing?</h2>
+      <p>Our consulting services help businesses evaluate common technology problems and identify practical next steps.</p>
+    </div>
+
+    <div class="row gy-4">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-building-add"></i></div>
+        <h3>Setting Up a New Business?</h3>
+        <p>Plan computers, software, business email, networking, websites and initial security requirements before opening your office.</p>
+        <a href="/services/business-it-setup/" class="nb-card-link">Explore Business IT Setup <i class="bi bi-arrow-right"></i></a>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-pc-display"></i></div>
+        <h3>Dealing With Slow or Outdated Systems?</h3>
+        <p>Evaluate existing devices, software and infrastructure to identify appropriate upgrades or replacements.</p>
+        <a href="/it-assessment/" class="nb-card-link">Request an IT Assessment <i class="bi bi-arrow-right"></i></a>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-teal"><i class="bi bi-wallet2"></i></div>
+        <h3>Spending Too Much on Technology?</h3>
+        <p>Review subscriptions, hardware requirements, cloud consumption and recurring IT expenses.</p>
+        <a href="/#enquiry" class="nb-card-link">Discuss IT Cost Reviews <i class="bi bi-arrow-right"></i></a>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-navy"><i class="bi bi-file-earmark-spreadsheet"></i></div>
+        <h3>Managing Everything Manually?</h3>
+        <p>Evaluate opportunities to replace repetitive spreadsheet-based activities and manual workflows with suitable software or automation.</p>
+        <a href="/services/web-software/" class="nb-card-link">Explore Software Solutions <i class="bi bi-arrow-right"></i></a>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-shield-exclamation"></i></div>
+        <h3>Concerned About Security or Data Loss?</h3>
+        <p>Understand existing security controls, business data protection and backup improvement requirements.</p>
+        <a href="/services/cybersecurity/" class="nb-card-link">Explore Cybersecurity <i class="bi bi-arrow-right"></i></a>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-headset"></i></div>
+        <h3>Need Reliable IT Support?</h3>
+        <p>Evaluate suitable ongoing technology support arrangements for your employees, systems and infrastructure.</p>
+        <a href="/services/managed-it/" class="nb-card-link">Explore Managed IT <i class="bi bi-arrow-right"></i></a>
+      </article></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROCUREMENT ADVISORY -->
+<section id="technology-procurement" class="nb-section">
+  <div class="container">
+    <div class="nb-panel soft">
+      <div class="row gy-4 gx-lg-5 align-items-center">
+        <div class="col-lg-6">
+          <div class="nb-label">
+            <i class="bi bi-cart-check"></i> Technology Procurement Advisory
+          </div>
+
+          <h2>Invest in the technology your business actually needs.</h2>
+
+          <p>Choosing computers, software licenses, cloud services and security products can become complicated when technical requirements and long-term costs are unclear.</p>
+
+          <p>Nanobricks can assist with requirement analysis, product evaluation, specification planning, quotation comparisons and procurement coordination.</p>
+
+          <a href="/#enquiry" class="btn btn-success" onclick="gtag('event','technology_procurement_enquiry');">
+            Discuss Your Technology Purchase <i class="bi bi-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="nb-two-grid nb-feature-grid">
+            <div class="nb-feature-item"><i class="bi bi-laptop"></i>Laptops &amp; Desktops</div>
+            <div class="nb-feature-item"><i class="bi bi-server"></i>Servers &amp; Storage</div>
+            <div class="nb-feature-item"><i class="bi bi-router"></i>Networking Equipment</div>
+            <div class="nb-feature-item"><i class="bi bi-printer"></i>Printers &amp; Peripherals</div>
+            <div class="nb-feature-item"><i class="bi bi-microsoft"></i>Microsoft Licensing</div>
+            <div class="nb-feature-item"><i class="bi bi-envelope-check"></i>Business Email Solutions</div>
+            <div class="nb-feature-item"><i class="bi bi-shield-check"></i>Security Products</div>
+            <div class="nb-feature-item"><i class="bi bi-cloud"></i>Cloud &amp; Software Services</div>
+          </div>
+
+          <p class="nb-scope-note">Product pricing, availability, licensing, warranty terms and supplier arrangements are confirmed before procurement. Any applicable commercial supplier relationship should be disclosed during the engagement.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DIGITAL TRANSFORMATION -->
+<section id="digital-transformation" class="nb-section alt">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Modernize Your Business With Practical Technology</h2>
+      <p>Digital transformation does not always require replacing everything. Meaningful improvements can begin with individual processes and existing technology.</p>
+    </div>
+
+    <div class="row gy-4">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-globe2"></i></div>
+        <h3>Professional Digital Presence</h3>
+        <p>Plan business websites, domains, professional email and suitable customer-facing digital platforms.</p>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-window-stack"></i></div>
+        <h3>Business Application Modernization</h3>
+        <p>Evaluate opportunities to improve existing applications or introduce suitable custom software.</p>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-teal"><i class="bi bi-people"></i></div>
+        <h3>Workplace Collaboration</h3>
+        <p>Improve how employees access information, communicate and collaborate using appropriate business technology.</p>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-navy"><i class="bi bi-arrow-repeat"></i></div>
+        <h3>Process Automation</h3>
+        <p>Identify repetitive administration, reporting and information-processing activities suitable for automation.</p>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-bar-chart-line"></i></div>
+        <h3>Data &amp; Reporting Improvements</h3>
+        <p>Evaluate practical reporting, dashboards and information visibility requirements for business decision-making.</p>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-cloud-arrow-up"></i></div>
+        <h3>Cloud &amp; Infrastructure Modernization</h3>
+        <p>Determine whether suitable cloud services, upgraded infrastructure or hybrid solutions can improve operations.</p>
+      </article></div>
+    </div>
+  </div>
+</section>
+
+<!-- IT ASSESSMENT -->
+<section id="business-it-assessment" class="nb-section">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Understand Your Business IT Environment</h2>
+      <p>A structured assessment can establish a clearer picture of your technology assets, operational challenges and improvement priorities.</p>
+    </div>
+
+    <div class="row gy-4">
+      <div class="col-lg-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-blue"><i class="bi bi-clipboard-check"></i></div>
+          <h3>What an IT Assessment Can Cover</h3>
+          <p>Assessment activities are selected according to the organization's existing technology and requirements.</p>
+
+          <ul class="nb-checklist">
+            <li>Existing computers and technology assets</li>
+            <li>Operating systems and software inventory</li>
+            <li>Software licensing considerations</li>
+            <li>Business email and collaboration platforms</li>
+            <li>Office networking and connectivity</li>
+            <li>Shared storage and information access</li>
+            <li>Endpoint security and access controls</li>
+            <li>Backup and recovery arrangements</li>
+            <li>Cloud infrastructure and applications</li>
+            <li>Existing support and maintenance practices</li>
+          </ul>
+
+          <a href="/it-assessment/" class="btn btn-success mt-auto" onclick="gtag('event','detailed_it_assessment_enquiry');">
+            Request Business IT Assessment
+          </a>
+        </article>
+      </div>
+
+      <div class="col-lg-6">
+        <article class="nb-card">
+          <div class="nb-card-icon nb-green"><i class="bi bi-file-earmark-text"></i></div>
+          <h3>What You Can Receive</h3>
+          <p>Depending on the agreed assessment scope, findings and recommendations can include:</p>
+
+          <ul class="nb-checklist">
+            <li>Summary of the current technology environment</li>
+            <li>Technology asset and configuration information</li>
+            <li>Observed operational and security gaps</li>
+            <li>Hardware and software improvement suggestions</li>
+            <li>Technology standardization recommendations</li>
+            <li>Prioritized improvement opportunities</li>
+            <li>Indicative implementation requirements</li>
+            <li>Technology procurement considerations</li>
+            <li>Ongoing maintenance recommendations</li>
+            <li>Assessment limitations and next steps</li>
+          </ul>
+
+          <a href="/#enquiry" class="btn btn-outline-success mt-auto">
+            Discuss Assessment Requirements
+          </a>
+        </article>
+      </div>
+    </div>
+
+    <p class="nb-center-note">Assessment scope, reporting depth, delivery schedule and fees are agreed before work begins. Submitting an assessment enquiry does not automatically initiate a paid engagement.</p>
+  </div>
+</section>
+
+<!-- NANOBRICKS PRODUCT -->
+<section class="nb-section alt">
+  <div class="container">
+    <div class="row gy-4 align-items-center">
+      <div class="col-lg-7">
+        <div class="nb-panel gradient">
+          <div class="nb-label">
+            <i class="bi bi-pc-display"></i> Nanobricks Software Products
+          </div>
+
+          <h2>Make technology assessments more informative.</h2>
+
+          <p>Nanobricks develops practical software products and utilities that support selected technology assessment and administrative activities.</p>
+
+          <p>Endpoint360 helps collect Windows device information and provides local reporting across supported system inventory, health and security configuration checks.</p>
 
           <div class="d-flex flex-wrap gap-3 mt-4">
-
-            <a href="/#it-assessment"
-               class="btn btn-success">
-
-              Request IT Assessment
-
+            <a href="/tools/endpoint360/" class="btn btn-success" onclick="gtag('event','consulting_endpoint360_click');">
+              Explore Endpoint360 <i class="bi bi-arrow-right"></i>
             </a>
-
-            <a href="/#enquiry"
-               class="btn btn-outline-success">
-
-              Discuss Requirement
-
-            </a>
-
+            <a href="/tools/" class="btn btn-outline-success">Explore All Tools</a>
           </div>
 
+          <p class="nb-scope-note mt-3">Endpoint360 supports read-only local endpoint assessments. It does not replace a comprehensive IT audit, formal compliance certification or continuous endpoint management platform.</p>
         </div>
-
-
-        <div class="col-lg-5">
-
-          <div class="consulting-highlight">
-
-            <h4>
-              Consulting Areas
-            </h4>
-
-            <p><i class="bi bi-check-circle-fill"></i> Cloud adoption</p>
-            <p><i class="bi bi-check-circle-fill"></i> Managed IT</p>
-            <p><i class="bi bi-check-circle-fill"></i> Security</p>
-            <p><i class="bi bi-check-circle-fill"></i> Infrastructure</p>
-            <p><i class="bi bi-check-circle-fill"></i> Backup & recovery</p>
-            <p><i class="bi bi-check-circle-fill"></i> Software projects</p>
-            <p><i class="bi bi-check-circle-fill"></i> Automation</p>
-
-          </div>
-
-        </div>
-
       </div>
 
-    </div>
+      <div class="col-lg-5">
+        <article class="nb-card">
+          <div class="nb-product-banner endpoint">
+            <div class="nb-product-type">Windows Assessment Software</div>
+            <div class="nb-product-name"><i class="bi bi-pc-display"></i>Endpoint360</div>
+            <div class="nb-product-caption">Device Health &bull; Security &bull; Compliance</div>
+          </div>
 
-  </div>
+          <h3>Nanobricks Endpoint360</h3>
+          <p>A practical Windows assessment utility developed by Nanobricks.</p>
 
-</section>
-
-
-<section class="service-section alt">
-
-  <div class="container">
-
-    <div class="row gy-5">
-
-      <div class="col-lg-6">
-
-        <div class="service-card">
-
-          <h3>
-            Consulting Can Cover
-          </h3>
-
-          <ul class="check-list mt-4">
-
-            <li>Current IT environment review</li>
-            <li>Cloud adoption</li>
-            <li>Managed IT requirements</li>
-            <li>Security priorities</li>
-            <li>Backup and recovery</li>
-            <li>Business email platforms</li>
-            <li>Software requirements</li>
-            <li>Automation opportunities</li>
-
+          <ul class="nb-checklist">
+            <li>System and hardware inventory</li>
+            <li>Installed software visibility</li>
+            <li>Device health and security checks</li>
+            <li>Compliance-related assessment findings</li>
+            <li>Interactive local dashboard and reports</li>
           </ul>
 
-        </div>
-
+          <a href="/tools/endpoint360/" class="nb-card-link mt-3">
+            View Product Information <i class="bi bi-arrow-right"></i>
+          </a>
+        </article>
       </div>
+    </div>
+  </div>
+</section>
 
+<!-- REAL CASE STUDY -->
+<section class="nb-section">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Practical Consulting Connected to Implementation</h2>
+      <p>Technology recommendations should lead to meaningful, achievable business improvements.</p>
+    </div>
 
-      <div class="col-lg-6">
+    <div class="row gy-4 align-items-stretch">
+      <div class="col-lg-7">
+        <article class="nb-card">
+          <div class="nb-case-label">Business IT Project</div>
+          <div class="nb-card-icon nb-blue"><i class="bi bi-building-check"></i></div>
 
-        <div class="service-card">
+          <h3>Small Business IT Standardization</h3>
 
-          <h3>
-            Ideal For
-          </h3>
+          <p>A practical office technology improvement engagement covering device standardization, business information access, peripheral connectivity and digital presence.</p>
 
-          <ul class="check-list mt-4">
-
-            <li>Startups planning technology infrastructure</li>
-            <li>SMEs modernizing IT</li>
-            <li>Businesses evaluating cloud adoption</li>
-            <li>Organizations without internal IT architecture expertise</li>
-            <li>Companies reviewing security and infrastructure</li>
-            <li>Teams planning new digital projects</li>
-
+          <ul class="nb-checklist">
+            <li>Assessment of existing office computers</li>
+            <li>Hardware upgrade and replacement planning</li>
+            <li>Windows configuration and device standardization</li>
+            <li>Centralized shared folder arrangements</li>
+            <li>Printer and scanner configuration</li>
+            <li>Business website implementation</li>
           </ul>
 
-        </div>
-
+          <a href="/case-studies/small-business-it-standardization/" class="nb-card-link mt-4">
+            Read the Case Study <i class="bi bi-arrow-right"></i>
+          </a>
+        </article>
       </div>
 
+      <div class="col-lg-5">
+        <article class="nb-card">
+          <div class="nb-case-label blueprint">Illustrative Technology Roadmap</div>
+          <div class="nb-card-icon nb-green"><i class="bi bi-signpost-split"></i></div>
+
+          <h3>Growing Business IT Modernization</h3>
+
+          <p>Explore an illustrative technology improvement approach for businesses preparing to expand their workforce and infrastructure.</p>
+
+          <ul class="nb-checklist">
+            <li>Technology assessment and planning</li>
+            <li>Infrastructure modernization</li>
+            <li>Business collaboration and cloud adoption</li>
+            <li>Security and backup improvements</li>
+            <li>Ongoing technology support planning</li>
+          </ul>
+
+          <a href="/case-studies/mid-size-business-it-standardization/" class="nb-card-link mt-4">
+            Explore the Modernization Blueprint <i class="bi bi-arrow-right"></i>
+          </a>
+        </article>
+      </div>
     </div>
 
+    <p class="nb-center-note">The modernization blueprint is an illustrative engagement model, not a representation of an additional completed customer project.</p>
   </div>
-
 </section>
 
-
-<section class="service-section">
-
+<!-- ENGAGEMENT MODELS -->
+<section id="engagement-models" class="nb-section alt">
   <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        How We Work
-      </h2>
-
-      <p>
-        Understand the requirement before recommending technology.
-      </p>
-
+    <div class="nb-section-heading">
+      <h2>Flexible Ways to Work With Nanobricks</h2>
+      <p>Choose a focused assessment, a defined consulting project or ongoing technology advisory assistance.</p>
     </div>
-
 
     <div class="row gy-4">
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card nb-plan">
+          <div class="nb-plan-type">Assessment-Based Engagement</div>
+          <div class="nb-card-icon nb-blue"><i class="bi bi-clipboard-data"></i></div>
 
-      <div class="col-lg-3 col-md-6">
+          <h3>IT Assessment &amp; Recommendations</h3>
+          <p>Understand your existing technology environment and identify improvement priorities.</p>
 
-        <div class="process-card">
+          <ul class="nb-checklist">
+            <li>Business requirement discussion</li>
+            <li>Existing technology environment review</li>
+            <li>Operational and security gap identification</li>
+            <li>Practical improvement recommendations</li>
+            <li>Agreed assessment report</li>
+          </ul>
 
-          <span>01</span>
-          <h3>Understand</h3>
-
-          <p>
-            Understand business goals, users and existing technology.
-          </p>
-
-        </div>
-
+          <a href="/it-assessment/" class="btn btn-outline-success mt-auto" onclick="gtag('event','consulting_assessment_enquiry');">
+            Request IT Assessment
+          </a>
+        </article>
       </div>
 
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card nb-plan green">
+          <div class="nb-plan-type">Project-Based Consulting</div>
+          <div class="nb-card-icon nb-green"><i class="bi bi-signpost-split"></i></div>
 
-      <div class="col-lg-3 col-md-6">
+          <h3>Technology Planning &amp; Implementation</h3>
+          <p>Plan and coordinate a defined technology improvement initiative for your business.</p>
 
-        <div class="process-card">
+          <ul class="nb-checklist">
+            <li>Technology requirement analysis</li>
+            <li>Solution and product evaluation</li>
+            <li>Implementation roadmap</li>
+            <li>Procurement and project coordination</li>
+            <li>Agreed implementation assistance</li>
+          </ul>
 
-          <span>02</span>
-          <h3>Assess</h3>
-
-          <p>
-            Review current systems, challenges and technology gaps.
-          </p>
-
-        </div>
-
+          <a href="/#enquiry" class="btn btn-success mt-auto" onclick="gtag('event','technology_consulting_project_enquiry');">
+            Discuss Your Technology Project
+          </a>
+        </article>
       </div>
 
+      <div class="col-lg-4 col-md-6">
+        <article class="nb-card nb-plan teal">
+          <div class="nb-plan-type">Ongoing Advisory Arrangement</div>
+          <div class="nb-card-icon nb-teal"><i class="bi bi-calendar-check"></i></div>
 
-      <div class="col-lg-3 col-md-6">
+          <h3>Ongoing IT Advisory</h3>
+          <p>Receive periodic guidance on technology decisions, improvements and future business requirements.</p>
 
-        <div class="process-card">
+          <ul class="nb-checklist">
+            <li>Periodic technology review meetings</li>
+            <li>IT investment and procurement guidance</li>
+            <li>Technology improvement recommendations</li>
+            <li>Software and infrastructure planning</li>
+            <li>Managed IT service coordination</li>
+          </ul>
 
-          <span>03</span>
-          <h3>Recommend</h3>
-
-          <p>
-            Define practical options aligned with requirements and priorities.
-          </p>
-
-        </div>
-
+          <a href="/#enquiry" class="btn btn-outline-success mt-auto" onclick="gtag('event','ongoing_it_advisory_enquiry');">
+            Discuss Ongoing IT Advisory
+          </a>
+        </article>
       </div>
-
-
-      <div class="col-lg-3 col-md-6">
-
-        <div class="process-card">
-
-          <span>04</span>
-          <h3>Implement</h3>
-
-          <p>
-            Proceed with an implementation project or managed services when required.
-          </p>
-
-        </div>
-
-      </div>
-
     </div>
 
+    <p class="nb-center-note">Engagement models are indicative. Consulting hours, assessment depth, deliverables, responsibilities, implementation activities and pricing are agreed individually.</p>
   </div>
-
 </section>
 
-
-<section class="service-section alt">
-
+<!-- CONSULTING PROCESS -->
+<section id="consulting-process" class="nb-section">
   <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        Related Nanobricks Services
-      </h2>
-
-      <p>
-        Consulting can lead into implementation across our core technology service areas.
-      </p>
-
+    <div class="nb-section-heading">
+      <h2>Our Technology Consulting Approach</h2>
+      <p>A structured process focused on understanding your business before recommending and implementing technology.</p>
     </div>
 
+    <div class="row gy-4 nb-process-row">
+      <div class="col-lg-2 col-md-4 col-6"><div class="nb-process-card">
+        <span class="nb-step-number">STEP 01</span>
+        <i class="bi bi-chat-dots"></i>
+        <h3>Understand</h3>
+        <p>Discuss business objectives, current challenges and requirements.</p>
+      </div></div>
+
+      <div class="col-lg-2 col-md-4 col-6"><div class="nb-process-card">
+        <span class="nb-step-number">STEP 02</span>
+        <i class="bi bi-search"></i>
+        <h3>Assess</h3>
+        <p>Review existing technology, operations and meaningful gaps.</p>
+      </div></div>
+
+      <div class="col-lg-2 col-md-4 col-6"><div class="nb-process-card">
+        <span class="nb-step-number">STEP 03</span>
+        <i class="bi bi-lightbulb"></i>
+        <h3>Recommend</h3>
+        <p>Evaluate suitable options aligned with business needs and budget.</p>
+      </div></div>
+
+      <div class="col-lg-2 col-md-4 col-6"><div class="nb-process-card">
+        <span class="nb-step-number">STEP 04</span>
+        <i class="bi bi-signpost-split"></i>
+        <h3>Plan</h3>
+        <p>Define priorities, implementation scope and commercial requirements.</p>
+      </div></div>
+
+      <div class="col-lg-2 col-md-4 col-6"><div class="nb-process-card">
+        <span class="nb-step-number">STEP 05</span>
+        <i class="bi bi-tools"></i>
+        <h3>Implement</h3>
+        <p>Proceed with separately approved technology improvement projects.</p>
+      </div></div>
+
+      <div class="col-lg-2 col-md-4 col-6"><div class="nb-process-card">
+        <span class="nb-step-number">STEP 06</span>
+        <i class="bi bi-graph-up-arrow"></i>
+        <h3>Improve</h3>
+        <p>Review outcomes and identify future technology opportunities.</p>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- RECURRING ADVISORY -->
+<section id="ongoing-it-advisory" class="nb-section alt">
+  <div class="container">
+    <div class="nb-panel gradient">
+      <div class="row gy-4 gx-lg-5 align-items-center">
+        <div class="col-lg-6">
+          <div class="nb-label">
+            <i class="bi bi-calendar-check"></i> Monthly &amp; Annual IT Advisory
+          </div>
+
+          <h2>Technology guidance as your business grows.</h2>
+
+          <p>New employees, software requirements, hardware replacements, subscription renewals and operational changes create continuing technology decisions.</p>
+
+          <p>Nanobricks can assist businesses through separately agreed ongoing technology advisory arrangements, without requiring every organization to maintain a dedicated internal IT architecture function.</p>
+
+          <div class="d-flex flex-wrap gap-3 mt-4">
+            <a href="/#enquiry" class="btn btn-success" onclick="gtag('event','it_advisory_support_enquiry');">
+              Discuss IT Advisory Support <i class="bi bi-arrow-right"></i>
+            </a>
+            <a href="/services/managed-it/" class="btn btn-outline-success">
+              Explore Managed IT
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="nb-two-grid nb-feature-grid">
+            <div class="nb-feature-item"><i class="bi bi-clipboard-data"></i>Periodic IT Reviews</div>
+            <div class="nb-feature-item"><i class="bi bi-cart-check"></i>Procurement Guidance</div>
+            <div class="nb-feature-item"><i class="bi bi-key"></i>Software Renewal Planning</div>
+            <div class="nb-feature-item"><i class="bi bi-wallet2"></i>Technology Budget Reviews</div>
+            <div class="nb-feature-item"><i class="bi bi-shield-check"></i>Security Improvement Planning</div>
+            <div class="nb-feature-item"><i class="bi bi-cloud"></i>Cloud Advisory</div>
+            <div class="nb-feature-item"><i class="bi bi-signpost-split"></i>Technology Roadmaps</div>
+            <div class="nb-feature-item"><i class="bi bi-headset"></i>IT Service Coordination</div>
+          </div>
+
+          <p class="nb-scope-note">Advisory arrangements cover agreed consulting activities. Hands-on technical support, hardware procurement, software development and implementation projects may require separate service agreements.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BUSINESS BENEFITS -->
+<section class="nb-section">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Why Choose Business-Focused IT Consulting?</h2>
+      <p>Make technology decisions with a clearer understanding of requirements, available options and long-term operational responsibilities.</p>
+    </div>
 
     <div class="row gy-4">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-lightbulb"></i></div>
+        <h3>Informed Technology Decisions</h3>
+        <p>Evaluate requirements and suitable technology options before committing to new investments.</p>
+      </article></div>
 
-      <div class="col-lg-4">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-wallet2"></i></div>
+        <h3>Cost-Aware Planning</h3>
+        <p>Consider initial expenditure, recurring costs, licensing and maintenance requirements.</p>
+      </article></div>
 
-        <div class="related-card">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-teal"><i class="bi bi-list-check"></i></div>
+        <h3>Clear Improvement Priorities</h3>
+        <p>Focus on meaningful business requirements rather than unnecessary technology changes.</p>
+      </article></div>
 
-          <div class="service-icon">
-            <i class="bi bi-cloud"></i>
-          </div>
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-navy"><i class="bi bi-shield-check"></i></div>
+        <h3>Security-Aware Recommendations</h3>
+        <p>Include security, access controls and data protection considerations during technology planning.</p>
+      </article></div>
 
-          <h3>Cloud Services</h3>
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-diagram-3"></i></div>
+        <h3>Connected Technology Solutions</h3>
+        <p>Consider infrastructure, software, cloud and support as related parts of the business environment.</p>
+      </article></div>
 
-          <p>
-            Cloud assessment, migration, architecture, operations and optimization.
-          </p>
-
-          <a href="/services/cloud-services/"
-             class="btn btn-outline-success mt-4">
-
-            Explore Cloud Services
-
-          </a>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4">
-
-        <div class="related-card">
-
-          <div class="service-icon">
-            <i class="bi bi-shield-lock"></i>
-          </div>
-
-          <h3>Cybersecurity</h3>
-
-          <p>
-            Security assessments, hardening, vulnerability review and remediation support.
-          </p>
-
-          <a href="/services/cybersecurity/"
-             class="btn btn-outline-success mt-4">
-
-            Explore Cybersecurity
-
-          </a>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4">
-
-        <div class="related-card">
-
-          <div class="service-icon">
-            <i class="bi bi-tools"></i>
-          </div>
-
-          <h3>Managed IT & AMC</h3>
-
-          <p>
-            Ongoing support for business users, devices, infrastructure and operations.
-          </p>
-
-          <a href="/services/managed-it/"
-             class="btn btn-outline-success mt-4">
-
-            Explore Managed IT
-
-          </a>
-
-        </div>
-
-      </div>
-
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-graph-up-arrow"></i></div>
+        <h3>Prepared for Future Growth</h3>
+        <p>Establish practical technology plans that can evolve as business requirements change.</p>
+      </article></div>
     </div>
-
   </div>
-
 </section>
 
+<!-- IDEAL CUSTOMERS -->
+<section class="nb-section alt">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Technology Consulting for Different Businesses</h2>
+      <p>Practical guidance for organizations establishing, improving or expanding their technology environments.</p>
+    </div>
 
-<section class="service-cta">
+    <div class="row gy-4">
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-rocket-takeoff"></i></div>
+        <h3>Startups &amp; New Businesses</h3>
+        <p>Plan initial technology investments, workplace systems, business email and digital presence.</p>
+      </article></div>
 
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-building"></i></div>
+        <h3>Small &amp; Medium Businesses</h3>
+        <p>Identify practical improvements for existing computers, infrastructure, software and support.</p>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-teal"><i class="bi bi-briefcase"></i></div>
+        <h3>Professional Services</h3>
+        <p>Improve technology planning for business information, collaboration and daily operations.</p>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-navy"><i class="bi bi-gear"></i></div>
+        <h3>Engineering &amp; Technical Businesses</h3>
+        <p>Evaluate workstation requirements, technical applications, shared storage and technology standardization.</p>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-mortarboard"></i></div>
+        <h3>Education &amp; Institutions</h3>
+        <p>Plan computing infrastructure, software requirements and institutional technology improvements.</p>
+      </article></div>
+
+      <div class="col-lg-4 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-shop"></i></div>
+        <h3>Retail &amp; Service Businesses</h3>
+        <p>Evaluate business applications, digital workflows, workplace technology and operational support requirements.</p>
+      </article></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPLETE SERVICE ECOSYSTEM -->
+<section class="nb-section">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>From Technology Advice to Complete Implementation</h2>
+      <p>Nanobricks connects technology consulting with practical software, infrastructure, security and ongoing support services.</p>
+    </div>
+
+    <div class="row gy-4">
+      <div class="col-lg-3 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-code-slash"></i></div>
+        <h3>Software Development</h3>
+        <p>Custom software, websites, business applications and digital solutions.</p>
+        <a href="/services/web-software/" class="nb-card-link">Explore Software <i class="bi bi-arrow-right"></i></a>
+      </article></div>
+
+      <div class="col-lg-3 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-headset"></i></div>
+        <h3>Managed IT Services</h3>
+        <p>Ongoing IT administration, technical assistance and maintenance.</p>
+        <a href="/services/managed-it/" class="nb-card-link">Explore Managed IT <i class="bi bi-arrow-right"></i></a>
+      </article></div>
+
+      <div class="col-lg-3 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-teal"><i class="bi bi-building-gear"></i></div>
+        <h3>Business IT Setup</h3>
+        <p>Computers, software, business email, networking and office technology.</p>
+        <a href="/services/business-it-setup/" class="nb-card-link">Explore Business IT <i class="bi bi-arrow-right"></i></a>
+      </article></div>
+
+      <div class="col-lg-3 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-navy"><i class="bi bi-cloud"></i></div>
+        <h3>Cloud Services</h3>
+        <p>Cloud infrastructure, hosting, migration, optimization and support.</p>
+        <a href="/services/cloud-services/" class="nb-card-link">Explore Cloud <i class="bi bi-arrow-right"></i></a>
+      </article></div>
+
+      <div class="col-lg-3 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-blue"><i class="bi bi-arrow-repeat"></i></div>
+        <h3>DevOps &amp; Automation</h3>
+        <p>Software delivery, infrastructure automation and business workflow improvements.</p>
+        <a href="/services/devops-automation/" class="nb-card-link">Explore Automation <i class="bi bi-arrow-right"></i></a>
+      </article></div>
+
+      <div class="col-lg-3 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-green"><i class="bi bi-shield-check"></i></div>
+        <h3>Cybersecurity</h3>
+        <p>Security assessments, protection solutions and practical risk remediation.</p>
+        <a href="/services/cybersecurity/" class="nb-card-link">Explore Cybersecurity <i class="bi bi-arrow-right"></i></a>
+      </article></div>
+
+      <div class="col-lg-3 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-teal"><i class="bi bi-cloud-lock"></i></div>
+        <h3>Cloud Security</h3>
+        <p>Multi-cloud posture, CNAPP, identity and workload security improvements.</p>
+        <a href="/services/cloud-security/" class="nb-card-link">Explore Cloud Security <i class="bi bi-arrow-right"></i></a>
+      </article></div>
+
+      <div class="col-lg-3 col-md-6"><article class="nb-card">
+        <div class="nb-card-icon nb-navy"><i class="bi bi-database-check"></i></div>
+        <h3>Backup &amp; Continuity</h3>
+        <p>Business data protection, backup solutions and recovery readiness.</p>
+        <a href="/services/backup-continuity/" class="nb-card-link">Explore Backup <i class="bi bi-arrow-right"></i></a>
+      </article></div>
+    </div>
+
+    <div class="text-center mt-5">
+      <a href="/assets/docs/Nanobricks-Company-Profile.pdf" class="btn btn-outline-success" target="_blank" rel="noopener" onclick="gtag('event','consulting_company_profile_click');">
+        <i class="bi bi-file-earmark-pdf"></i> View Nanobricks Company Profile
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="nb-section alt">
+  <div class="container">
+    <div class="nb-section-heading">
+      <h2>Frequently Asked Questions</h2>
+      <p>Common questions about technology consulting, business IT assessments and implementation planning.</p>
+    </div>
+
+    <div class="nb-faq">
+      <details>
+        <summary>What IT consulting services does Nanobricks provide?</summary>
+        <div class="nb-faq-answer"><p>Our consulting services cover business IT assessments, technology planning, infrastructure, software, cloud, cybersecurity, procurement, licensing, automation and ongoing technology advisory requirements.</p></div>
+      </details>
+
+      <details>
+        <summary>Do we need to know exactly what technology we require before contacting Nanobricks?</summary>
+        <div class="nb-faq-answer"><p>No. You can begin by explaining your business challenges and expected outcomes. Consulting helps evaluate suitable technology options before implementation begins.</p></div>
+      </details>
+
+      <details>
+        <summary>Can you review our existing office computers and IT infrastructure?</summary>
+        <div class="nb-faq-answer"><p>Yes. Agreed assessments can cover computers, software, networking, shared storage, security configurations, business email and existing maintenance arrangements.</p></div>
+      </details>
+
+      <details>
+        <summary>Can you help us plan technology for a new office?</summary>
+        <div class="nb-faq-answer"><p>Yes. We can assist with hardware requirements, software selection, networking, business email, security, storage and ongoing IT support planning.</p></div>
+      </details>
+
+      <details>
+        <summary>Can you recommend laptops, desktops and business software?</summary>
+        <div class="nb-faq-answer"><p>Yes. Recommendations can consider employee requirements, application compatibility, performance, budget, licensing, warranty and expected usage. Procurement coordination can be included separately.</p></div>
+      </details>
+
+      <details>
+        <summary>Can you help us choose between cloud and local infrastructure?</summary>
+        <div class="nb-faq-answer"><p>Yes. We can evaluate workload requirements, connectivity, security, operating costs, infrastructure dependencies and maintenance responsibilities to identify a suitable approach.</p></div>
+      </details>
+
+      <details>
+        <summary>Can you help reduce our technology expenses?</summary>
+        <div class="nb-faq-answer"><p>We can review hardware requirements, subscriptions, licensing, cloud consumption and existing technology usage to identify potential cost optimization opportunities. Savings depend on current expenditure and approved changes.</p></div>
+      </details>
+
+      <details>
+        <summary>Can you help us decide whether we need custom software?</summary>
+        <div class="nb-faq-answer"><p>Yes. We can review your business processes and compare suitable commercial products, integrations, automation and custom software approaches before recommending an implementation path.</p></div>
+      </details>
+
+      <details>
+        <summary>Will Nanobricks implement the recommendations?</summary>
+        <div class="nb-faq-answer"><p>Nanobricks can provide separately scoped implementation services across software, business IT, cloud, automation, cybersecurity, backup and managed IT. You are not required to purchase implementation services as part of an advisory-only engagement.</p></div>
+      </details>
+
+      <details>
+        <summary>Do you provide ongoing IT consulting and advisory support?</summary>
+        <div class="nb-faq-answer"><p>Yes. Monthly or annual advisory arrangements can include agreed technology review meetings, procurement guidance, planning and improvement recommendations.</p></div>
+      </details>
+
+      <details>
+        <summary>How much does an IT consulting engagement cost?</summary>
+        <div class="nb-faq-answer"><p>Pricing depends on consulting hours, organization size, assessment depth, technology complexity, deliverables and implementation requirements. A customized quotation is prepared after scoping.</p></div>
+      </details>
+
+      <details>
+        <summary>How do we get started with Nanobricks?</summary>
+        <div class="nb-faq-answer"><p>Submit an IT assessment request or contact us with information about your business, existing technology and challenges. We can discuss requirements and propose a suitable engagement scope.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="nb-final-cta">
   <div class="container text-center">
+    <h2>Not Sure What Technology Your Business Needs?</h2>
 
-    <h2>
-      Need Help Deciding What Technology You Actually Need?
-    </h2>
-
-    <p>
-      Start with a requirement discussion and practical technology assessment.
-    </p>
+    <p>Start with a practical discussion. Nanobricks can help you understand your current technology, identify improvement opportunities and plan the right next steps.</p>
 
     <div class="d-flex justify-content-center flex-wrap gap-3 mt-4">
-
-      <a href="/#it-assessment"
-         class="btn btn-light btn-lg">
-
-        Request IT Assessment
-
+      <a href="/it-assessment/" class="btn btn-light" onclick="gtag('event','consulting_final_assessment');">
+        Request IT Assessment <i class="bi bi-arrow-right"></i>
       </a>
 
-      <a href="/#enquiry"
-         class="btn btn-outline-light btn-lg">
-
-        Talk to Nanobricks
-
+      <a href="/#enquiry" class="btn btn-outline-light" onclick="gtag('event','consulting_final_enquiry');">
+        <i class="bi bi-send"></i>Discuss Your Requirements
       </a>
 
+      <a href="https://wa.me/917995720507?text=Hi%20Nanobricks%2C%20I%20would%20like%20to%20discuss%20IT%20Consulting%20Services%20for%20my%20business." class="btn btn-outline-light" target="_blank" rel="noopener" onclick="gtag('event','whatsapp_click',{service:'it_consulting'});">
+        <i class="bi bi-whatsapp"></i>Chat on WhatsApp
+      </a>
     </div>
-
   </div>
-
 </section>
-
 
 </main>
 
-
-<footer id="footer"
-        class="footer-premium">
-
+<!-- Shared footer fallback -->
+<footer id="footer" class="bg-dark text-white py-4">
   <div class="container">
-
-    <div class="row gy-4 align-items-start">
-
-      <div class="col-lg-4 col-md-6">
-
-        <a href="/"
-           class="footer-brand">
-
-          <img src="/assets/img/nano-log.png"
-               alt="Nanobricks"
-               class="footer-logo">
-
-          <span>Nanobricks</span>
-
-        </a>
-
-        <p class="footer-description">
-
-          Practical technology services for growing businesses across
-          Managed IT, Cloud, Cybersecurity, DevOps and Software Solutions.
-
-        </p>
-
-        <div class="footer-social">
-
-          <a href="https://www.linkedin.com/company/nanobricks"
-             target="_blank"
-             rel="noopener"
-             aria-label="Nanobricks LinkedIn">
-
-            <i class="bi bi-linkedin"></i>
-
-          </a>
-
-        </div>
-
+    <div class="row gy-3">
+      <div class="col-md-6">
+        <strong>Nanobricks</strong>
+        <div>Software &amp; Technology Solutions</div>
+        <div>Hyderabad, Telangana, India</div>
+        <div>We pay attention to every minute detail to solve the problem.</div>
       </div>
 
-
-      <div class="col-lg-5 col-md-6">
-
-        <h4 class="footer-heading">
-          Explore
-        </h4>
-
-        <div class="footer-links-grid">
-
-          <a href="/#services">Services</a>
-          <a href="/case-studies/">Case Studies</a>
-          <a href="/tools/">Tools</a>
-          <a href="/academy/">Academy</a>
-          <a href="/company-story/">Company Story</a>
-          <a href="/media/">Media & Press</a>
-          <a href="/#it-assessment">IT Assessment</a>
-          <a href="/#contact">Contact</a>
-          <a href="/privacy-policy/">Privacy Policy</a>
-          <a href="/terms/">Terms of Use</a>
-
-        </div>
-
+      <div class="col-md-6">
+        <a class="text-white" href="mailto:info@nanobricks.in">info@nanobricks.in</a><br>
+        <a class="text-white" href="tel:+917995720507">+91 79957 20507</a><br>
+        <a class="text-white" href="/privacy-policy/">Privacy Policy</a> |
+        <a class="text-white" href="/terms/">Terms of Use</a>
       </div>
-
-
-      <div class="col-lg-3 col-md-12">
-
-        <h4 class="footer-heading">
-          Contact
-        </h4>
-
-        <div class="footer-contact-item">
-
-          <i class="bi bi-geo-alt"></i>
-          <span>Hyderabad, Telangana, India</span>
-
-        </div>
-
-        <div class="footer-contact-item">
-
-          <i class="bi bi-telephone"></i>
-          <a href="tel:+917995720507">+91 79957 20507</a>
-
-        </div>
-
-        <div class="footer-contact-item">
-
-          <i class="bi bi-envelope"></i>
-          <a href="mailto:info@nanobricks.in">info@nanobricks.in</a>
-
-        </div>
-
-        <a href="https://wa.me/917995720507?text=Hi%20I%20would%20like%20to%20discuss%20IT%20Consulting"
-           class="footer-whatsapp"
-           target="_blank"
-           rel="noopener">
-
-          <i class="bi bi-whatsapp"></i>
-          WhatsApp
-
-        </a>
-
-      </div>
-
     </div>
 
-
-    <div class="footer-bottom">
-
-      <span>
-        © 2026 Nanobricks. All Rights Reserved.
-      </span>
-
-      <span>
-        IT Consulting • Hyderabad, India
-      </span>
-
-    </div>
-
+    <hr>
+    <small>&copy; Nanobricks. All Rights Reserved.</small>
   </div>
-
 </footer>
 
+<!-- Floating contact controls -->
+<div class="nb-floating-contact">
+  <a href="tel:+917995720507" class="nb-call">
+    <i class="bi bi-telephone"></i>Call
+  </a>
+  <a href="https://wa.me/917995720507?text=Hi%20Nanobricks%2C%20I%20would%20like%20to%20discuss%20IT%20Consulting%20Services." class="nb-whatsapp" target="_blank" rel="noopener" onclick="gtag('event','whatsapp_click',{service:'it_consulting'});">
+    <i class="bi bi-whatsapp"></i>WhatsApp
+  </a>
+</div>
 
-<a href="https://wa.me/917995720507?text=Hi%20I%20would%20like%20to%20discuss%20IT%20Consulting"
-   class="whatsapp-float"
-   target="_blank"
-   rel="noopener">
-
-  <i class="bi bi-whatsapp"></i>
-
-</a>
-
-
-<a href="#"
-   class="back-to-top d-flex align-items-center justify-content-center">
-
+<a href="#" class="back-to-top d-flex align-items-center justify-content-center" aria-label="Back to top">
   <i class="bi bi-arrow-up-short"></i>
-
 </a>
-
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script src="/assets/js/main.js"></script>
 
 </body>
-
 </html>
