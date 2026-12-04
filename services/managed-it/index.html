@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -7,417 +8,2205 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="index, follow">
 
-  <title>
-    Managed IT & AMC Services | Nanobricks
-  </title>
+  <title>Managed IT Services & IT AMC in Hyderabad | Nanobricks</title>
 
   <meta name="description"
-        content="Nanobricks provides Managed IT and AMC services including endpoint support, patch coordination, cloud operations, business email administration, backup monitoring and ongoing IT support in Hyderabad.">
+        content="Nanobricks provides managed IT services, annual maintenance contracts, outsourced IT support, computer maintenance, business email administration, endpoint assessments, networking and ongoing technology support for businesses in Hyderabad.">
+
+  <meta name="theme-color" content="#102638">
 
   <link rel="canonical"
-        href="https://www.nanobricks.in/services/managed-it/">
+        href="https://nanobricks.in/services/managed-it/">
+
+  <link href="/assets/img/nano-log.png" rel="icon">
+  <link href="/assets/img/nano-log.png" rel="apple-touch-icon">
+
+  <!-- FONTS -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+  <!-- STYLESHEETS -->
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+        rel="stylesheet">
+
+  <link href="/assets/css/style.css" rel="stylesheet">
+
+  <!-- SOCIAL PREVIEW -->
+
+  <meta property="og:type" content="website">
 
   <meta property="og:title"
-        content="Managed IT & AMC Services | Nanobricks">
+        content="Managed IT Services & AMC | Nanobricks">
 
   <meta property="og:description"
-        content="Structured Managed IT and AMC services for growing businesses, including endpoints, cloud operations, business email, backups and ongoing IT support.">
-
-  <meta property="og:type"
-        content="website">
+        content="Reliable ongoing IT support, preventive maintenance and business technology management through flexible monthly and annual service arrangements.">
 
   <meta property="og:url"
-        content="https://www.nanobricks.in/services/managed-it/">
+        content="https://nanobricks.in/services/managed-it/">
 
-  <link href="/assets/img/nano-log.png"
-        rel="icon">
+  <meta property="og:image"
+        content="https://nanobricks.in/assets/img/nano-log.png">
 
-  <link href="/assets/img/nano-log.png"
-        rel="apple-touch-icon">
+  <!-- GOOGLE ANALYTICS -->
 
-  <link
-    href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,600,600i,700,700i"
-    rel="stylesheet">
+  <script async
+          src="https://www.googletagmanager.com/gtag/js?id=G-MSKW1ESHK7">
+  </script>
 
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-    rel="stylesheet">
+  <script>
 
-  <link
-    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
-    rel="stylesheet">
+    window.dataLayer = window.dataLayer || [];
 
-  <link
-    href="/assets/css/style.css"
-    rel="stylesheet">
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+
+    gtag('js', new Date());
+    gtag('config', 'G-MSKW1ESHK7');
+
+  </script>
+
+  <!-- NANOBRICKS MANAGED IT DESIGN 2027 -->
 
   <style>
 
-    .service-hero {
-      margin-top: 72px;
-      padding: 100px 0 80px;
-      background: linear-gradient(135deg,#f8fbf8,#f3f8ff);
-      border-bottom: 1px solid #e7ece9;
+    /* ==========================================
+       BRAND DESIGN SYSTEM
+    ========================================== */
+
+    :root {
+      --nb-navy: #102638;
+      --nb-blue: #087da8;
+      --nb-blue-dark: #086184;
+      --nb-green: #248f3d;
+      --nb-green-dark: #196b31;
+      --nb-teal: #16877f;
+      --nb-muted: #526573;
+      --nb-border: #dfe8eb;
+      --nb-white: #ffffff;
+      --nb-light: #f6f9fa;
+      --nb-soft-blue: #e7f3fa;
+      --nb-soft-green: #e8f5eb;
+      --nb-soft-teal: #e7f5f3;
     }
 
-    .service-hero h1 {
-      font-size: 48px;
-      font-weight: 700;
-      color: #25372b;
-      margin-bottom: 18px;
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
     }
 
-    .service-hero p {
-      font-size: 20px;
-      color: #647168;
-      line-height: 1.7;
-      max-width: 780px;
+    body {
+      font-family: "Inter", sans-serif;
+      color: var(--nb-navy);
+      background: #ffffff;
+      -webkit-font-smoothing: antialiased;
     }
 
-    .service-label {
+    h1, h2, h3, h4, h5, h6 {
+      font-family: "Inter", sans-serif;
+      letter-spacing: -.035em;
+    }
+
+    a {
+      transition:
+        color .2s ease,
+        background-color .2s ease,
+        border-color .2s ease;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    summary:focus-visible {
+      outline: 3px solid #65a9dc;
+      outline-offset: 4px;
+    }
+
+    /* ==========================================
+       HEADER
+    ========================================== */
+
+    #header {
+      background: rgba(255,255,255,.97);
+      border-bottom: 1px solid #e8edeb;
+      box-shadow: 0 3px 20px rgba(16,38,56,.04);
+    }
+
+    #header .navbar a {
+      font-family: "Inter", sans-serif;
+      font-size: 13px;
+    }
+
+    /* ==========================================
+       BREADCRUMBS
+    ========================================== */
+
+    .nb-breadcrumbs {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+
+      color: var(--nb-muted);
+      font-size: 12px;
+
+      margin-bottom: 28px;
+    }
+
+    .nb-breadcrumbs a {
+      color: var(--nb-blue-dark);
+      text-decoration: none;
+    }
+
+    .nb-breadcrumbs i {
+      color: #8b9ca9;
+      font-size: 9px;
+    }
+
+    /* ==========================================
+       MANAGED IT HERO
+    ========================================== */
+
+    .nb-managed-hero {
+      position: relative;
+      overflow: hidden;
+
+      margin: 0;
+      padding: 110px 0 60px;
+
+      background:
+        radial-gradient(
+          ellipse at 95% 15%,
+          rgba(116,194,224,.24),
+          transparent 50%
+        ),
+        radial-gradient(
+          ellipse at 5% 90%,
+          rgba(129,206,143,.16),
+          transparent 45%
+        ),
+        linear-gradient(
+          120deg,
+          #ffffff 0%,
+          #f5faf8 50%,
+          #edf6fa 100%
+        );
+    }
+
+    .nb-managed-hero::before,
+    .nb-managed-hero::after {
+      content: none;
+      display: none;
+    }
+
+    .nb-service-label {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      color: #2fa93a;
+
+      padding: 8px 13px;
+
+      background: rgba(255,255,255,.9);
+      border: 1px solid #cce3d8;
+      border-radius: 40px;
+
+      color: var(--nb-green-dark);
+
+      font-size: 11px;
       font-weight: 700;
+      letter-spacing: .6px;
       text-transform: uppercase;
+
+      margin-bottom: 22px;
+    }
+
+    .nb-service-label i {
+      font-size: 15px;
+    }
+
+    .nb-managed-hero h1 {
+      color: var(--nb-navy);
+
+      font-size: clamp(38px,3.8vw,58px);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -2px;
+
+      margin: 0 0 22px;
+    }
+
+    .nb-managed-hero h1 span {
+      display: block;
+
+      margin-top: 5px;
+
+      color: var(--nb-green-dark);
+
+      background: linear-gradient(
+        90deg,
+        #087da8,
+        #16877f,
+        #248f3d
+      );
+
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .nb-hero-description {
+      max-width: 590px;
+
+      color: var(--nb-muted);
+
+      font-size: 17px;
+      font-weight: 400;
+      line-height: 1.85;
+
+      margin-bottom: 26px;
+    }
+
+    .nb-hero-buttons {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .nb-managed-hero .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+
+      min-height: 49px;
+      padding: 12px 22px;
+
+      border-radius: 10px;
+
       font-size: 14px;
+      font-weight: 600;
+    }
+
+    .nb-managed-hero .btn-success {
+      background: linear-gradient(
+        110deg,
+        #087da8,
+        #248f3d
+      );
+
+      border: 0;
+      color: #ffffff;
+
+      box-shadow: 0 8px 22px rgba(24,119,86,.17);
+    }
+
+    .nb-managed-hero .btn-success:hover {
+      background: linear-gradient(
+        110deg,
+        #086184,
+        #196b31
+      );
+    }
+
+    .nb-managed-hero .btn-outline-dark {
+      color: var(--nb-navy);
+      background: rgba(255,255,255,.9);
+      border-color: #cddde1;
+    }
+
+    .nb-managed-hero .btn-outline-dark:hover {
+      background: var(--nb-soft-blue);
+    }
+
+    .nb-hero-notes {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 18px;
+
+      color: var(--nb-muted);
+      font-size: 12px;
+      line-height: 1.7;
+
+      margin-top: 23px;
+    }
+
+    .nb-hero-notes i {
+      color: var(--nb-green);
+      margin-right: 5px;
+    }
+
+    /* ==========================================
+       HERO BRAND SHOWCASE
+    ========================================== */
+
+    .nb-managed-visual {
+      position: relative;
+
+      width: 100%;
+      max-width: 490px;
+
+      margin: 0 auto;
+      padding: 20px;
+
+      background: rgba(255,255,255,.96);
+
+      border: 1px solid #dbe8ec;
+      border-radius: 23px;
+
+      box-shadow:
+        0 20px 45px rgba(16,38,56,.08),
+        0 5px 15px rgba(8,125,168,.04);
+    }
+
+    .nb-visual-accent {
+      position: absolute;
+
+      top: 0;
+      left: 23px;
+      right: 23px;
+
+      height: 4px;
+
+      border-radius: 0 0 6px 6px;
+
+      background: linear-gradient(
+        90deg,
+        #102638,
+        #089bc7,
+        #248f3d,
+        #42c83d
+      );
+    }
+
+    .nb-visual-brand {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      gap: 17px;
+
+      padding: 16px 8px 20px;
+
       margin-bottom: 18px;
+
+      border-bottom: 1px solid #e5edef;
     }
 
-    .hero-icon {
-      width: 180px;
-      height: 180px;
-      margin: auto;
-      background: #fff;
-      border-radius: 30px;
+    .nb-visual-brand img {
+      width: 88px;
+      height: auto;
+      object-fit: contain;
+    }
+
+    .nb-visual-brand strong {
+      display: block;
+
+      color: var(--nb-navy);
+
+      font-size: 24px;
+      font-weight: 800;
+      letter-spacing: -1px;
+    }
+
+    .nb-visual-brand span {
+      display: block;
+
+      color: var(--nb-muted);
+
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: .8px;
+
+      text-transform: uppercase;
+    }
+
+    .nb-visual-grid {
+      display: grid;
+
+      grid-template-columns:
+        repeat(2,minmax(0,1fr));
+
+      gap: 12px;
+    }
+
+    .nb-visual-tile {
+      min-height: 130px;
+
+      padding: 16px;
+
+      border: 1px solid transparent;
+      border-radius: 13px;
+    }
+
+    .nb-visual-tile i {
+      display: block;
+
+      font-size: 25px;
+
+      margin-bottom: 10px;
+    }
+
+    .nb-visual-tile h3 {
+      color: var(--nb-navy);
+
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 1.4;
+
+      margin: 0 0 7px;
+    }
+
+    .nb-visual-tile p {
+      color: var(--nb-muted);
+
+      font-size: 12px;
+      line-height: 1.65;
+
+      margin: 0;
+    }
+
+    .nb-tile-blue {
+      background: #e7f3fa;
+      border-color: #dbeaf3;
+      color: var(--nb-blue);
+    }
+
+    .nb-tile-green {
+      background: #e8f5eb;
+      border-color: #d7eadd;
+      color: var(--nb-green);
+    }
+
+    .nb-tile-teal {
+      background: #e7f5f3;
+      border-color: #d5eae7;
+      color: var(--nb-teal);
+    }
+
+    .nb-tile-navy {
+      background: #edf2f8;
+      border-color: #e0e8f2;
+      color: #345e87;
+    }
+
+    .nb-visual-caption {
+      color: var(--nb-muted);
+
+      font-size: 11px;
+      font-weight: 500;
+      line-height: 1.7;
+
+      text-align: center;
+
+      padding-top: 15px;
+      margin-top: 15px;
+
+      border-top: 1px solid #e5edef;
+    }
+
+    /* ==========================================
+       COMMON SECTIONS
+    ========================================== */
+
+    #nb-main .nb-section {
+      padding: 75px 0;
+    }
+
+    #nb-main .nb-section.alt {
+      background: #f5f8f9;
+    }
+
+    .nb-section-heading {
+      text-align: center;
+      margin-bottom: 38px;
+    }
+
+    .nb-section-heading h2 {
+      color: var(--nb-navy);
+
+      font-size: clamp(27px,3vw,38px);
+      font-weight: 750;
+      line-height: 1.3;
+      letter-spacing: -1.1px;
+
+      margin: 0 0 13px;
+    }
+
+    .nb-section-heading p {
+      max-width: 780px;
+
+      color: var(--nb-muted);
+
+      font-size: 15px;
+      line-height: 1.8;
+
+      margin: 0 auto;
+    }
+
+    .nb-section-heading::after {
+      content: "";
+
+      display: block;
+
+      width: 48px;
+      height: 3px;
+
+      border-radius: 5px;
+
+      background: linear-gradient(
+        90deg,
+        #087da8,
+        #248f3d
+      );
+
+      margin: 20px auto 0;
+    }
+
+    /* ==========================================
+       SERVICE CARDS
+    ========================================== */
+
+    .nb-card {
       display: flex;
-      align-items: center;
-      justify-content: center;
-      box-shadow: 0 18px 60px rgba(0,0,0,0.08);
-    }
+      flex-direction: column;
 
-    .hero-icon i {
-      font-size: 75px;
-      color: #33bc3b;
-    }
-
-    .service-section {
-      padding: 80px 0;
-    }
-
-    .service-section.alt {
-      background: #f8faf9;
-    }
-
-    .service-card {
-      background: #fff;
-      border: 1px solid #e6ece7;
-      border-radius: 14px;
-      padding: 30px;
       height: 100%;
-      box-shadow: 0 8px 28px rgba(0,0,0,0.04);
-      transition: 0.25s;
+      padding: 28px;
+
+      background: #ffffff;
+
+      border: 1px solid var(--nb-border);
+      border-radius: 19px;
+
+      box-shadow: 0 6px 24px rgba(16,38,56,.035);
+
+      transition:
+        transform .25s ease,
+        box-shadow .25s ease,
+        border-color .25s ease;
     }
 
-    .service-card:hover {
+    .nb-card:hover {
       transform: translateY(-4px);
-      box-shadow: 0 16px 35px rgba(0,0,0,0.07);
+
+      border-color: #b0d7cc;
+
+      box-shadow: 0 16px 36px rgba(16,38,56,.07);
     }
 
-    .service-icon {
-      width: 52px;
-      height: 52px;
-      border-radius: 12px;
-      background: #eff9f0;
+    .nb-card-icon {
       display: flex;
       align-items: center;
       justify-content: center;
+
+      width: 53px;
+      height: 53px;
+
+      border-radius: 14px;
+
+      background: var(--nb-soft-green);
+      color: var(--nb-green);
+
       margin-bottom: 20px;
     }
 
-    .service-icon i {
-      color: #2fa93a;
-      font-size: 26px;
+    .nb-card-icon i {
+      color: inherit;
+      font-size: 25px;
     }
 
-    .service-card h3 {
-      font-size: 20px;
+    .nb-icon-blue {
+      background: var(--nb-soft-blue);
+      color: var(--nb-blue);
+    }
+
+    .nb-icon-green {
+      background: var(--nb-soft-green);
+      color: var(--nb-green);
+    }
+
+    .nb-icon-teal {
+      background: var(--nb-soft-teal);
+      color: var(--nb-teal);
+    }
+
+    .nb-icon-navy {
+      background: #edf2f8;
+      color: #345e87;
+    }
+
+    .nb-card h3 {
+      color: var(--nb-navy);
+
+      font-size: 21px;
       font-weight: 700;
-      color: #25372b;
-    }
+      line-height: 1.4;
 
-    .service-card p {
-      color: #647168;
-      line-height: 1.7;
-      margin-bottom: 0;
-    }
-
-    .process-card {
-      background: #fff;
-      border: 1px solid #e6ece7;
-      border-radius: 14px;
-      padding: 28px;
-      height: 100%;
-    }
-
-    .process-card span {
-      color: #33bc3b;
-      font-weight: 700;
-    }
-
-    .process-card h3 {
-      margin-top: 10px;
-      font-size: 20px;
-      font-weight: 700;
-      color: #25372b;
-    }
-
-    .process-card p {
-      color: #647168;
-      line-height: 1.7;
-      margin-bottom: 0;
-    }
-
-    .case-study-box {
-      background: #ffffff;
-      border: 1px solid #e6ece7;
-      border-radius: 18px;
-      padding: 38px;
-      box-shadow: 0 12px 36px rgba(0,0,0,.05);
-    }
-
-    .case-study-label {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      color: #2fa93a;
-      font-size: 13px;
-      text-transform: uppercase;
-      font-weight: 700;
-      letter-spacing: .4px;
-      margin-bottom: 14px;
-    }
-
-    .case-study-box h2 {
-      color: #25372b;
-      font-weight: 700;
-      margin-bottom: 16px;
-    }
-
-    .case-study-box p {
-      color: #647168;
-      line-height: 1.75;
-    }
-
-    .case-highlight {
-      background: #f8faf9;
-      border: 1px solid #e6ece7;
-      border-radius: 14px;
-      padding: 26px;
-      height: 100%;
-    }
-
-    .case-highlight h4 {
-      color: #25372b;
-      font-weight: 700;
-      margin-bottom: 16px;
-      font-size: 18px;
-    }
-
-    .case-highlight p {
-      margin-bottom: 10px;
-      color: #5e6d63;
-    }
-
-    .case-highlight p:last-child {
-      margin-bottom: 0;
-    }
-
-    .case-highlight i {
-      color: #33bc3b;
-      margin-right: 8px;
-    }
-
-    .service-cta {
-      background: #1f6f2b;
-      color: white;
-      padding: 80px 0;
-    }
-
-    .service-cta h2 {
-      color: white;
-      font-weight: 700;
-    }
-
-    .service-cta p {
-      color: rgba(255,255,255,.88);
-      font-size: 18px;
-    }
-
-
-    /* PREMIUM COMPACT FOOTER */
-
-    .footer-premium {
-      background: #0d1726;
-      color: #cbd5e1;
-      padding: 46px 0 18px;
-    }
-
-    .footer-brand {
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-      color: #ffffff;
-      text-decoration: none;
-      margin-bottom: 16px;
-    }
-
-    .footer-brand:hover {
-      color: #ffffff;
-    }
-
-    .footer-logo {
-      width: 42px;
-      height: 42px;
-      object-fit: contain;
-      background: #ffffff;
-      border-radius: 10px;
-      padding: 5px;
-    }
-
-    .footer-brand span {
-      font-family: "Raleway", sans-serif;
-      font-size: 23px;
-      font-weight: 700;
-    }
-
-    .footer-description {
-      max-width: 340px;
-      color: #94a3b8;
-      line-height: 1.7;
-      font-size: 14px;
-      margin-bottom: 18px;
-    }
-
-    .footer-social a {
-      width: 36px;
-      height: 36px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      border: 1px solid rgba(255,255,255,.10);
-      background: rgba(255,255,255,.04);
-      color: #e2e8f0;
-      border-radius: 9px;
-      text-decoration: none;
-      transition: .2s ease;
-    }
-
-    .footer-social a:hover {
-      background: #1f6f2b;
-      border-color: #1f6f2b;
-      color: #ffffff;
-    }
-
-    .footer-heading {
-      color: #ffffff;
-      font-size: 15px;
-      font-weight: 700;
-      margin: 4px 0 17px;
-    }
-
-    .footer-links-grid {
-      display: grid;
-      grid-template-columns: repeat(2,minmax(0,1fr));
-      gap: 10px 24px;
-    }
-
-    .footer-links-grid a {
-      color: #aeb9c8;
-      text-decoration: none;
-      font-size: 14px;
-    }
-
-    .footer-links-grid a:hover {
-      color: #ffffff;
-    }
-
-    .footer-contact-item {
-      display: flex;
-      gap: 10px;
-      color: #aeb9c8;
-      font-size: 14px;
       margin-bottom: 12px;
     }
 
-    .footer-contact-item i {
-      color: #49c354;
+    .nb-card p {
+      color: var(--nb-muted);
+
+      font-size: 14px;
+      line-height: 1.85;
+
+      margin-bottom: 18px;
     }
 
-    .footer-contact-item a {
-      color: #aeb9c8;
+    .nb-card p:last-child {
+      margin-bottom: 0;
+    }
+
+    .nb-card-link {
+      display: inline-flex;
+      align-items: center;
+      align-self: flex-start;
+
+      gap: 8px;
+
+      margin-top: auto;
+
+      color: var(--nb-green-dark);
+
+      font-size: 14px;
+      font-weight: 600;
+
       text-decoration: none;
     }
 
-    .footer-contact-item a:hover {
+    .nb-card-link:hover {
+      color: var(--nb-blue);
+    }
+
+    /* ==========================================
+       CHECKLISTS
+    ========================================== */
+
+    .nb-checklist {
+      list-style: none;
+
+      padding: 0;
+      margin: 0;
+    }
+
+    .nb-checklist li {
+      position: relative;
+
+      padding-left: 25px;
+
+      color: var(--nb-muted);
+
+      font-size: 13px;
+      line-height: 1.75;
+
+      margin-bottom: 10px;
+    }
+
+    .nb-checklist li:last-child {
+      margin-bottom: 0;
+    }
+
+    .nb-checklist li::before {
+      content: "\2713";
+
+      position: absolute;
+      top: 0;
+      left: 0;
+
+      color: var(--nb-green);
+
+      font-weight: 800;
+    }
+
+    /* ==========================================
+       BUSINESS IT CHALLENGES
+    ========================================== */
+
+    .nb-challenge-panel {
+      height: 100%;
+
+      padding: 32px;
+
+      background:
+        radial-gradient(
+          ellipse at 95% 0%,
+          #dceef8,
+          transparent 55%
+        ),
+        linear-gradient(
+          135deg,
+          #e8f5eb,
+          #f7fafc
+        );
+
+      border: 1px solid var(--nb-border);
+      border-radius: 24px;
+    }
+
+    .nb-challenge-panel h2 {
+      color: var(--nb-navy);
+
+      font-size: 30px;
+      font-weight: 750;
+      line-height: 1.3;
+
+      margin-bottom: 18px;
+    }
+
+    .nb-challenge-panel > p {
+      color: var(--nb-muted);
+
+      font-size: 15px;
+      line-height: 1.8;
+
+      margin-bottom: 22px;
+    }
+
+    .nb-challenge-item {
+      display: flex;
+      align-items: flex-start;
+
+      gap: 15px;
+
+      padding: 16px;
+      margin-bottom: 12px;
+
+      background: rgba(255,255,255,.92);
+
+      border: 1px solid rgba(255,255,255,.85);
+      border-radius: 13px;
+    }
+
+    .nb-challenge-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .nb-challenge-item > i {
+      flex: 0 0 42px;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      width: 42px;
+      height: 42px;
+
+      background: var(--nb-soft-blue);
+      color: var(--nb-blue);
+
+      border-radius: 11px;
+
+      font-size: 20px;
+    }
+
+    .nb-challenge-item:nth-of-type(even) > i {
+      background: var(--nb-soft-green);
+      color: var(--nb-green);
+    }
+
+    .nb-challenge-item strong {
+      display: block;
+
+      color: var(--nb-navy);
+
+      font-size: 15px;
+
+      margin-bottom: 5px;
+    }
+
+    .nb-challenge-item p {
+      color: var(--nb-muted);
+
+      font-size: 13px;
+      line-height: 1.7;
+
+      margin: 0;
+    }
+
+    /* ==========================================
+       MANAGED IT COVERAGE MODEL
+    ========================================== */
+
+    .nb-operations-panel {
+      overflow: hidden;
+
+      background: #ffffff;
+
+      border: 1px solid #dce6ea;
+      border-radius: 20px;
+
+      box-shadow: 0 18px 40px rgba(16,38,56,.08);
+    }
+
+    .nb-operations-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      gap: 10px;
+
+      padding: 17px 18px;
+
+      background: #102638;
       color: #ffffff;
     }
 
-    .footer-whatsapp {
-      display: inline-flex;
+    .nb-operations-brand {
+      display: flex;
       align-items: center;
-      gap: 8px;
-      margin-top: 5px;
-      padding: 8px 13px;
-      border-radius: 9px;
-      border: 1px solid rgba(73,195,84,.35);
-      background: rgba(73,195,84,.08);
-      color: #67d970;
-      text-decoration: none;
+      gap: 9px;
+
       font-size: 13px;
       font-weight: 600;
     }
 
-    .footer-whatsapp:hover {
-      background: #25D366;
-      border-color: #25D366;
+    .nb-operations-brand img {
+      width: 30px;
+      height: 30px;
+
+      background: #ffffff;
+
+      border-radius: 6px;
+      padding: 3px;
+
+      object-fit: contain;
+    }
+
+    .nb-operations-header > span {
+      color: #b5d8e3;
+
+      font-size: 10px;
+    }
+
+    .nb-operations-body {
+      padding: 22px;
+
+      background: #f6f9fa;
+    }
+
+    .nb-operations-title {
+      color: var(--nb-navy);
+
+      font-size: 18px;
+      font-weight: 700;
+
+      margin-bottom: 20px;
+    }
+
+    .nb-operations-grid {
+      display: grid;
+
+      grid-template-columns:
+        repeat(2,minmax(0,1fr));
+
+      gap: 12px;
+    }
+
+    .nb-operation {
+      background: #ffffff;
+
+      border: 1px solid #e0e8eb;
+      border-radius: 11px;
+
+      padding: 16px;
+    }
+
+    .nb-operation i {
+      display: block;
+
+      color: var(--nb-blue);
+
+      font-size: 23px;
+
+      margin-bottom: 11px;
+    }
+
+    .nb-operation:nth-child(even) i {
+      color: var(--nb-green);
+    }
+
+    .nb-operation strong {
+      display: block;
+
+      color: var(--nb-navy);
+
+      font-size: 13px;
+
+      margin-bottom: 6px;
+    }
+
+    .nb-operation span {
+      display: block;
+
+      color: var(--nb-muted);
+
+      font-size: 11px;
+      line-height: 1.65;
+    }
+
+    .nb-operations-flow {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+
+      gap: 8px;
+
+      background: #ffffff;
+
+      border: 1px solid #e0e8eb;
+      border-radius: 10px;
+
+      padding: 15px 10px;
+      margin-top: 18px;
+    }
+
+    .nb-operations-flow span {
+      color: var(--nb-green-dark);
+      background: var(--nb-soft-green);
+
+      font-size: 11px;
+      font-weight: 600;
+
+      padding: 8px 10px;
+
+      border-radius: 7px;
+    }
+
+    .nb-operations-flow i {
+      color: #8495a1;
+      font-size: 11px;
+    }
+
+    .nb-operations-caption {
+      color: var(--nb-muted);
+
+      text-align: center;
+
+      font-size: 11px;
+      line-height: 1.7;
+
+      padding: 13px 18px;
+
+      border-top: 1px solid #e3ebee;
+    }
+
+    /* ==========================================
+       MANAGED IT ENGAGEMENT MODELS
+    ========================================== */
+
+    .nb-plan-card {
+      position: relative;
+      overflow: hidden;
+
+      padding-top: 32px;
+    }
+
+    .nb-plan-card::before {
+      content: "";
+
+      position: absolute;
+
+      top: 0;
+      left: 0;
+      right: 0;
+
+      height: 4px;
+
+      background: var(--nb-blue);
+    }
+
+    .nb-plan-card.business::before {
+      background: var(--nb-green);
+    }
+
+    .nb-plan-card.extended::before {
+      background: var(--nb-teal);
+    }
+
+    .nb-plan-type {
+      color: var(--nb-blue-dark);
+
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .6px;
+      text-transform: uppercase;
+
+      margin-bottom: 15px;
+    }
+
+    .nb-plan-card.business .nb-plan-type {
+      color: var(--nb-green-dark);
+    }
+
+    .nb-plan-card.extended .nb-plan-type {
+      color: var(--nb-teal);
+    }
+
+    .nb-plan-card .nb-checklist {
+      padding-top: 8px;
+
+      margin-bottom: 25px;
+    }
+
+    .nb-plan-caption {
+      color: var(--nb-muted);
+
+      font-size: 12px;
+      line-height: 1.8;
+
+      text-align: center;
+
+      max-width: 850px;
+
+      margin: 25px auto 0;
+    }
+
+    /* ==========================================
+       MAINTENANCE PANEL
+    ========================================== */
+
+    .nb-maintenance-panel {
+      padding: 34px;
+
+      background: linear-gradient(
+        125deg,
+        #ffffff,
+        #edf7f8
+      );
+
+      border: 1px solid var(--nb-border);
+      border-radius: 23px;
+    }
+
+    .nb-maintenance-panel h2 {
+      color: var(--nb-navy);
+
+      font-size: clamp(27px,3vw,35px);
+      font-weight: 750;
+      line-height: 1.3;
+
+      margin-bottom: 17px;
+    }
+
+    .nb-maintenance-panel p {
+      color: var(--nb-muted);
+
+      font-size: 15px;
+      line-height: 1.8;
+    }
+
+    .nb-maintenance-grid {
+      display: grid;
+
+      grid-template-columns:
+        repeat(2,minmax(0,1fr));
+
+      gap: 12px;
+    }
+
+    .nb-maintenance-item {
+      display: flex;
+      align-items: center;
+
+      gap: 11px;
+
+      padding: 17px 14px;
+
+      background: #ffffff;
+
+      border: 1px solid #deeaed;
+      border-radius: 12px;
+
+      color: var(--nb-navy);
+
+      font-size: 13px;
+      font-weight: 600;
+      line-height: 1.5;
+    }
+
+    .nb-maintenance-item i {
+      color: var(--nb-green);
+
+      font-size: 19px;
+    }
+
+    .nb-scope-note {
+      color: var(--nb-muted);
+
+      font-size: 12px !important;
+      line-height: 1.8;
+
+      margin-top: 20px;
+    }
+
+    /* ==========================================
+       ENDPOINT360 PRODUCT SHOWCASE
+    ========================================== */
+
+    .nb-product-panel {
+      padding: 34px;
+
+      background: #ffffff;
+
+      border: 1px solid var(--nb-border);
+      border-radius: 24px;
+
+      box-shadow: 0 8px 30px rgba(16,38,56,.04);
+    }
+
+    .nb-product-panel h2 {
+      color: var(--nb-navy);
+
+      font-size: clamp(27px,3vw,35px);
+      font-weight: 750;
+      line-height: 1.3;
+
+      margin-bottom: 17px;
+    }
+
+    .nb-product-panel p {
+      color: var(--nb-muted);
+
+      font-size: 15px;
+      line-height: 1.85;
+    }
+
+    .nb-endpoint-visual {
+      padding: 25px;
+
+      background: linear-gradient(
+        135deg,
+        #e4effb,
+        #f5fafc
+      );
+
+      border: 1px solid #dce8f4;
+      border-radius: 18px;
+    }
+
+    .nb-endpoint-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      gap: 10px;
+
+      color: var(--nb-muted);
+
+      font-size: 11px;
+      font-weight: 600;
+
+      margin-bottom: 24px;
+    }
+
+    .nb-endpoint-header i {
+      font-size: 20px;
+      color: #315bb5;
+    }
+
+    .nb-endpoint-brand {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      gap: 13px;
+
+      color: var(--nb-navy);
+
+      font-size: 30px;
+      font-weight: 800;
+      letter-spacing: -1px;
+
+      margin: 15px 0 25px;
+    }
+
+    .nb-endpoint-brand i {
+      color: #315bb5;
+
+      font-size: 39px;
+    }
+
+    .nb-endpoint-grid {
+      display: grid;
+
+      grid-template-columns:
+        repeat(2,minmax(0,1fr));
+
+      gap: 10px;
+    }
+
+    .nb-endpoint-feature {
+      display: flex;
+      align-items: center;
+
+      gap: 10px;
+
+      padding: 14px 12px;
+
+      background: rgba(255,255,255,.94);
+
+      border: 1px solid #dce6ef;
+      border-radius: 10px;
+
+      color: var(--nb-navy);
+
+      font-size: 12px;
+      font-weight: 600;
+      line-height: 1.5;
+    }
+
+    .nb-endpoint-feature i {
+      color: var(--nb-blue);
+
+      font-size: 17px;
+    }
+
+    .nb-endpoint-feature:nth-child(even) i {
+      color: var(--nb-green);
+    }
+
+    .nb-endpoint-caption {
+      color: var(--nb-muted);
+
+      font-size: 11px;
+      line-height: 1.7;
+
+      text-align: center;
+
+      margin-top: 20px;
+    }
+
+    /* ==========================================
+       DELIVERY PROCESS
+    ========================================== */
+
+    .nb-process-card {
+      height: 100%;
+
+      padding: 24px 18px;
+
+      background: #ffffff;
+
+      border: 1px solid var(--nb-border);
+      border-radius: 17px;
+
+      text-align: center;
+
+      transition:
+        transform .25s ease,
+        box-shadow .25s ease;
+    }
+
+    .nb-process-card:hover {
+      transform: translateY(-4px);
+
+      box-shadow: 0 12px 28px rgba(16,38,56,.06);
+    }
+
+    .nb-step-number {
+      display: block;
+
+      color: #687d8d;
+
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+
+      margin-bottom: 16px;
+    }
+
+    .nb-process-card i {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+
+      width: 48px;
+      height: 48px;
+
+      background: var(--nb-soft-green);
+      color: var(--nb-green);
+
+      border-radius: 13px;
+
+      font-size: 23px;
+    }
+
+    #managed-process .row > div:nth-child(odd)
+    .nb-process-card i {
+      background: var(--nb-soft-blue);
+      color: var(--nb-blue);
+    }
+
+    .nb-process-card h3 {
+      color: var(--nb-navy);
+
+      font-size: 17px;
+      font-weight: 700;
+
+      margin: 18px 0 10px;
+    }
+
+    .nb-process-card p {
+      color: var(--nb-muted);
+
+      font-size: 13px;
+      line-height: 1.75;
+
+      margin: 0;
+    }
+
+    /* ==========================================
+       CASE STUDY
+    ========================================== */
+
+    .nb-case-panel {
+      padding: 34px;
+
+      background: #ffffff;
+
+      border: 1px solid var(--nb-border);
+      border-radius: 23px;
+
+      box-shadow: 0 8px 30px rgba(16,38,56,.04);
+    }
+
+    .nb-case-panel h2 {
+      color: var(--nb-navy);
+
+      font-size: clamp(27px,3vw,35px);
+      font-weight: 750;
+      line-height: 1.3;
+
+      margin-bottom: 18px;
+    }
+
+    .nb-case-panel p {
+      color: var(--nb-muted);
+
+      font-size: 15px;
+      line-height: 1.85;
+    }
+
+    .nb-case-highlight {
+      padding: 24px;
+
+      background: linear-gradient(
+        135deg,
+        #e8f5eb,
+        #edf6fa
+      );
+
+      border: 1px solid #dce9e5;
+      border-radius: 17px;
+    }
+
+    .nb-case-highlight h3 {
+      color: var(--nb-navy);
+
+      font-size: 20px;
+      font-weight: 700;
+
+      margin-bottom: 20px;
+    }
+
+    .nb-case-item {
+      display: flex;
+      align-items: center;
+
+      gap: 11px;
+
+      background: #ffffff;
+
+      border-radius: 9px;
+
+      padding: 12px 14px;
+      margin-bottom: 10px;
+
+      color: var(--nb-navy);
+
+      font-size: 13px;
+      font-weight: 500;
+    }
+
+    .nb-case-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .nb-case-item i {
+      color: var(--nb-green);
+
+      font-size: 15px;
+    }
+
+    /* ==========================================
+       SCOPE AND SERVICE RESPONSIBILITIES
+    ========================================== */
+
+    .nb-scope-card {
+      height: 100%;
+
+      padding: 28px;
+
+      background: #ffffff;
+
+      border: 1px solid var(--nb-border);
+      border-radius: 18px;
+    }
+
+    .nb-scope-card h3 {
+      display: flex;
+      align-items: center;
+
+      gap: 10px;
+
+      color: var(--nb-navy);
+
+      font-size: 21px;
+      font-weight: 700;
+
+      margin-bottom: 20px;
+    }
+
+    .nb-scope-card h3 i {
+      color: var(--nb-blue);
+
+      font-size: 25px;
+    }
+
+    .nb-scope-card p {
+      color: var(--nb-muted);
+
+      font-size: 14px;
+      line-height: 1.8;
+    }
+
+    /* ==========================================
+       BUTTONS
+    ========================================== */
+
+    #nb-main .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+
+      gap: 8px;
+
+      padding: 12px 20px;
+
+      border-radius: 10px;
+
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    #nb-main .btn-success {
+      background: var(--nb-green-dark);
+      border-color: var(--nb-green-dark);
+
       color: #ffffff;
     }
 
-    .footer-bottom {
-      margin-top: 34px;
-      padding-top: 17px;
-      border-top: 1px solid rgba(255,255,255,.08);
-      display: flex;
-      justify-content: space-between;
-      gap: 16px;
-      color: #718096;
-      font-size: 12.5px;
+    #nb-main .btn-success:hover {
+      background: #135729;
+      border-color: #135729;
     }
 
-    @media (max-width: 768px) {
+    #nb-main .btn-outline-success {
+      color: var(--nb-green-dark);
+      border-color: #a4cdb0;
+    }
 
-      .service-hero h1 {
-        font-size: 34px;
+    #nb-main .btn-outline-success:hover {
+      background: var(--nb-green-dark);
+      border-color: var(--nb-green-dark);
+
+      color: #ffffff;
+    }
+
+    /* ==========================================
+       FAQ
+    ========================================== */
+
+    .nb-faq {
+      max-width: 920px;
+      margin: 0 auto;
+    }
+
+    .nb-faq details {
+      background: #ffffff;
+
+      border: 1px solid var(--nb-border);
+      border-radius: 13px;
+
+      overflow: hidden;
+
+      margin-bottom: 12px;
+    }
+
+    .nb-faq summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      gap: 15px;
+
+      padding: 20px 24px;
+
+      color: var(--nb-navy);
+
+      font-size: 15px;
+      font-weight: 600;
+
+      cursor: pointer;
+
+      list-style: none;
+    }
+
+    .nb-faq summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .nb-faq summary::after {
+      content: "+";
+
+      flex-shrink: 0;
+
+      color: var(--nb-green);
+
+      font-size: 22px;
+      font-weight: 400;
+    }
+
+    .nb-faq details[open] summary {
+      background: #f6faf8;
+    }
+
+    .nb-faq details[open] summary::after {
+      content: "\2212";
+    }
+
+    .nb-faq-answer {
+      padding: 2px 24px 20px;
+
+      color: var(--nb-muted);
+
+      font-size: 14px;
+      line-height: 1.85;
+    }
+
+    .nb-faq-answer p {
+      margin: 12px 0 0;
+    }
+
+    /* ==========================================
+       FINAL CTA
+    ========================================== */
+
+    .nb-final-cta {
+      position: relative;
+      overflow: hidden;
+
+      padding: 75px 20px;
+
+      color: #ffffff;
+
+      background:
+        radial-gradient(
+          ellipse at 95% 10%,
+          rgba(89,208,167,.18),
+          transparent 55%
+        ),
+        linear-gradient(
+          115deg,
+          #102638 0%,
+          #086184 48%,
+          #196b31 100%
+        );
+    }
+
+    .nb-final-cta h2 {
+      max-width: 900px;
+
+      color: #ffffff;
+
+      font-size: clamp(28px,3vw,40px);
+      font-weight: 750;
+      line-height: 1.3;
+
+      margin: 0 auto 17px;
+    }
+
+    .nb-final-cta p {
+      max-width: 740px;
+
+      color: #e0eef0;
+
+      font-size: 16px;
+      line-height: 1.8;
+
+      margin: 0 auto;
+    }
+
+    #nb-main .nb-final-cta .btn-light {
+      background: #ffffff;
+      color: var(--nb-green-dark);
+      border-color: #ffffff;
+    }
+
+    #nb-main .nb-final-cta .btn-outline-light {
+      color: #ffffff;
+      border-color: rgba(255,255,255,.55);
+    }
+
+    #nb-main .nb-final-cta .btn-outline-light:hover {
+      background: rgba(255,255,255,.12);
+    }
+
+    /* ==========================================
+       CORPORATE FOOTER
+    ========================================== */
+
+    #footer.footer-premium {
+      background: #0d1726;
+      color: #b6c3d2;
+
+      padding: 50px 0 23px;
+    }
+
+    .nb-footer-grid {
+      display: grid;
+
+      grid-template-columns:
+        1.35fr 1fr 1fr 1fr 1.15fr;
+
+      gap: 28px;
+    }
+
+    #footer .footer-brand {
+      display: inline-flex;
+      align-items: center;
+
+      gap: 11px;
+
+      color: #ffffff;
+      text-decoration: none;
+
+      margin-bottom: 18px;
+    }
+
+    #footer .footer-logo {
+      width: 42px;
+      height: 42px;
+
+      object-fit: contain;
+
+      background: #ffffff;
+      border-radius: 10px;
+
+      padding: 5px;
+    }
+
+    #footer .footer-brand span {
+      color: #ffffff;
+
+      font-size: 22px;
+      font-weight: 700;
+    }
+
+    #footer .footer-description {
+      color: #b6c3d2;
+
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    #footer .footer-social {
+      display: flex;
+      gap: 9px;
+    }
+
+    #footer .footer-social a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+
+      width: 36px;
+      height: 36px;
+
+      color: #e2e8f0;
+
+      background: rgba(255,255,255,.05);
+
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 9px;
+
+      text-decoration: none;
+    }
+
+    #footer .footer-heading {
+      color: #ffffff;
+
+      font-size: 14px;
+      font-weight: 700;
+
+      margin: 5px 0 20px;
+    }
+
+    #footer .nb-footer-links {
+      display: flex;
+      flex-direction: column;
+
+      gap: 12px;
+    }
+
+    #footer .nb-footer-links a {
+      color: #b6c3d2;
+
+      font-size: 12px;
+      line-height: 1.6;
+
+      text-decoration: none;
+    }
+
+    #footer .nb-footer-links a:hover {
+      color: #ffffff;
+    }
+
+    #footer .footer-contact-item {
+      display: flex;
+      align-items: flex-start;
+
+      gap: 9px;
+
+      color: #b6c3d2;
+
+      font-size: 12px;
+      line-height: 1.7;
+
+      margin-bottom: 14px;
+
+      overflow-wrap: anywhere;
+    }
+
+    #footer .footer-contact-item i {
+      color: #79dba7;
+
+      font-size: 16px;
+    }
+
+    #footer .footer-contact-item a {
+      color: #b6c3d2;
+      text-decoration: none;
+    }
+
+    #footer .footer-whatsapp {
+      display: inline-flex;
+      align-items: center;
+
+      gap: 7px;
+
+      padding: 9px 13px;
+
+      background: rgba(73,195,84,.08);
+
+      border: 1px solid rgba(73,195,84,.35);
+      border-radius: 9px;
+
+      color: #79dba7;
+
+      font-size: 12px;
+      font-weight: 600;
+
+      text-decoration: none;
+    }
+
+    #footer .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+
+      gap: 12px;
+
+      padding-top: 22px;
+      margin-top: 38px;
+
+      border-top: 1px solid rgba(255,255,255,.10);
+
+      color: #9caec0;
+
+      font-size: 12px;
+    }
+
+    #footer .footer-legal {
+      display: flex;
+      flex-wrap: wrap;
+
+      gap: 18px;
+    }
+
+    #footer .footer-legal a {
+      color: #9caec0;
+
+      font-size: 12px;
+      text-decoration: none;
+    }
+
+    /* ==========================================
+       FLOATING CONTACT BUTTONS
+    ========================================== */
+
+    .nb-floating-contact {
+      position: fixed;
+
+      right: 20px;
+      bottom: 76px;
+
+      display: flex;
+      flex-direction: column;
+
+      gap: 9px;
+
+      z-index: 998;
+    }
+
+    .nb-floating-contact a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+
+      gap: 7px;
+
+      min-width: 115px;
+      min-height: 43px;
+
+      padding: 10px 17px;
+
+      border-radius: 30px;
+
+      font-size: 13px;
+      font-weight: 600;
+
+      text-decoration: none;
+
+      box-shadow: 0 5px 18px rgba(16,38,56,.13);
+    }
+
+    .nb-floating-contact .nb-call {
+      color: var(--nb-green-dark);
+
+      background: #ffffff;
+
+      border: 1px solid #a4cdb0;
+    }
+
+    .nb-floating-contact .nb-whatsapp {
+      color: #ffffff;
+
+      background: #12834b;
+
+      border: 1px solid #12834b;
+    }
+
+    .back-to-top {
+      right: 20px !important;
+      bottom: 18px !important;
+
+      border-radius: 10px !important;
+
+      background: var(--nb-green) !important;
+    }
+
+    /* ==========================================
+       RESPONSIVE DESIGN
+    ========================================== */
+
+    @media (min-width: 992px) {
+
+      .nb-managed-hero .nb-hero-content {
+        width: 54%;
+        padding-right: 30px;
       }
 
-      .service-hero p {
-        font-size: 17px;
+      .nb-managed-hero .nb-hero-visual-column {
+        width: 46%;
       }
 
-      .hero-icon {
-        width: 140px;
-        height: 140px;
+    }
+
+    @media (max-width: 1199px) {
+
+      .nb-footer-grid {
+        grid-template-columns:
+          repeat(3,minmax(0,1fr));
       }
 
-      .footer-links-grid {
-        grid-template-columns: 1fr 1fr;
+    }
+
+    @media (max-width: 991px) {
+
+      .nb-managed-hero {
+        padding: 105px 0 50px;
       }
 
-      .footer-bottom {
-        flex-direction: column;
-        gap: 6px;
+      .nb-managed-hero h1 {
+        font-size: clamp(35px,6vw,48px);
+        letter-spacing: -1.4px;
+      }
+
+      .nb-managed-visual {
+        max-width: 540px;
+
+        margin: 10px auto 0;
+      }
+
+      #nb-main .nb-section {
+        padding: 60px 0;
+      }
+
+      .nb-footer-grid {
+        grid-template-columns:
+          repeat(2,minmax(0,1fr));
+      }
+
+    }
+
+    @media (max-width: 575px) {
+
+      .nb-managed-hero {
+        padding: 95px 0 35px;
+      }
+
+      .nb-breadcrumbs {
+        font-size: 11px;
+
+        margin-bottom: 22px;
+      }
+
+      .nb-managed-hero h1 {
+        font-size: 35px;
+        letter-spacing: -1.2px;
+      }
+
+      .nb-hero-description {
+        font-size: 15px;
+        line-height: 1.75;
+
+        margin-bottom: 21px;
+      }
+
+      .nb-service-label {
+        font-size: 10px;
+      }
+
+      .nb-managed-hero .btn {
+        font-size: 12px;
+
+        padding: 11px 15px;
+
+        min-height: 45px;
+      }
+
+      .nb-hero-notes {
+        font-size: 11px;
+      }
+
+      .nb-managed-visual {
+        padding: 15px;
+
+        border-radius: 18px;
+      }
+
+      .nb-visual-brand {
+        gap: 13px;
+      }
+
+      .nb-visual-brand img {
+        width: 68px;
+      }
+
+      .nb-visual-brand strong {
+        font-size: 21px;
+      }
+
+      .nb-visual-brand span {
+        font-size: 9px;
+      }
+
+      .nb-visual-tile {
+        min-height: 125px;
+
+        padding: 13px;
+      }
+
+      .nb-visual-tile h3 {
+        font-size: 13px;
+      }
+
+      .nb-visual-tile p {
+        font-size: 11px;
+      }
+
+      #nb-main .nb-section {
+        padding: 48px 0;
+      }
+
+      .nb-section-heading h2 {
+        font-size: 28px;
+      }
+
+      .nb-section-heading p {
+        font-size: 14px;
+      }
+
+      .nb-card,
+      .nb-scope-card {
+        padding: 23px;
+      }
+
+      .nb-card h3 {
+        font-size: 20px;
+      }
+
+      .nb-challenge-panel {
+        padding: 22px;
+      }
+
+      .nb-challenge-panel h2 {
+        font-size: 27px;
+      }
+
+      .nb-challenge-item {
+        padding: 13px;
+      }
+
+      .nb-operations-body {
+        padding: 15px;
+      }
+
+      .nb-operation {
+        padding: 13px;
+      }
+
+      .nb-maintenance-panel,
+      .nb-product-panel,
+      .nb-case-panel {
+        padding: 23px;
+      }
+
+      .nb-maintenance-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .nb-endpoint-visual {
+        padding: 17px;
+      }
+
+      .nb-endpoint-brand {
+        font-size: 25px;
+      }
+
+      .nb-endpoint-brand i {
+        font-size: 30px;
+      }
+
+      .nb-endpoint-feature {
+        font-size: 11px;
+
+        padding: 12px 9px;
+      }
+
+      .nb-case-highlight {
+        padding: 18px;
+      }
+
+      .nb-faq summary {
+        padding: 17px 18px;
+
+        font-size: 14px;
+      }
+
+      .nb-faq-answer {
+        padding: 2px 18px 18px;
+      }
+
+      .nb-final-cta {
+        padding: 55px 16px;
+      }
+
+      .nb-footer-grid {
+        gap: 28px 18px;
+      }
+
+      .nb-footer-brand-column,
+      .nb-footer-contact-column {
+        grid-column: 1 / -1;
+      }
+
+      #footer.footer-premium {
+        padding-bottom: 145px;
+      }
+
+      .nb-floating-contact {
+        right: 12px;
+        bottom: 72px;
+      }
+
+      .nb-floating-contact a {
+        min-width: 100px;
+        min-height: 38px;
+
+        padding: 8px 12px;
+
+        font-size: 12px;
+      }
+
+      .back-to-top {
+        right: 12px !important;
+        bottom: 14px !important;
+      }
+
+    }
+
+    @media (max-width: 350px) {
+
+      .nb-managed-hero h1 {
+        font-size: 30px;
+      }
+
+      .nb-visual-grid,
+      .nb-operations-grid,
+      .nb-endpoint-grid,
+      .nb-footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+
+      html {
+        scroll-behavior: auto !important;
+      }
+
+      .nb-card,
+      .nb-process-card {
+        transition: none !important;
+      }
+
+      .nb-card:hover,
+      .nb-process-card:hover {
+        transform: none !important;
       }
 
     }
@@ -428,8 +2217,9 @@
 
 <body>
 
-
-<!-- HEADER -->
+<!-- ==========================================
+     HEADER
+========================================== -->
 
 <header id="header"
         class="fixed-top d-flex align-items-center">
@@ -440,48 +2230,47 @@
 
       <a href="/">
 
-        <img
-          src="/assets/img/nano-log.png"
-          alt="Nanobricks"
-          height="40">
+        <img src="/assets/img/nano-log.png"
+             alt="Nanobricks"
+             height="40">
 
       </a>
 
     </div>
 
-
-    <nav id="navbar"
-         class="navbar">
+    <nav id="navbar" class="navbar">
 
       <ul>
 
-        <li>
-          <a href="/">
-            Home
-          </a>
-        </li>
+        <li><a href="/">Home</a></li>
 
+        <!-- SERVICES -->
 
         <li class="dropdown">
 
-          <a class="active"
-             href="/#services">
+          <a href="/#services">
 
-            <span>
-              Services
-            </span>
+            <span>Services</span>
 
             <i class="bi bi-chevron-down"></i>
 
           </a>
 
-
           <ul>
 
             <li>
-              <a class="active"
-                 href="/services/managed-it/">
-                Managed IT & AMC
+              <a href="/services/web-software/">
+                Software Development
+              </a>
+            </li>
+
+            <li>
+              <a href="/services/managed-it/"
+                 class="active"
+                 aria-current="page">
+
+                Managed IT Services
+
               </a>
             </li>
 
@@ -498,14 +2287,8 @@
             </li>
 
             <li>
-              <a href="/services/cloud-security/">
-                Cloud Security
-              </a>
-            </li>
-
-            <li>
               <a href="/services/devops-automation/">
-                DevOps & Automation
+                DevOps &amp; Automation
               </a>
             </li>
 
@@ -516,14 +2299,14 @@
             </li>
 
             <li>
-              <a href="/services/web-software/">
-                Web & Software
+              <a href="/services/cloud-security/">
+                Cloud Security
               </a>
             </li>
 
             <li>
               <a href="/services/backup-continuity/">
-                Backup & Continuity
+                Backup &amp; Continuity
               </a>
             </li>
 
@@ -537,14 +2320,13 @@
 
         </li>
 
+        <!-- TOOLS -->
 
         <li class="dropdown">
 
           <a href="/tools/">
 
-            <span>
-              Tools
-            </span>
+            <span>Tools</span>
 
             <i class="bi bi-chevron-down"></i>
 
@@ -553,9 +2335,7 @@
           <ul>
 
             <li>
-              <a href="/tools/">
-                All Tools
-              </a>
+              <a href="/tools/">All Tools</a>
             </li>
 
             <li>
@@ -565,23 +2345,32 @@
             </li>
 
             <li>
-              <a href="/tools/pdf/">
-                PDF Tools
+              <a href="/tools/endpoint360/">
+                Endpoint360
               </a>
+            </li>
+
+            <li>
+              <a href="/tools/threat360/">
+                Threat360
+              </a>
+            </li>
+
+            <li>
+              <a href="/tools/pdf/">PDF Tools</a>
             </li>
 
           </ul>
 
         </li>
 
+        <!-- CASE STUDIES -->
 
         <li class="dropdown">
 
           <a href="/case-studies/">
 
-            <span>
-              Case Studies
-            </span>
+            <span>Case Studies</span>
 
             <i class="bi bi-chevron-down"></i>
 
@@ -611,48 +2400,29 @@
 
         </li>
 
+        <li><a href="/#about">About</a></li>
 
         <li>
-          <a href="/#about">
-            About
-          </a>
+          <a href="/company-story/">Company Story</a>
         </li>
 
-
         <li>
-          <a href="/company-story/">
-            Company Story
-          </a>
+          <a href="/academy/">Academy</a>
         </li>
 
-
-        <li>
-          <a href="/academy/">
-            Academy
-          </a>
-        </li>
-
-
-        <li>
-          <a href="/#contact">
-            Contact
-          </a>
-        </li>
-
+        <li><a href="/#contact">Contact</a></li>
 
         <li>
 
-          <a class="getstarted"
-             href="/#it-assessment">
+          <a class="getstarted" href="/#enquiry">
 
-            Request IT Assessment
+            Talk to Us
 
           </a>
 
         </li>
 
       </ul>
-
 
       <i class="bi bi-list mobile-nav-toggle"></i>
 
@@ -662,73 +2432,1928 @@
 
 </header>
 
+<main id="nb-main">
 
-<!-- HERO -->
+<!-- ==========================================
+     MANAGED IT HERO
+========================================== -->
 
-<section class="service-hero">
+<section class="nb-managed-hero">
 
   <div class="container">
 
-    <div class="row align-items-center gy-4">
+    <nav class="nb-breadcrumbs"
+         aria-label="Breadcrumb">
 
+      <a href="/">Home</a>
 
-      <div class="col-lg-8">
+      <i class="bi bi-chevron-right"></i>
 
-        <div class="service-label">
+      <a href="/#services">Services</a>
 
-          <i class="bi bi-tools"></i>
+      <i class="bi bi-chevron-right"></i>
 
-          Nanobricks Technology Services
+      <span aria-current="page">
+
+        Managed IT Services
+
+      </span>
+
+    </nav>
+
+    <div class="row gy-4 gx-lg-5 align-items-center">
+
+      <!-- HERO CONTENT -->
+
+      <div class="col-lg-6 nb-hero-content">
+
+        <div class="nb-service-label">
+
+          <i class="bi bi-headset"></i>
+
+          Nanobricks Managed IT &amp; AMC
 
         </div>
 
-
         <h1>
-          Managed IT & AMC Services
+
+          Focus on your business.
+
+          <span>We'll focus on your IT.</span>
+
         </h1>
 
+        <p class="nb-hero-description">
 
-        <p>
+          Keep your business technology organized,
+          supported and ready for everyday operations.
 
-          Reliable ongoing technology support for businesses
-          that need structured IT operations without maintaining
-          a large internal IT team.
+          Nanobricks provides ongoing IT management,
+          preventive maintenance and technical support
+          through flexible monthly and annual service
+          arrangements.
 
         </p>
 
+        <div class="nb-hero-buttons">
 
-        <div class="d-flex flex-wrap gap-3 mt-4">
+          <a href="/it-assessment/"
+             class="btn btn-success"
+             onclick="gtag('event','managed_it_assessment_click');">
 
-          <a href="/#it-assessment"
-             class="btn btn-success btn-lg">
+            Request IT Assessment
 
-            Request Managed IT Assessment
+            <i class="bi bi-arrow-right"></i>
 
           </a>
 
+          <a href="#managed-services"
+             class="btn btn-outline-dark">
 
-          <a href="/#contact"
-             class="btn btn-outline-dark btn-lg">
-
-            Contact Nanobricks
+            Explore IT Services
 
           </a>
 
         </div>
 
+        <div class="nb-hero-notes">
+
+          <span>
+
+            <i class="bi bi-check-circle"></i>
+
+            Monthly &amp; Annual Support
+
+          </span>
+
+          <span>
+
+            <i class="bi bi-check-circle"></i>
+
+            Preventive Maintenance
+
+          </span>
+
+          <span>
+
+            <i class="bi bi-check-circle"></i>
+
+            Defined Service Scope
+
+          </span>
+
+        </div>
+
       </div>
 
+      <!-- BRAND SHOWCASE -->
 
-      <div class="col-lg-4 text-center">
+      <div class="col-lg-6 nb-hero-visual-column">
 
-        <div class="hero-icon">
+        <div class="nb-managed-visual">
+
+          <div class="nb-visual-accent"></div>
+
+          <div class="nb-visual-brand">
+
+            <img src="/assets/img/nano-log.png"
+                 alt="Nanobricks logo">
+
+            <div>
+
+              <strong>NANOBRICKS</strong>
+
+              <span>Managed IT Services</span>
+
+            </div>
+
+          </div>
+
+          <div class="nb-visual-grid">
+
+            <div class="nb-visual-tile nb-tile-blue">
+
+              <i class="bi bi-pc-display"></i>
+
+              <h3>Device Management</h3>
+
+              <p>
+
+                Computers, software and everyday workplace IT.
+
+              </p>
+
+            </div>
+
+            <div class="nb-visual-tile nb-tile-green">
+
+              <i class="bi bi-headset"></i>
+
+              <h3>Technical Support</h3>
+
+              <p>
+
+                Practical assistance for agreed business IT needs.
+
+              </p>
+
+            </div>
+
+            <div class="nb-visual-tile nb-tile-teal">
+
+              <i class="bi bi-shield-check"></i>
+
+              <h3>IT Health &amp; Security</h3>
+
+              <p>
+
+                Preventive checks, updates and configuration reviews.
+
+              </p>
+
+            </div>
+
+            <div class="nb-visual-tile nb-tile-navy">
+
+              <i class="bi bi-calendar-check"></i>
+
+              <h3>Ongoing Maintenance</h3>
+
+              <p>
+
+                Structured monthly and annual support arrangements.
+
+              </p>
+
+            </div>
+
+          </div>
+
+          <div class="nb-visual-caption">
+
+            Assess. Maintain. Support. Improve.
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ==========================================
+     MANAGED IT SERVICE COVERAGE
+========================================== -->
+
+<section id="managed-services"
+         class="nb-section alt">
+
+  <div class="container">
+
+    <div class="nb-section-heading">
+
+      <h2>Complete Support for Your Business IT</h2>
+
+      <p>
+
+        Flexible technology support covering everyday
+        computers, applications, users, infrastructure
+        and ongoing IT operations.
+
+      </p>
+
+    </div>
+
+    <div class="row gy-4">
+
+      <!-- ENDPOINT MANAGEMENT -->
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-blue">
+
+            <i class="bi bi-pc-display"></i>
+
+          </div>
+
+          <h3>Computer &amp; Device Management</h3>
+
+          <p>
+
+            Maintain a consistent and organized business
+            computer environment with ongoing device
+            administration and technical assistance.
+
+          </p>
+
+          <ul class="nb-checklist">
+
+            <li>Laptop and desktop support</li>
+
+            <li>Operating system configuration</li>
+
+            <li>Device inventory and documentation</li>
+
+            <li>Computer performance reviews</li>
+
+          </ul>
+
+        </article>
+
+      </div>
+
+      <!-- TECHNICAL SUPPORT -->
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-green">
+
+            <i class="bi bi-headset"></i>
+
+          </div>
+
+          <h3>IT Helpdesk &amp; Technical Support</h3>
+
+          <p>
+
+            Get practical technical assistance for
+            everyday workplace IT issues through
+            agreed remote or onsite support arrangements.
+
+          </p>
+
+          <ul class="nb-checklist">
+
+            <li>Remote troubleshooting</li>
+
+            <li>Software and system assistance</li>
+
+            <li>Issue tracking and coordination</li>
+
+            <li>Onsite visits where agreed</li>
+
+          </ul>
+
+        </article>
+
+      </div>
+
+      <!-- APPLICATION SUPPORT -->
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-teal">
+
+            <i class="bi bi-window-stack"></i>
+
+          </div>
+
+          <h3>Software &amp; Application Support</h3>
+
+          <p>
+
+            Support business applications, software
+            installations and configuration requirements
+            for everyday operations.
+
+          </p>
+
+          <ul class="nb-checklist">
+
+            <li>Approved software installation</li>
+
+            <li>Application configuration</li>
+
+            <li>Software issue troubleshooting</li>
+
+            <li>License and renewal coordination</li>
+
+          </ul>
+
+        </article>
+
+      </div>
+
+      <!-- PATCH MANAGEMENT -->
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-navy">
+
+            <i class="bi bi-arrow-repeat"></i>
+
+          </div>
+
+          <h3>Patch &amp; Update Management</h3>
+
+          <p>
+
+            Coordinate operating system and software
+            updates with consideration for business
+            requirements and operational continuity.
+
+          </p>
+
+          <ul class="nb-checklist">
+
+            <li>Operating system update reviews</li>
+
+            <li>Supported application updates</li>
+
+            <li>Maintenance-window planning</li>
+
+            <li>Update status verification</li>
+
+          </ul>
+
+        </article>
+
+      </div>
+
+      <!-- EMAIL -->
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-blue">
+
+            <i class="bi bi-envelope-check"></i>
+
+          </div>
+
+          <h3>Business Email &amp; Collaboration</h3>
+
+          <p>
+
+            Manage supported business email and
+            collaboration environments to help
+            employees communicate and work effectively.
+
+          </p>
+
+          <ul class="nb-checklist">
+
+            <li>Mailbox administration</li>
+
+            <li>User account configuration</li>
+
+            <li>Business email troubleshooting</li>
+
+            <li>Microsoft 365 and Google Workspace support</li>
+
+          </ul>
+
+        </article>
+
+      </div>
+
+      <!-- USER MANAGEMENT -->
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-green">
+
+            <i class="bi bi-person-check"></i>
+
+          </div>
+
+          <h3>User &amp; Access Administration</h3>
+
+          <p>
+
+            Help manage employee technology access,
+            account changes and device readiness
+            throughout the employee lifecycle.
+
+          </p>
+
+          <ul class="nb-checklist">
+
+            <li>Employee IT onboarding</li>
+
+            <li>Employee IT offboarding</li>
+
+            <li>Access and permission reviews</li>
+
+            <li>Account and device handover coordination</li>
+
+          </ul>
+
+        </article>
+
+      </div>
+
+      <!-- NETWORKING -->
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-teal">
+
+            <i class="bi bi-router"></i>
+
+          </div>
+
+          <h3>Office Network &amp; Peripheral Support</h3>
+
+          <p>
+
+            Maintain supported office connectivity,
+            shared resources and everyday workplace
+            technology requirements.
+
+          </p>
+
+          <ul class="nb-checklist">
+
+            <li>Network and Wi-Fi troubleshooting</li>
+
+            <li>Printer and scanner support</li>
+
+            <li>Shared storage configuration</li>
+
+            <li>Local connectivity reviews</li>
+
+          </ul>
+
+        </article>
+
+      </div>
+
+      <!-- SECURITY -->
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-green">
+
+            <i class="bi bi-shield-check"></i>
+
+          </div>
+
+          <h3>Endpoint Security &amp; IT Health</h3>
+
+          <p>
+
+            Review business device configurations,
+            security settings and common technology
+            risks to identify practical improvements.
+
+          </p>
+
+          <ul class="nb-checklist">
+
+            <li>Endpoint protection checks</li>
+
+            <li>Firewall configuration reviews</li>
+
+            <li>Security baseline assessment</li>
+
+            <li>Device health and compliance reviews</li>
+
+          </ul>
+
+        </article>
+
+      </div>
+
+      <!-- BACKUP -->
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-navy">
+
+            <i class="bi bi-database-check"></i>
+
+          </div>
+
+          <h3>Backup &amp; Recovery Readiness</h3>
+
+          <p>
+
+            Review supported backup arrangements and
+            coordinate recovery-readiness activities
+            according to agreed service requirements.
+
+          </p>
+
+          <ul class="nb-checklist">
+
+            <li>Backup status checks</li>
+
+            <li>Backup configuration reviews</li>
+
+            <li>Recovery-readiness coordination</li>
+
+            <li>Business data protection guidance</li>
+
+          </ul>
+
+        </article>
+
+      </div>
+
+      <!-- SERVER SUPPORT -->
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-blue">
+
+            <i class="bi bi-server"></i>
+
+          </div>
+
+          <h3>Server &amp; Infrastructure Support</h3>
+
+          <p>
+
+            Routine administration and maintenance
+            support for agreed server and infrastructure
+            environments.
+
+          </p>
+
+          <ul class="nb-checklist">
+
+            <li>Infrastructure health reviews</li>
+
+            <li>Routine administration</li>
+
+            <li>Storage and resource checks</li>
+
+            <li>Monitoring and maintenance coordination</li>
+
+          </ul>
+
+        </article>
+
+      </div>
+
+      <!-- CLOUD OPERATIONS -->
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-teal">
+
+            <i class="bi bi-cloud-check"></i>
+
+          </div>
+
+          <h3>Cloud Operations Support</h3>
+
+          <p>
+
+            Operational assistance for supported cloud
+            services, business applications and
+            infrastructure environments.
+
+          </p>
+
+          <ul class="nb-checklist">
+
+            <li>Cloud resource administration</li>
+
+            <li>Operational health reviews</li>
+
+            <li>Access and configuration checks</li>
+
+            <li>Cloud cost review assistance</li>
+
+          </ul>
+
+        </article>
+
+      </div>
+
+      <!-- WEBSITE AMC -->
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-green">
+
+            <i class="bi bi-globe2"></i>
+
+          </div>
+
+          <h3>Website &amp; Software Maintenance</h3>
+
+          <p>
+
+            Extend your Managed IT arrangement with
+            ongoing support for business websites
+            and supported software applications.
+
+          </p>
+
+          <ul class="nb-checklist">
+
+            <li>Agreed website content updates</li>
+
+            <li>Domain and SSL reviews</li>
+
+            <li>Application maintenance</li>
+
+            <li>Hosting and backup coordination</li>
+
+          </ul>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ==========================================
+     BUSINESS CHALLENGES
+========================================== -->
+
+<section class="nb-section">
+
+  <div class="container">
+
+    <div class="nb-section-heading">
+
+      <h2>Your Business Deserves Organized IT</h2>
+
+      <p>
+
+        Technology should support your employees and
+        business operations, not become a recurring
+        source of disruption.
+
+      </p>
+
+    </div>
+
+    <div class="row gy-4 align-items-center">
+
+      <div class="col-lg-6">
+
+        <div class="nb-challenge-panel">
+
+          <h2>Are these everyday IT challenges familiar?</h2>
+
+          <p>
+
+            Many growing businesses rely on occasional
+            troubleshooting instead of a structured
+            technology support arrangement.
+
+          </p>
+
+          <div class="nb-challenge-item">
+
+            <i class="bi bi-exclamation-circle"></i>
+
+            <div>
+
+              <strong>Repeated Computer Problems</strong>
+
+              <p>
+
+                Slow devices, software issues and
+                recurring technical interruptions.
+
+              </p>
+
+            </div>
+
+          </div>
+
+          <div class="nb-challenge-item">
+
+            <i class="bi bi-person-workspace"></i>
+
+            <div>
+
+              <strong>No Dedicated IT Team</strong>
+
+              <p>
+
+                Employees managing technical issues
+                alongside their normal responsibilities.
+
+              </p>
+
+            </div>
+
+          </div>
+
+          <div class="nb-challenge-item">
+
+            <i class="bi bi-folder2-open"></i>
+
+            <div>
+
+              <strong>Unorganized Business Technology</strong>
+
+              <p>
+
+                Inconsistent devices, software, user
+                access, shared data and IT documentation.
+
+              </p>
+
+            </div>
+
+          </div>
+
+          <div class="nb-challenge-item">
+
+            <i class="bi bi-shield-exclamation"></i>
+
+            <div>
+
+              <strong>Limited Visibility Into IT Risks</strong>
+
+              <p>
+
+                Uncertain update status, security
+                configurations and backup readiness.
+
+              </p>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="col-lg-6">
+
+        <div class="nb-operations-panel">
+
+          <div class="nb-operations-header">
+
+            <div class="nb-operations-brand">
+
+              <img src="/assets/img/nano-log.png"
+                   alt="">
+
+              Nanobricks
+
+            </div>
+
+            <span>IT Coverage Model</span>
+
+          </div>
+
+          <div class="nb-operations-body">
+
+            <div class="nb-operations-title">
+
+              Your Business IT Environment
+
+            </div>
+
+            <div class="nb-operations-grid">
+
+              <div class="nb-operation">
+
+                <i class="bi bi-pc-display"></i>
+
+                <strong>Devices</strong>
+
+                <span>
+
+                  Computers, inventory and device configuration
+
+                </span>
+
+              </div>
+
+              <div class="nb-operation">
+
+                <i class="bi bi-people"></i>
+
+                <strong>Users</strong>
+
+                <span>
+
+                  Accounts, access and employee IT support
+
+                </span>
+
+              </div>
+
+              <div class="nb-operation">
+
+                <i class="bi bi-window-stack"></i>
+
+                <strong>Applications</strong>
+
+                <span>
+
+                  Software, updates and business applications
+
+                </span>
+
+              </div>
+
+              <div class="nb-operation">
+
+                <i class="bi bi-router"></i>
+
+                <strong>Infrastructure</strong>
+
+                <span>
+
+                  Connectivity, servers and shared resources
+
+                </span>
+
+              </div>
+
+              <div class="nb-operation">
+
+                <i class="bi bi-shield-check"></i>
+
+                <strong>Security</strong>
+
+                <span>
+
+                  Endpoint protection and security configurations
+
+                </span>
+
+              </div>
+
+              <div class="nb-operation">
+
+                <i class="bi bi-database-check"></i>
+
+                <strong>Business Data</strong>
+
+                <span>
+
+                  Backup reviews and recovery-readiness checks
+
+                </span>
+
+              </div>
+
+            </div>
+
+            <div class="nb-operations-flow">
+
+              <span>Assess</span>
+
+              <i class="bi bi-arrow-right"></i>
+
+              <span>Organize</span>
+
+              <i class="bi bi-arrow-right"></i>
+
+              <span>Maintain</span>
+
+              <i class="bi bi-arrow-right"></i>
+
+              <span>Improve</span>
+
+            </div>
+
+          </div>
+
+          <div class="nb-operations-caption">
+
+            Illustrative Managed IT coverage model.
+            Actual service coverage is defined by the
+            customer environment and agreed support scope.
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="text-center mt-4">
+
+      <a href="/it-assessment/"
+         class="btn btn-success"
+         onclick="gtag('event','managed_it_assessment_click');">
+
+        Understand Your Current IT Environment
+
+        <i class="bi bi-arrow-right"></i>
+
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ==========================================
+     WHY MANAGED IT
+========================================== -->
+
+<section class="nb-section alt">
+
+  <div class="container">
+
+    <div class="nb-section-heading">
+
+      <h2>Why Choose Managed IT With Nanobricks?</h2>
+
+      <p>
+
+        Move from occasional IT troubleshooting
+        toward a more consistent technology
+        support arrangement.
+
+      </p>
+
+    </div>
+
+    <div class="row gy-4">
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-blue">
+
+            <i class="bi bi-clipboard-check"></i>
+
+          </div>
+
+          <h3>Structured IT Operations</h3>
+
+          <p>
+
+            Defined responsibilities, documented
+            environments and organized support
+            activities based on your business needs.
+
+          </p>
+
+        </article>
+
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-green">
+
+            <i class="bi bi-calendar-check"></i>
+
+          </div>
+
+          <h3>Preventive Maintenance</h3>
+
+          <p>
+
+            Routine checks intended to identify
+            configuration problems and maintenance
+            needs before they cause larger disruptions.
+
+          </p>
+
+        </article>
+
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-teal">
+
+            <i class="bi bi-wallet2"></i>
+
+          </div>
+
+          <h3>Predictable Service Arrangements</h3>
+
+          <p>
+
+            Monthly or annual support arrangements
+            with agreed coverage and commercial terms,
+            helping businesses plan their IT expenditure.
+
+          </p>
+
+        </article>
+
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-navy">
+
+            <i class="bi bi-shield-check"></i>
+
+          </div>
+
+          <h3>Security-Aware IT Management</h3>
+
+          <p>
+
+            Security considerations integrated into
+            everyday technology administration,
+            maintenance and device reviews.
+
+          </p>
+
+        </article>
+
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-blue">
+
+            <i class="bi bi-file-earmark-text"></i>
+
+          </div>
+
+          <h3>Better IT Visibility</h3>
+
+          <p>
+
+            Understand business devices, supported
+            software, maintenance requirements and
+            improvement opportunities more clearly.
+
+          </p>
+
+        </article>
+
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-green">
+
+            <i class="bi bi-graph-up-arrow"></i>
+
+          </div>
+
+          <h3>Support That Can Grow With You</h3>
+
+          <p>
+
+            Review and adjust the agreed support
+            arrangement as your employees, devices
+            and technology requirements evolve.
+
+          </p>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ==========================================
+     FLEXIBLE SUPPORT ARRANGEMENTS
+========================================== -->
+
+<section id="support-models"
+         class="nb-section">
+
+  <div class="container">
+
+    <div class="nb-section-heading">
+
+      <h2>Flexible IT Support for Your Business</h2>
+
+      <p>
+
+        Choose an engagement approach based on your
+        business size, technology environment and
+        required level of ongoing support.
+
+      </p>
+
+    </div>
+
+    <div class="row gy-4">
+
+      <!-- ESSENTIAL SUPPORT -->
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card nb-plan-card">
+
+          <div class="nb-plan-type">
+
+            Everyday IT Requirements
+
+          </div>
+
+          <div class="nb-card-icon nb-icon-blue">
+
+            <i class="bi bi-pc-display"></i>
+
+          </div>
+
+          <h3>Essential IT Support</h3>
+
+          <p>
+
+            Suitable for small offices and businesses
+            that need dependable assistance with
+            everyday computers and workplace technology.
+
+          </p>
+
+          <ul class="nb-checklist">
+
+            <li>Laptop and desktop support</li>
+
+            <li>Agreed remote troubleshooting</li>
+
+            <li>Operating system and software assistance</li>
+
+            <li>Basic device health reviews</li>
+
+            <li>Printer and connectivity assistance</li>
+
+            <li>Periodic maintenance recommendations</li>
+
+          </ul>
+
+          <a href="/#enquiry"
+             class="btn btn-outline-success mt-auto"
+             onclick="gtag('event','essential_it_support_enquiry');">
+
+            Discuss Essential Support
+
+          </a>
+
+        </article>
+
+      </div>
+
+      <!-- BUSINESS MANAGED IT -->
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card nb-plan-card business">
+
+          <div class="nb-plan-type">
+
+            Ongoing Business IT Management
+
+          </div>
+
+          <div class="nb-card-icon nb-icon-green">
+
+            <i class="bi bi-building-gear"></i>
+
+          </div>
+
+          <h3>Business Managed IT</h3>
+
+          <p>
+
+            Suitable for growing organizations
+            looking for a more comprehensive
+            ongoing technology support arrangement.
+
+          </p>
+
+          <ul class="nb-checklist">
+
+            <li>Business device management</li>
+
+            <li>Planned software and system updates</li>
+
+            <li>User and access administration</li>
+
+            <li>Business email support</li>
+
+            <li>Endpoint security and health reviews</li>
+
+            <li>Backup and shared storage checks</li>
+
+            <li>Agreed periodic reporting</li>
+
+          </ul>
+
+          <a href="/#enquiry"
+             class="btn btn-success mt-auto"
+             onclick="gtag('event','business_managed_it_enquiry');">
+
+            Discuss Managed IT
+
+          </a>
+
+        </article>
+
+      </div>
+
+      <!-- EXTENDED MANAGED IT -->
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card nb-plan-card extended">
+
+          <div class="nb-plan-type">
+
+            Customized Technology Coverage
+
+          </div>
+
+          <div class="nb-card-icon nb-icon-teal">
+
+            <i class="bi bi-diagram-3"></i>
+
+          </div>
+
+          <h3>Extended Managed IT</h3>
+
+          <p>
+
+            Customized arrangements for businesses
+            with broader infrastructure, cloud,
+            software and operational requirements.
+
+          </p>
+
+          <ul class="nb-checklist">
+
+            <li>Customized business IT coverage</li>
+
+            <li>Server and infrastructure support</li>
+
+            <li>Supported cloud operations</li>
+
+            <li>Network administration assistance</li>
+
+            <li>Security improvement coordination</li>
+
+            <li>Backup and continuity planning</li>
+
+            <li>Technology roadmap discussions</li>
+
+          </ul>
+
+          <a href="/#enquiry"
+             class="btn btn-outline-success mt-auto"
+             onclick="gtag('event','extended_managed_it_enquiry');">
+
+            Request Customized Support
+
+          </a>
+
+        </article>
+
+      </div>
+
+    </div>
+
+    <p class="nb-plan-caption">
+
+      These are indicative engagement models rather than
+      fixed-price or unlimited-support packages.
+
+      Final device coverage, included activities,
+      service hours, onsite visits, response expectations
+      and pricing are defined after assessment and
+      agreement with the customer.
+
+    </p>
+
+  </div>
+
+</section>
+
+<!-- ==========================================
+     MONTHLY AND ANNUAL MAINTENANCE
+========================================== -->
+
+<section id="it-amc"
+         class="nb-section alt">
+
+  <div class="container">
+
+    <div class="nb-maintenance-panel">
+
+      <div class="row gy-4 gx-lg-5 align-items-center">
+
+        <div class="col-lg-6">
+
+          <div class="nb-service-label">
+
+            <i class="bi bi-calendar-check"></i>
+
+            Monthly &amp; Annual IT Support
+
+          </div>
+
+          <h2>
+
+            Long-term IT support, not just one-time fixes.
+
+          </h2>
+
+          <p>
+
+            Businesses need ongoing technology maintenance
+            as devices age, software changes, employees
+            join or leave and operational requirements grow.
+
+          </p>
+
+          <p>
+
+            Nanobricks offers monthly and annual
+            maintenance arrangements designed around
+            your agreed business technology requirements.
+
+          </p>
+
+          <p>
+
+            From routine device checks to technical
+            assistance and maintenance coordination,
+            we help establish a structured IT support model.
+
+          </p>
+
+          <a href="/#enquiry"
+             class="btn btn-success mt-2"
+             onclick="gtag('event','it_amc_enquiry');">
+
+            Discuss an IT AMC
+
+            <i class="bi bi-arrow-right"></i>
+
+          </a>
+
+        </div>
+
+        <div class="col-lg-6">
+
+          <div class="nb-maintenance-grid">
+
+            <div class="nb-maintenance-item">
+
+              <i class="bi bi-pc-display"></i>
+
+              Device Maintenance
+
+            </div>
+
+            <div class="nb-maintenance-item">
+
+              <i class="bi bi-headset"></i>
+
+              Technical Assistance
+
+            </div>
+
+            <div class="nb-maintenance-item">
+
+              <i class="bi bi-arrow-repeat"></i>
+
+              Software Updates
+
+            </div>
+
+            <div class="nb-maintenance-item">
+
+              <i class="bi bi-shield-check"></i>
+
+              Security Reviews
+
+            </div>
+
+            <div class="nb-maintenance-item">
+
+              <i class="bi bi-envelope-check"></i>
+
+              Business Email Support
+
+            </div>
+
+            <div class="nb-maintenance-item">
+
+              <i class="bi bi-database-check"></i>
+
+              Backup Checks
+
+            </div>
+
+            <div class="nb-maintenance-item">
+
+              <i class="bi bi-router"></i>
+
+              Connectivity Reviews
+
+            </div>
+
+            <div class="nb-maintenance-item">
+
+              <i class="bi bi-file-earmark-text"></i>
+
+              Agreed IT Reporting
+
+            </div>
+
+          </div>
+
+          <p class="nb-scope-note">
+
+            Activities and maintenance frequency depend
+            on the selected support arrangement.
+            Hardware, replacement components, software
+            subscriptions and third-party services may
+            be quoted separately.
+
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ==========================================
+     ENDPOINT360 ASSESSMENT
+========================================== -->
+
+<section id="endpoint360-assessment"
+         class="nb-section">
+
+  <div class="container">
+
+    <div class="nb-section-heading">
+
+      <h2>Better IT Visibility With Nanobricks Endpoint360</h2>
+
+      <p>
+
+        Understand the condition and configuration
+        of supported business computers before
+        planning technology improvements.
+
+      </p>
+
+    </div>
+
+    <div class="nb-product-panel">
+
+      <div class="row gy-4 gx-lg-5 align-items-center">
+
+        <!-- PRODUCT SHOWCASE -->
+
+        <div class="col-lg-6">
+
+          <div class="nb-endpoint-visual">
+
+            <div class="nb-endpoint-header">
+
+              <span>
+
+                NANOBRICKS SOFTWARE PRODUCT
+
+              </span>
+
+              <i class="bi bi-windows"></i>
+
+            </div>
+
+            <div class="nb-endpoint-brand">
+
+              <i class="bi bi-pc-display"></i>
+
+              Endpoint360
+
+            </div>
+
+            <div class="nb-endpoint-grid">
+
+              <div class="nb-endpoint-feature">
+
+                <i class="bi bi-cpu"></i>
+
+                System Inventory
+
+              </div>
+
+              <div class="nb-endpoint-feature">
+
+                <i class="bi bi-speedometer2"></i>
+
+                Device Health
+
+              </div>
+
+              <div class="nb-endpoint-feature">
+
+                <i class="bi bi-shield-check"></i>
+
+                Security Configuration
+
+              </div>
+
+              <div class="nb-endpoint-feature">
+
+                <i class="bi bi-arrow-repeat"></i>
+
+                Update Assessment
+
+              </div>
+
+              <div class="nb-endpoint-feature">
+
+                <i class="bi bi-person-lock"></i>
+
+                User &amp; Access Review
+
+              </div>
+
+              <div class="nb-endpoint-feature">
+
+                <i class="bi bi-clipboard-check"></i>
+
+                Compliance Evaluation
+
+              </div>
+
+              <div class="nb-endpoint-feature">
+
+                <i class="bi bi-file-earmark-text"></i>
+
+                Assessment Evidence
+
+              </div>
+
+              <div class="nb-endpoint-feature">
+
+                <i class="bi bi-bar-chart-line"></i>
+
+                Interactive Reporting
+
+              </div>
+
+            </div>
+
+            <div class="nb-endpoint-caption">
+
+              Windows endpoint assessment software
+              developed by Nanobricks.
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- PRODUCT CONTENT -->
+
+        <div class="col-lg-6">
+
+          <div class="nb-service-label">
+
+            <i class="bi bi-grid"></i>
+
+            Developed by Nanobricks
+
+          </div>
+
+          <h2>
+
+            Know your devices. Understand your IT risks.
+
+          </h2>
+
+          <p>
+
+            Nanobricks Endpoint360 is our Windows
+            endpoint assessment software designed to
+            collect system information, evaluate device
+            configurations and present assessment findings
+            through an interactive local dashboard.
+
+          </p>
+
+          <p>
+
+            Where appropriate, Endpoint360 can support
+            Managed IT onboarding and periodic device
+            reviews by helping identify configuration
+            gaps and maintenance priorities.
+
+          </p>
+
+          <ul class="nb-checklist">
+
+            <li>Read-only assessment approach</li>
+
+            <li>System and software visibility</li>
+
+            <li>Security configuration findings</li>
+
+            <li>Evidence-based improvement recommendations</li>
+
+            <li>Local assessment reporting</li>
+
+          </ul>
+
+          <div class="d-flex flex-wrap gap-3 mt-4">
+
+            <a href="/tools/endpoint360/"
+               class="btn btn-success"
+               onclick="gtag('event','managed_it_endpoint360_click');">
+
+              Explore Endpoint360
+
+              <i class="bi bi-arrow-right"></i>
+
+            </a>
+
+            <a href="/#enquiry"
+               class="btn btn-outline-success">
+
+              Discuss Device Assessment
+
+            </a>
+
+          </div>
+
+          <p class="nb-scope-note">
+
+            Endpoint360 is an assessment tool.
+            Its results do not constitute formal
+            compliance certification, continuous
+            remote monitoring or a guarantee of security.
+            Assessment coverage depends on supported
+            configurations and available permissions.
+
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ==========================================
+     MANAGED IT DELIVERY PROCESS
+========================================== -->
+
+<section id="managed-process"
+         class="nb-section alt">
+
+  <div class="container">
+
+    <div class="nb-section-heading">
+
+      <h2>How We Manage Your Business IT</h2>
+
+      <p>
+
+        A structured onboarding and support process
+        designed to establish a clear understanding
+        of your technology environment.
+
+      </p>
+
+    </div>
+
+    <div class="row gy-4">
+
+      <div class="col-lg-2 col-md-4 col-6">
+
+        <div class="nb-process-card">
+
+          <span class="nb-step-number">
+
+            STEP 01
+
+          </span>
+
+          <i class="bi bi-clipboard-data"></i>
+
+          <h3>Assess</h3>
+
+          <p>
+
+            Review users, devices, systems and current IT challenges.
+
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="col-lg-2 col-md-4 col-6">
+
+        <div class="nb-process-card">
+
+          <span class="nb-step-number">
+
+            STEP 02
+
+          </span>
+
+          <i class="bi bi-list-check"></i>
+
+          <h3>Plan</h3>
+
+          <p>
+
+            Define support requirements, priorities and service scope.
+
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="col-lg-2 col-md-4 col-6">
+
+        <div class="nb-process-card">
+
+          <span class="nb-step-number">
+
+            STEP 03
+
+          </span>
+
+          <i class="bi bi-pc-display"></i>
+
+          <h3>Onboard</h3>
+
+          <p>
+
+            Document supported assets and establish support processes.
+
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="col-lg-2 col-md-4 col-6">
+
+        <div class="nb-process-card">
+
+          <span class="nb-step-number">
+
+            STEP 04
+
+          </span>
 
           <i class="bi bi-tools"></i>
 
+          <h3>Maintain</h3>
+
+          <p>
+
+            Perform agreed checks, updates and maintenance activities.
+
+          </p>
+
         </div>
 
       </div>
 
+      <div class="col-lg-2 col-md-4 col-6">
+
+        <div class="nb-process-card">
+
+          <span class="nb-step-number">
+
+            STEP 05
+
+          </span>
+
+          <i class="bi bi-headset"></i>
+
+          <h3>Support</h3>
+
+          <p>
+
+            Assist with technology issues within the agreed service scope.
+
+          </p>
+
+        </div>
+
+      </div>
+
+      <div class="col-lg-2 col-md-4 col-6">
+
+        <div class="nb-process-card">
+
+          <span class="nb-step-number">
+
+            STEP 06
+
+          </span>
+
+          <i class="bi bi-graph-up-arrow"></i>
+
+          <h3>Improve</h3>
+
+          <p>
+
+            Review recurring issues and recommend technology improvements.
+
+          </p>
+
+        </div>
+
+      </div>
 
     </div>
 
@@ -736,530 +4361,202 @@
 
 </section>
 
+<!-- ==========================================
+     SERVICE SCOPE AND RESPONSIBILITIES
+========================================== -->
 
-<main>
-
-
-<!-- SERVICES -->
-
-<section class="service-section">
+<section class="nb-section">
 
   <div class="container">
 
-    <div class="section-title">
+    <div class="nb-section-heading">
 
-      <h2>
-        Managed IT Services
-      </h2>
+      <h2>Clear Support. Defined Responsibilities.</h2>
 
       <p>
-        Practical ongoing support for business technology environments.
+
+        Every Managed IT engagement should have a
+        clear understanding of what is included,
+        how support is delivered and what requires
+        separate approval.
+
       </p>
 
     </div>
-
 
     <div class="row gy-4">
 
+      <div class="col-lg-6">
 
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-laptop"></i>
-          </div>
+        <div class="nb-scope-card">
 
           <h3>
-            Endpoint Support
+
+            <i class="bi bi-clipboard-check"></i>
+
+            Your Service Agreement
+
           </h3>
 
           <p>
 
-            Support for business laptops, desktops,
-            operating systems and common business applications.
+            Before ongoing support begins, we define
+            the appropriate service arrangements
+            with your business.
 
           </p>
+
+          <ul class="nb-checklist">
+
+            <li>Supported users and devices</li>
+
+            <li>Included infrastructure and applications</li>
+
+            <li>Support channels and service hours</li>
+
+            <li>Remote and onsite support arrangements</li>
+
+            <li>Maintenance and assessment frequency</li>
+
+            <li>Response expectations and priorities</li>
+
+            <li>Reporting and escalation requirements</li>
+
+            <li>Commercial terms and renewal arrangements</li>
+
+          </ul>
 
         </div>
 
       </div>
 
+      <div class="col-lg-6">
 
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-arrow-repeat"></i>
-          </div>
+        <div class="nb-scope-card">
 
           <h3>
-            Patch & Update Coordination
+
+            <i class="bi bi-box-seam"></i>
+
+            Separately Scoped Requirements
+
           </h3>
 
           <p>
 
-            Planned operating system and software update coordination
-            with maintenance-window awareness.
+            Certain technology requirements may need
+            additional assessment, commercial approval
+            or separate project quotations.
 
           </p>
+
+          <ul class="nb-checklist">
+
+            <li>New computers and replacement hardware</li>
+
+            <li>Software licenses and subscriptions</li>
+
+            <li>Major infrastructure upgrades</li>
+
+            <li>New office installations and cabling</li>
+
+            <li>Large-scale migrations or deployments</li>
+
+            <li>Specialized security assessments</li>
+
+            <li>Major software development activities</li>
+
+            <li>Support beyond agreed coverage</li>
+
+          </ul>
 
         </div>
 
       </div>
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-server"></i>
-          </div>
-
-          <h3>
-            Server & Infrastructure Support
-          </h3>
-
-          <p>
-
-            Routine server administration, infrastructure checks,
-            monitoring and maintenance support.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-cloud-check"></i>
-          </div>
-
-          <h3>
-            Cloud Operations
-          </h3>
-
-          <p>
-
-            Operational support across AWS, Azure and Google Cloud,
-            including monitoring and administration.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-envelope-check"></i>
-          </div>
-
-          <h3>
-            Business Email Administration
-          </h3>
-
-          <p>
-
-            User onboarding, offboarding, mailbox administration
-            and security configuration for supported platforms.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-database-check"></i>
-          </div>
-
-          <h3>
-            Backup Monitoring
-          </h3>
-
-          <p>
-
-            Backup status checks, recovery-readiness coordination
-            and routine continuity reviews.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-globe"></i>
-          </div>
-
-          <h3>
-            Website AMC
-          </h3>
-
-          <p>
-
-            Website updates, SSL monitoring, domain support,
-            backups and minor content maintenance.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-headset"></i>
-          </div>
-
-          <h3>
-            Remote IT Support
-          </h3>
-
-          <p>
-
-            Remote troubleshooting and technical assistance
-            for day-to-day business IT issues.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4 col-md-6">
-
-        <div class="service-card">
-
-          <div class="service-icon">
-            <i class="bi bi-calendar-check"></i>
-          </div>
-
-          <h3>
-            Monthly & Annual Support
-          </h3>
-
-          <p>
-
-            Flexible managed service models based on users,
-            devices, infrastructure and operational requirements.
-
-          </p>
-
-        </div>
-
-      </div>
-
 
     </div>
+
+    <p class="nb-plan-caption">
+
+      Final inclusions and exclusions depend on the
+      signed service agreement. Additional work is
+      discussed and approved before implementation.
+
+    </p>
 
   </div>
 
 </section>
 
+<!-- ==========================================
+     REAL CUSTOMER CASE STUDY
+========================================== -->
 
-<!-- BENEFITS -->
-
-<section class="service-section alt">
-
-  <div class="container">
-
-    <div class="section-title">
-
-      <h2>
-        Why Managed IT With Nanobricks
-      </h2>
-
-      <p>
-        A structured approach to ongoing technology support.
-      </p>
-
-    </div>
-
-
-    <div class="row gy-4">
-
-
-      <div class="col-lg-4">
-
-        <div class="service-card">
-
-          <h3>
-            Structured Support
-          </h3>
-
-          <p>
-
-            Defined support scope and repeatable
-            operating processes.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4">
-
-        <div class="service-card">
-
-          <h3>
-            Preventive Maintenance
-          </h3>
-
-          <p>
-
-            Routine checks intended to identify issues
-            before they become larger disruptions.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-4">
-
-        <div class="service-card">
-
-          <h3>
-            Flexible Coverage
-          </h3>
-
-          <p>
-
-            Support aligned with business size,
-            technology stack and operational needs.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<!-- PROCESS -->
-
-<section class="service-section">
+<section id="managed-it-case-study"
+         class="nb-section alt">
 
   <div class="container">
 
-    <div class="section-title">
+    <div class="nb-case-panel">
 
-      <h2>
-        How We Work
-      </h2>
-
-      <p>
-        A simple process from assessment through ongoing support.
-      </p>
-
-    </div>
-
-
-    <div class="row gy-4 text-center">
-
-
-      <div class="col-lg-3 col-md-6">
-
-        <div class="process-card">
-
-          <span>
-            01
-          </span>
-
-          <h3>
-            Assess
-          </h3>
-
-          <p>
-
-            Understand users, devices,
-            infrastructure and current support needs.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-3 col-md-6">
-
-        <div class="process-card">
-
-          <span>
-            02
-          </span>
-
-          <h3>
-            Plan
-          </h3>
-
-          <p>
-
-            Define support scope,
-            priorities and operational requirements.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-3 col-md-6">
-
-        <div class="process-card">
-
-          <span>
-            03
-          </span>
-
-          <h3>
-            Implement
-          </h3>
-
-          <p>
-
-            Configure monitoring,
-            support processes and required improvements.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-      <div class="col-lg-3 col-md-6">
-
-        <div class="process-card">
-
-          <span>
-            04
-          </span>
-
-          <h3>
-            Support
-          </h3>
-
-          <p>
-
-            Provide ongoing maintenance,
-            technical assistance and periodic review.
-
-          </p>
-
-        </div>
-
-      </div>
-
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<!-- CASE STUDY -->
-
-<section class="service-section alt">
-
-  <div class="container">
-
-    <div class="case-study-box">
-
-      <div class="row align-items-center gy-4">
-
+      <div class="row gy-4 gx-lg-5 align-items-center">
 
         <div class="col-lg-7">
 
-          <div class="case-study-label">
+          <div class="nb-service-label">
 
             <i class="bi bi-journal-check"></i>
 
-            Real Nanobricks Project
+            Nanobricks Project Case Study
 
           </div>
 
-
           <h2>
-            Small Business IT Standardization
-          </h2>
 
+            Small Business IT Standardization
+
+          </h2>
 
           <p>
 
             Nanobricks helped standardize a small-business
-            office environment by improving consistency across Windows
-            configuration, endpoint security, user access, business
-            applications, shared storage and hardware planning.
+            office environment by improving consistency
+            across computer configuration, endpoint
+            security, user access, business applications
+            and shared storage.
 
           </p>
-
 
           <p>
 
-            The goal was straightforward: create a cleaner, more secure
-            and support-ready IT environment that could be managed
-            consistently as the business grows.
+            The objective was to establish an organized,
+            more consistent and support-ready technology
+            environment for the business.
 
           </p>
 
+          <p>
+
+            This project demonstrates our practical
+            approach to understanding existing technology,
+            identifying improvement requirements and
+            organizing business IT operations.
+
+          </p>
 
           <div class="d-flex flex-wrap gap-3 mt-4">
 
-            <a
-              href="/case-studies/small-business-it-standardization/"
-              class="btn btn-success">
+            <a href="/case-studies/small-business-it-standardization/"
+               class="btn btn-success">
 
               Read Full Case Study
-              <i class="bi bi-arrow-right ms-2"></i>
+
+              <i class="bi bi-arrow-right"></i>
 
             </a>
 
-
-            <a
-              href="/case-studies/"
-              class="btn btn-outline-success">
+            <a href="/case-studies/"
+               class="btn btn-outline-success">
 
               View All Case Studies
 
@@ -1269,49 +4566,71 @@
 
         </div>
 
-
         <div class="col-lg-5">
 
-          <div class="case-highlight">
+          <div class="nb-case-highlight">
 
-            <h4>
-              Project Highlights
-            </h4>
+            <h3>Project Highlights</h3>
 
-            <p>
+            <div class="nb-case-item">
+
               <i class="bi bi-check-circle-fill"></i>
-              Endpoint standardization
-            </p>
 
-            <p>
-              <i class="bi bi-check-circle-fill"></i>
-              Windows 11 Pro baseline
-            </p>
+              Computer standardization
 
-            <p>
-              <i class="bi bi-check-circle-fill"></i>
-              Microsoft Defender
-            </p>
+            </div>
 
-            <p>
-              <i class="bi bi-check-circle-fill"></i>
-              User access controls
-            </p>
+            <div class="nb-case-item">
 
-            <p>
               <i class="bi bi-check-circle-fill"></i>
+
+              Windows configuration baseline
+
+            </div>
+
+            <div class="nb-case-item">
+
+              <i class="bi bi-check-circle-fill"></i>
+
+              Endpoint security configuration
+
+            </div>
+
+            <div class="nb-case-item">
+
+              <i class="bi bi-check-circle-fill"></i>
+
+              User access and password configuration
+
+            </div>
+
+            <div class="nb-case-item">
+
+              <i class="bi bi-check-circle-fill"></i>
+
               Shared business storage
-            </p>
 
-            <p>
+            </div>
+
+            <div class="nb-case-item">
+
               <i class="bi bi-check-circle-fill"></i>
+
+              Printer and scanner troubleshooting
+
+            </div>
+
+            <div class="nb-case-item">
+
+              <i class="bi bi-check-circle-fill"></i>
+
               Hardware replacement planning
-            </p>
+
+            </div>
 
           </div>
 
         </div>
-
 
       </div>
 
@@ -1321,39 +4640,804 @@
 
 </section>
 
+<!-- ==========================================
+     IDEAL CUSTOMERS
+========================================== -->
 
-<!-- CTA -->
+<section class="nb-section">
 
-<section class="service-cta">
+  <div class="container">
+
+    <div class="nb-section-heading">
+
+      <h2>Managed IT for Different Business Environments</h2>
+
+      <p>
+
+        Flexible ongoing technology support for
+        organizations that need reliable and
+        organized business IT operations.
+
+      </p>
+
+    </div>
+
+    <div class="row gy-4">
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-blue">
+
+            <i class="bi bi-rocket-takeoff"></i>
+
+          </div>
+
+          <h3>Startups &amp; Small Businesses</h3>
+
+          <p>
+
+            Everyday technology support without
+            immediately building a large internal
+            IT department.
+
+          </p>
+
+        </article>
+
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-green">
+
+            <i class="bi bi-building"></i>
+
+          </div>
+
+          <h3>Growing Offices</h3>
+
+          <p>
+
+            Structured device administration,
+            business email, software and employee
+            support as operations expand.
+
+          </p>
+
+        </article>
+
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-teal">
+
+            <i class="bi bi-briefcase"></i>
+
+          </div>
+
+          <h3>Professional Services</h3>
+
+          <p>
+
+            Computer support, document access,
+            productivity applications and
+            organized business IT.
+
+          </p>
+
+        </article>
+
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-navy">
+
+            <i class="bi bi-gear"></i>
+
+          </div>
+
+          <h3>Engineering &amp; Technical Businesses</h3>
+
+          <p>
+
+            Workstation support, application
+            configuration, shared storage and
+            technology maintenance coordination.
+
+          </p>
+
+        </article>
+
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-green">
+
+            <i class="bi bi-mortarboard"></i>
+
+          </div>
+
+          <h3>Education &amp; Institutions</h3>
+
+          <p>
+
+            Computer administration, institutional
+            email, shared resources and supported
+            technology environments.
+
+          </p>
+
+        </article>
+
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-blue">
+
+            <i class="bi bi-shop"></i>
+
+          </div>
+
+          <h3>Retail &amp; Service Businesses</h3>
+
+          <p>
+
+            Everyday office technology, business
+            applications, connectivity and
+            ongoing technical assistance.
+
+          </p>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ==========================================
+     RELATED SERVICES
+========================================== -->
+
+<section class="nb-section alt">
+
+  <div class="container">
+
+    <div class="nb-section-heading">
+
+      <h2>Extend Your Business Technology Support</h2>
+
+      <p>
+
+        Combine Managed IT with additional Nanobricks
+        services as your business technology
+        requirements evolve.
+
+      </p>
+
+    </div>
+
+    <div class="row gy-4">
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-blue">
+
+            <i class="bi bi-building-gear"></i>
+
+          </div>
+
+          <h3>Business IT Setup</h3>
+
+          <p>
+
+            Establish or modernize your office
+            technology, including computers,
+            networks and business applications.
+
+          </p>
+
+          <a href="/services/business-it-setup/"
+             class="nb-card-link">
+
+            Explore Business IT Setup
+
+            <i class="bi bi-arrow-right"></i>
+
+          </a>
+
+        </article>
+
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-teal">
+
+            <i class="bi bi-code-slash"></i>
+
+          </div>
+
+          <h3>Software Development</h3>
+
+          <p>
+
+            Build custom business applications,
+            websites, customer portals and
+            workflow automation solutions.
+
+          </p>
+
+          <a href="/services/web-software/"
+             class="nb-card-link">
+
+            Explore Software Development
+
+            <i class="bi bi-arrow-right"></i>
+
+          </a>
+
+        </article>
+
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-green">
+
+            <i class="bi bi-shield-check"></i>
+
+          </div>
+
+          <h3>Cybersecurity Services</h3>
+
+          <p>
+
+            Strengthen business security through
+            specialized assessments, access reviews
+            and practical security improvements.
+
+          </p>
+
+          <a href="/services/cybersecurity/"
+             class="nb-card-link">
+
+            Explore Cybersecurity
+
+            <i class="bi bi-arrow-right"></i>
+
+          </a>
+
+        </article>
+
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-blue">
+
+            <i class="bi bi-cloud"></i>
+
+          </div>
+
+          <h3>Cloud Services</h3>
+
+          <p>
+
+            Plan, deploy and manage suitable
+            cloud environments for business
+            infrastructure and applications.
+
+          </p>
+
+          <a href="/services/cloud-services/"
+             class="nb-card-link">
+
+            Explore Cloud Services
+
+            <i class="bi bi-arrow-right"></i>
+
+          </a>
+
+        </article>
+
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-teal">
+
+            <i class="bi bi-database-check"></i>
+
+          </div>
+
+          <h3>Backup &amp; Business Continuity</h3>
+
+          <p>
+
+            Improve business data protection,
+            backup arrangements and
+            recovery-readiness planning.
+
+          </p>
+
+          <a href="/services/backup-continuity/"
+             class="nb-card-link">
+
+            Explore Backup &amp; Continuity
+
+            <i class="bi bi-arrow-right"></i>
+
+          </a>
+
+        </article>
+
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+
+        <article class="nb-card">
+
+          <div class="nb-card-icon nb-icon-green">
+
+            <i class="bi bi-lightbulb"></i>
+
+          </div>
+
+          <h3>IT Consulting</h3>
+
+          <p>
+
+            Plan technology investments,
+            infrastructure improvements and
+            future business IT requirements.
+
+          </p>
+
+          <a href="/services/it-consulting/"
+             class="nb-card-link">
+
+            Explore IT Consulting
+
+            <i class="bi bi-arrow-right"></i>
+
+          </a>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ==========================================
+     FREQUENTLY ASKED QUESTIONS
+========================================== -->
+
+<section id="faq"
+         class="nb-section">
+
+  <div class="container">
+
+    <div class="nb-section-heading">
+
+      <h2>Frequently Asked Questions</h2>
+
+      <p>
+
+        Understand how Nanobricks Managed IT
+        and annual maintenance arrangements work.
+
+      </p>
+
+    </div>
+
+    <div class="nb-faq">
+
+      <details>
+
+        <summary>
+
+          What are Managed IT Services?
+
+        </summary>
+
+        <div class="nb-faq-answer">
+
+          <p>
+
+            Managed IT Services provide ongoing
+            technology administration, maintenance
+            and technical assistance through an
+            agreed service arrangement.
+
+            Coverage can include computers,
+            applications, users, business email,
+            networks, backups and infrastructure.
+
+          </p>
+
+        </div>
+
+      </details>
+
+      <details>
+
+        <summary>
+
+          What is the difference between Managed IT and an AMC?
+
+        </summary>
+
+        <div class="nb-faq-answer">
+
+          <p>
+
+            An Annual Maintenance Contract typically
+            defines maintenance and support activities
+            for a specified contract period.
+
+            Managed IT can include broader ongoing
+            administration, maintenance, support
+            processes, reporting and technology
+            improvement coordination.
+
+            The actual difference depends on the
+            scope of the individual agreement.
+
+          </p>
+
+        </div>
+
+      </details>
+
+      <details>
+
+        <summary>
+
+          Can Nanobricks act as our outsourced IT department?
+
+        </summary>
+
+        <div class="nb-faq-answer">
+
+          <p>
+
+            Nanobricks can provide outsourced IT
+            support for agreed business technology
+            requirements.
+
+            The service arrangement defines the
+            activities, responsibilities, support
+            channels and coverage that Nanobricks
+            will manage.
+
+          </p>
+
+        </div>
+
+      </details>
+
+      <details>
+
+        <summary>
+
+          Do you provide monthly as well as annual support?
+
+        </summary>
+
+        <div class="nb-faq-answer">
+
+          <p>
+
+            Yes. Monthly and annual support arrangements
+            can be discussed based on the business
+            environment, number of users and devices,
+            service coverage and operational requirements.
+
+          </p>
+
+        </div>
+
+      </details>
+
+      <details>
+
+        <summary>
+
+          Do you support businesses that already have an IT team?
+
+        </summary>
+
+        <div class="nb-faq-answer">
+
+          <p>
+
+            Yes. Nanobricks can complement an existing
+            IT team by taking responsibility for
+            selected support, maintenance, assessment
+            or administration activities within an
+            agreed scope.
+
+          </p>
+
+        </div>
+
+      </details>
+
+      <details>
+
+        <summary>
+
+          Do you provide onsite and remote IT support?
+
+        </summary>
+
+        <div class="nb-faq-answer">
+
+          <p>
+
+            Remote support and onsite visits can be
+            included depending on the customer's
+            location, support requirements and
+            service agreement.
+
+            Onsite frequency, travel arrangements
+            and applicable charges are agreed
+            during commercial discussions.
+
+          </p>
+
+        </div>
+
+      </details>
+
+      <details>
+
+        <summary>
+
+          Are hardware replacements and software licenses included?
+
+        </summary>
+
+        <div class="nb-faq-answer">
+
+          <p>
+
+            Hardware purchases, replacement components,
+            commercial software licenses, cloud charges
+            and third-party subscriptions are generally
+            separate unless explicitly included in
+            the service agreement.
+
+          </p>
+
+        </div>
+
+      </details>
+
+      <details>
+
+        <summary>
+
+          Is unlimited or 24/7 support included?
+
+        </summary>
+
+        <div class="nb-faq-answer">
+
+          <p>
+
+            Support availability, service hours,
+            included support activities and response
+            expectations depend on the agreed service
+            arrangement.
+
+            Extended coverage or additional support
+            requirements can be evaluated separately.
+
+          </p>
+
+        </div>
+
+      </details>
+
+      <details>
+
+        <summary>
+
+          How is Managed IT pricing calculated?
+
+        </summary>
+
+        <div class="nb-faq-answer">
+
+          <p>
+
+            Pricing depends on the number of supported
+            users and devices, infrastructure complexity,
+            software requirements, maintenance frequency,
+            support coverage and onsite requirements.
+
+            Nanobricks prepares a customized proposal
+            after understanding your business environment.
+
+          </p>
+
+        </div>
+
+      </details>
+
+      <details>
+
+        <summary>
+
+          Can you assess our existing computers before starting an AMC?
+
+        </summary>
+
+        <div class="nb-faq-answer">
+
+          <p>
+
+            Yes. An initial IT assessment can help
+            identify device inventory, system
+            configurations, maintenance requirements
+            and existing technology challenges.
+
+            Where suitable, Nanobricks Endpoint360
+            can support Windows endpoint assessments.
+
+          </p>
+
+        </div>
+
+      </details>
+
+      <details>
+
+        <summary>
+
+          Will we receive reports about our IT environment?
+
+        </summary>
+
+        <div class="nb-faq-answer">
+
+          <p>
+
+            Assessment reports, maintenance summaries,
+            supported asset records and improvement
+            recommendations can be included according
+            to the agreed reporting requirements
+            and service scope.
+
+          </p>
+
+        </div>
+
+      </details>
+
+      <details>
+
+        <summary>
+
+          How do we start Managed IT Services with Nanobricks?
+
+        </summary>
+
+        <div class="nb-faq-answer">
+
+          <p>
+
+            Start by sharing information about your
+            business, employees, devices, applications
+            and current IT challenges.
+
+            Nanobricks can review the requirements
+            and discuss an appropriate assessment,
+            support arrangement and commercial proposal.
+
+          </p>
+
+        </div>
+
+      </details>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ==========================================
+     FINAL CALL TO ACTION
+========================================== -->
+
+<section class="nb-final-cta">
 
   <div class="container text-center">
 
     <h2>
-      Need Reliable Ongoing IT Support?
+
+      Let Us Manage Your IT While You Grow Your Business.
+
     </h2>
 
     <p>
 
-      Tell us about your users, devices,
-      infrastructure and current IT support requirements.
+      Looking for reliable computer support, monthly
+      IT maintenance, an annual maintenance contract
+      or a long-term technology partner?
+
+      Tell us about your business and we can discuss
+      the right support arrangement.
 
     </p>
 
+    <div class="d-flex justify-content-center flex-wrap gap-3 mt-4">
 
-    <div class="d-flex justify-content-center flex-wrap gap-3">
-
-      <a href="/#it-assessment"
-         class="btn btn-light btn-lg">
+      <a href="/it-assessment/"
+         class="btn btn-light"
+         onclick="gtag('event','managed_it_final_assessment');">
 
         Request IT Assessment
 
+        <i class="bi bi-arrow-right"></i>
+
       </a>
 
-
       <a href="/#enquiry"
-         class="btn btn-outline-light btn-lg">
+         class="btn btn-outline-light"
+         onclick="gtag('event','managed_it_final_enquiry');">
+
+        <i class="bi bi-send"></i>
 
         Submit Enquiry
+
+      </a>
+
+      <a href="https://wa.me/917995720507?text=Hi%20Nanobricks%2C%20I%20would%20like%20to%20discuss%20Managed%20IT%20Services%20and%20AMC%20for%20my%20business."
+         class="btn btn-outline-light"
+         target="_blank"
+         rel="noopener"
+         onclick="gtag('event','whatsapp_click',{service:'managed_it'});">
+
+        <i class="bi bi-whatsapp"></i>
+
+        Chat on WhatsApp
 
       </a>
 
@@ -1363,161 +5447,305 @@
 
 </section>
 
-
 </main>
 
-
-<!-- FOOTER -->
+<!-- ==========================================
+     CORPORATE FOOTER
+========================================== -->
 
 <footer id="footer"
         class="footer-premium">
 
   <div class="container">
 
-    <div class="row gy-4 align-items-start">
+    <div class="nb-footer-grid">
 
+      <!-- COMPANY BRAND -->
 
-      <div class="col-lg-4 col-md-6">
+      <div class="nb-footer-brand-column">
 
-        <a href="/"
-           class="footer-brand">
+        <a href="/" class="footer-brand">
 
-          <img
-            src="/assets/img/nano-log.png"
-            alt="Nanobricks"
-            class="footer-logo">
+          <img src="/assets/img/nano-log.png"
+               alt="Nanobricks"
+               class="footer-logo">
 
-          <span>
-            Nanobricks
-          </span>
+          <span>Nanobricks</span>
 
         </a>
 
-
         <p class="footer-description">
 
-          Practical technology services for growing businesses across
-          Managed IT, Cloud, Cybersecurity, DevOps and Software Solutions.
+          Software development and technology solutions
+          for growing businesses. Custom software,
+          Managed IT, business infrastructure,
+          cloud and cybersecurity.
 
         </p>
 
+        <p class="footer-description">
+
+          We pay attention to every minute detail
+          to solve the problem.
+
+        </p>
 
         <div class="footer-social">
 
-          <a
-            href="https://www.linkedin.com/company/nanobricks"
-            target="_blank"
-            rel="noopener"
-            aria-label="Nanobricks LinkedIn">
+          <a href="https://www.linkedin.com/company/nanobricks"
+             target="_blank"
+             rel="noopener"
+             aria-label="Nanobricks LinkedIn">
 
             <i class="bi bi-linkedin"></i>
 
           </a>
 
+          <a href="mailto:info@nanobricks.in"
+             aria-label="Email Nanobricks">
+
+            <i class="bi bi-envelope"></i>
+
+          </a>
+
         </div>
 
       </div>
 
+      <!-- SERVICES -->
 
-      <div class="col-lg-5 col-md-6">
+      <div>
 
         <h4 class="footer-heading">
-          Explore
+
+          Services
+
         </h4>
 
+        <div class="nb-footer-links">
 
-        <div class="footer-links-grid">
+          <a href="/services/web-software/">
 
-          <a href="/#services">
-            Services
+            Software Development
+
           </a>
 
-          <a href="/case-studies/">
-            Case Studies
+          <a href="/services/managed-it/">
+
+            Managed IT Services
+
+          </a>
+
+          <a href="/services/business-it-setup/">
+
+            Business IT Setup
+
+          </a>
+
+          <a href="/services/cloud-services/">
+
+            Cloud Services
+
+          </a>
+
+          <a href="/services/devops-automation/">
+
+            DevOps &amp; Automation
+
+          </a>
+
+          <a href="/services/cybersecurity/">
+
+            Cybersecurity
+
+          </a>
+
+          <a href="/services/cloud-security/">
+
+            Cloud Security
+
+          </a>
+
+          <a href="/services/backup-continuity/">
+
+            Backup &amp; Continuity
+
+          </a>
+
+          <a href="/services/it-consulting/">
+
+            IT Consulting
+
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- PRODUCTS AND TOOLS -->
+
+      <div>
+
+        <h4 class="footer-heading">
+
+          Products &amp; Tools
+
+        </h4>
+
+        <div class="nb-footer-links">
+
+          <a href="/tools/endpoint360/">
+
+            Endpoint360
+
+          </a>
+
+          <a href="/tools/threat360/">
+
+            Threat360
+
+          </a>
+
+          <a href="/tools/endpoint-assessment/">
+
+            Endpoint Assessment
+
+          </a>
+
+          <a href="/tools/pdf/">
+
+            PDF Tools
+
           </a>
 
           <a href="/tools/">
-            Tools
-          </a>
 
-          <a href="/academy/">
-            Academy
-          </a>
+            All Online Tools
 
-          <a href="/company-story/">
-            Company Story
-          </a>
-
-          <a href="/media/">
-            Media & Press
-          </a>
-
-          <a href="/#it-assessment">
-            IT Assessment
-          </a>
-
-          <a href="/#contact">
-            Contact
-          </a>
-
-          <a href="/privacy-policy/">
-            Privacy Policy
-          </a>
-
-          <a href="/terms/">
-            Terms of Use
           </a>
 
         </div>
 
       </div>
 
+      <!-- COMPANY -->
 
-      <div class="col-lg-3 col-md-12">
+      <div>
 
         <h4 class="footer-heading">
-          Contact
+
+          Company
+
         </h4>
 
+        <div class="nb-footer-links">
+
+          <a href="/#about">
+
+            About Us
+
+          </a>
+
+          <a href="/company-story/">
+
+            Company Story
+
+          </a>
+
+          <a href="/assets/docs/Nanobricks-Company-Profile.pdf"
+             target="_blank"
+             rel="noopener"
+             onclick="gtag('event','company_profile_download');">
+
+            Company Profile 2027
+
+          </a>
+
+          <a href="/case-studies/">
+
+            Case Studies
+
+          </a>
+
+          <a href="/academy/">
+
+            Nanobricks Academy
+
+          </a>
+
+          <a href="/media/">
+
+            Media &amp; Press
+
+          </a>
+
+          <a href="/it-assessment/">
+
+            IT Assessment
+
+          </a>
+
+          <a href="/#contact">
+
+            Contact
+
+          </a>
+
+        </div>
+
+      </div>
+
+      <!-- CONTACT -->
+
+      <div class="nb-footer-contact-column">
+
+        <h4 class="footer-heading">
+
+          Contact
+
+        </h4>
 
         <div class="footer-contact-item">
 
           <i class="bi bi-geo-alt"></i>
 
           <span>
+
             Hyderabad, Telangana, India
+
           </span>
 
         </div>
-
 
         <div class="footer-contact-item">
 
           <i class="bi bi-telephone"></i>
 
           <a href="tel:+917995720507">
+
             +91 79957 20507
+
           </a>
 
         </div>
-
 
         <div class="footer-contact-item">
 
           <i class="bi bi-envelope"></i>
 
           <a href="mailto:info@nanobricks.in">
+
             info@nanobricks.in
+
           </a>
 
         </div>
 
-
-        <a
-          href="https://wa.me/917995720507?text=Hi%20I%20would%20like%20to%20discuss%20Managed%20IT%20services"
-          class="footer-whatsapp"
-          target="_blank"
-          rel="noopener">
+        <a href="https://wa.me/917995720507?text=Hi%20I%20would%20like%20to%20discuss%20Nanobricks%20Managed%20IT%20services"
+           class="footer-whatsapp"
+           target="_blank"
+           rel="noopener"
+           onclick="gtag('event','whatsapp_click');">
 
           <i class="bi bi-whatsapp"></i>
 
@@ -1527,19 +5755,34 @@
 
       </div>
 
-
     </div>
 
+    <!-- COPYRIGHT -->
 
     <div class="footer-bottom">
 
       <span>
-        © 2026 Nanobricks. All Rights Reserved.
+
+        &copy; <span id="copyright-year">2027</span>
+        Nanobricks. All Rights Reserved.
+
       </span>
 
-      <span>
-        Managed IT Services • Hyderabad, India
-      </span>
+      <div class="footer-legal">
+
+        <a href="/privacy-policy/">
+
+          Privacy Policy
+
+        </a>
+
+        <a href="/terms/">
+
+          Terms of Use
+
+        </a>
+
+      </div>
 
     </div>
 
@@ -1547,38 +5790,92 @@
 
 </footer>
 
+<!-- ==========================================
+     FLOATING CONTACT BUTTONS
+========================================== -->
 
-<!-- WHATSAPP -->
+<div class="nb-floating-contact">
 
-<a
-  href="https://wa.me/917995720507?text=Hi%20I%20would%20like%20to%20discuss%20Managed%20IT%20services"
-  class="whatsapp-float"
-  target="_blank"
-  rel="noopener">
+  <a href="tel:+917995720507"
+     class="nb-call">
 
-  <i class="bi bi-whatsapp"></i>
+    <i class="bi bi-telephone"></i>
 
-</a>
+    Call
 
+  </a>
 
-<!-- BACK TO TOP -->
+  <a href="https://wa.me/917995720507?text=Hi%20Nanobricks%2C%20I%20would%20like%20to%20discuss%20Managed%20IT%20Services%20and%20AMC."
+     class="nb-whatsapp"
+     target="_blank"
+     rel="noopener"
+     onclick="gtag('event','whatsapp_click',{service:'managed_it'});">
+
+    <i class="bi bi-whatsapp"></i>
+
+    WhatsApp
+
+  </a>
+
+</div>
+
+<!-- ==========================================
+     BACK TO TOP
+========================================== -->
 
 <a href="#"
-   class="back-to-top d-flex align-items-center justify-content-center">
+   class="back-to-top d-flex align-items-center justify-content-center"
+   aria-label="Back to top">
 
   <i class="bi bi-arrow-up-short"></i>
 
 </a>
 
+<!-- ==========================================
+     JAVASCRIPT
+========================================== -->
 
-<script
-  src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
 </script>
 
-<script
-  src="/assets/js/main.js">
+<script src="/assets/js/main.js">
 </script>
 
+<!-- COPYRIGHT YEAR -->
+
+<script>
+
+  (function () {
+
+    function updateCopyrightYear() {
+
+      const copyrightYear =
+        document.getElementById("copyright-year");
+
+      if (copyrightYear) {
+
+        copyrightYear.textContent =
+          Math.max(2027, new Date().getFullYear());
+
+      }
+
+    }
+
+    updateCopyrightYear();
+
+    document.addEventListener(
+      "DOMContentLoaded",
+      updateCopyrightYear
+    );
+
+    window.addEventListener(
+      "load",
+      updateCopyrightYear
+    );
+
+  })();
+
+</script>
 
 </body>
 
