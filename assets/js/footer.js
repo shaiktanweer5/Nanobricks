@@ -16,7 +16,7 @@
      ======================================================== */
 
   const FOOTER_STYLESHEET =
-    "/assets/css/footer.css?v=1.0.0";
+      "/assets/css/footer.css?v=1.1.0";
 
   /* ========================================================
      COMPANY INFORMATION
